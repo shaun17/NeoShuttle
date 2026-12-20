@@ -14,7 +14,7 @@ final class SeedmuxLauncher {
 
     func run(_ request: TerminalRequest) async throws {
         // Two overlapping ⌘T launches couldn't tell which new pane is theirs.
-        guard !busy else { throw LaunchError.seedmux("上一个 Seedmux 启动还没完成，请稍后再试。") }
+        guard !busy else { throw LaunchError.seedmux(String(localized: "上一个 Seedmux 启动还没完成，请稍后再试。")) }
         busy = true
         defer { busy = false }
 
@@ -43,7 +43,7 @@ final class SeedmuxLauncher {
         }
         let before = Set(try await bridge.panes().map(\.paneId))
         guard await SystemInput.pressCommandT(in: bundleIdentifier) else {
-            throw LaunchError.seedmux("Seedmux 没能切到前台，命令尚未发送。")
+            throw LaunchError.seedmux(String(localized: "Seedmux 没能切到前台，命令尚未发送。"))
         }
         let pane = try await waitForNewPane(bridge, excluding: before)
         try await waitForPrompt(bridge, pane: pane)
@@ -61,7 +61,7 @@ final class SeedmuxLauncher {
             }
             try await Task.sleep(for: .milliseconds(250))
         }
-        throw LaunchError.seedmux("Seedmux 本地控制接口未就绪。请确认 Seedmux 已启动，并在设置 › Agent Team 中保持本地桥开启。")
+        throw LaunchError.seedmux(String(localized: "Seedmux 本地控制接口未就绪。请确认 Seedmux 已启动，并在设置 › Agent Team 中保持本地桥开启。"))
     }
 
     private func activateSeedmux() {
@@ -78,11 +78,11 @@ final class SeedmuxLauncher {
             let created = try await bridge.panes().map(\.paneId).filter { !before.contains($0) }
             if created.count == 1 { return created[0] }
             if created.count > 1 {
-                throw LaunchError.seedmux("同时出现了多个新面板，无法确定哪个是本次 ⌘T 创建的；命令尚未发送。")
+                throw LaunchError.seedmux(String(localized: "同时出现了多个新面板，无法确定哪个是本次 ⌘T 创建的；命令尚未发送。"))
             }
             try await Task.sleep(for: .milliseconds(100))
         }
-        throw LaunchError.seedmux("⌘T 后 20 秒内没有出现新的 Seedmux 页签；命令尚未发送。")
+        throw LaunchError.seedmux(String(localized: "⌘T 后 20 秒内没有出现新的 Seedmux 页签；命令尚未发送。"))
     }
 
     private func waitForPrompt(_ bridge: SeedmuxBridge, pane: String) async throws {
@@ -99,7 +99,7 @@ final class SeedmuxLauncher {
             }
             try await Task.sleep(for: .milliseconds(100))
         }
-        throw LaunchError.seedmux("Seedmux 新页签的 shell 在 20 秒内没有就绪；命令尚未发送。")
+        throw LaunchError.seedmux(String(localized: "Seedmux 新页签的 shell 在 20 秒内没有就绪；命令尚未发送。"))
     }
 }
 
@@ -135,10 +135,10 @@ struct SeedmuxBridge: Sendable {
     static func load() throws -> SeedmuxBridge {
         let file = try JSONDecoder().decode(BridgeFile.self, from: Data(contentsOf: configURL))
         guard (1...65535).contains(file.port), !file.token.isEmpty, !file.token.contains(where: \.isNewline)
-        else { throw LaunchError.seedmux("Seedmux 本地桥配置无效。") }
+        else { throw LaunchError.seedmux(String(localized: "Seedmux 本地桥配置无效。")) }
         // A stale file from a previous run points at a dead process.
         if let pid = file.pid, kill(pid, 0) != 0 {
-            throw LaunchError.seedmux("Seedmux 本地桥未运行。")
+            throw LaunchError.seedmux(String(localized: "Seedmux 本地桥未运行。"))
         }
         return SeedmuxBridge(port: file.port, token: file.token)
     }
@@ -179,7 +179,7 @@ struct SeedmuxBridge: Sendable {
 
     private func request(_ path: String, body: [String: Value]? = nil) async throws -> Reply {
         guard let url = URL(string: "http://127.0.0.1:\(port)\(path)") else {
-            throw LaunchError.seedmux("Seedmux 请求地址无效。")
+            throw LaunchError.seedmux(String(localized: "Seedmux 请求地址无效。"))
         }
         var request = URLRequest(url: url, timeoutInterval: 5)
         request.setValue(token, forHTTPHeaderField: "X-Token")
@@ -191,7 +191,7 @@ struct SeedmuxBridge: Sendable {
         let (data, _) = try await Self.session.data(for: request)
         let reply = try JSONDecoder().decode(Reply.self, from: data)
         guard reply.ok else {
-            throw LaunchError.seedmux("Seedmux 拒绝了请求 \(path)：\(reply.error ?? "未知原因")")
+            throw LaunchError.seedmux(String(localized: "Seedmux 拒绝了请求 \(path)：\(reply.error ?? String(localized: "未知原因"))"))
         }
         return reply
     }

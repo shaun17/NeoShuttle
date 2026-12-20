@@ -104,6 +104,21 @@ final class ShuttleConfigTests: XCTestCase {
         XCTAssertEqual(config.warnings.count, 1)
     }
 
+    func testLocalizedWarningPreservesItemAndTerminalNames() throws {
+        let config = try parse("""
+        { "show_ssh_config_hosts": false, "hosts": [
+          { "name": "Production %s 🚀", "cmd": "ssh prod", "terminal": "Unknown%lld" }
+        ] }
+        """)
+        let warning = try XCTUnwrap(config.warnings.first)
+        XCTAssertTrue(warning.contains("Production %s 🚀"))
+        XCTAssertTrue(warning.contains("Unknown%lld"))
+        let entry = try XCTUnwrap(host(config.menu[0]))
+        XCTAssertEqual(entry.name, "Production %s 🚀")
+        XCTAssertEqual(entry.command, "ssh prod")
+        XCTAssertNil(entry.terminal)
+    }
+
     func testSortPrefixesAndSeparators() throws {
         let config = try parse("""
         { "show_ssh_config_hosts": false, "hosts": [

@@ -11,15 +11,15 @@ enum LaunchError: Error, LocalizedError {
     var errorDescription: String? {
         switch self {
         case .notInstalled(let name):
-            "没有找到 \(name)，请先安装，或在配置中改用其他终端。"
+            String(localized: "没有找到 \(name)，请先安装，或在配置中改用其他终端。")
         case .appleScript(let app, _, -1743):
-            "macOS 未允许 NeoShuttle 控制 \(app)。请到 系统设置 › 隐私与安全性 › 自动化 中打开对应开关。"
+            String(localized: "macOS 未允许 NeoShuttle 控制 \(app)。请到 系统设置 › 隐私与安全性 › 自动化 中打开对应开关。")
         case .appleScript(let app, let message, let code):
-            "\(app) 执行失败（\(code)）：\(message)"
+            String(localized: "\(app) 执行失败（\(code)）：\(message)")
         case .accessibilityRequired(let name):
-            "\(name) 需要模拟按键。请到 系统设置 › 隐私与安全性 › 辅助功能 中允许 NeoShuttle，然后重试。"
+            String(localized: "\(name) 需要模拟按键。请到 系统设置 › 隐私与安全性 › 辅助功能 中允许 NeoShuttle，然后重试。")
         case .commandFailed(let name, let detail):
-            "\(name) 启动失败：\(detail)"
+            String(localized: "\(name) 启动失败：\(detail)")
         case .seedmux(let message):
             message
         }
@@ -67,7 +67,7 @@ final class Launcher {
     static func present(_ error: Error) {
         let alert = NSAlert()
         alert.alertStyle = .warning
-        alert.messageText = "NeoShuttle 无法执行命令"
+        alert.messageText = String(localized: "NeoShuttle 无法执行命令")
         alert.informativeText = error.localizedDescription
         NSApp.activate()
         alert.runModal()
@@ -79,14 +79,14 @@ enum AppleScriptRunner {
     @discardableResult
     static func run(_ source: String, app: String) throws -> NSAppleEventDescriptor {
         guard let script = NSAppleScript(source: source) else {
-            throw LaunchError.appleScript(app: app, message: "脚本无法创建", code: 0)
+            throw LaunchError.appleScript(app: app, message: String(localized: "脚本无法创建"), code: 0)
         }
         var info: NSDictionary?
         let result = script.executeAndReturnError(&info)
         if let info {
             throw LaunchError.appleScript(
                 app: app,
-                message: info[NSAppleScript.errorMessage] as? String ?? "未知错误",
+                message: info[NSAppleScript.errorMessage] as? String ?? String(localized: "未知错误"),
                 code: info[NSAppleScript.errorNumber] as? Int ?? 0
             )
         }

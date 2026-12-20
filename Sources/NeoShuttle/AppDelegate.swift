@@ -147,23 +147,23 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             if !loaded.warnings.isEmpty { menu.addItem(.separator()) }
             add(loaded.menu, to: menu)
             if loaded.menu.isEmpty {
-                menu.addItem(disabledItem("配置中没有条目"))
+                menu.addItem(disabledItem(String(localized: "配置中没有条目")))
             }
         } catch {
             config = nil
-            menu.addItem(disabledItem("无法读取配置"))
+            menu.addItem(disabledItem(String(localized: "无法读取配置")))
             menu.addItem(disabledItem(error.localizedDescription))
         }
 
         menu.addItem(.separator())
-        menu.addItem(actionItem("设置…", #selector(openSettings), key: ","))
-        menu.addItem(actionItem("编辑配置文件…", #selector(editConfig)))
-        let login = actionItem("登录时启动", #selector(toggleLoginItem))
+        menu.addItem(actionItem(String(localized: "设置…"), #selector(openSettings), key: ","))
+        menu.addItem(actionItem(String(localized: "编辑配置文件…"), #selector(editConfig)))
+        let login = actionItem(String(localized: "登录时启动"), #selector(toggleLoginItem))
         login.state = LoginItem.isEnabled ? .on : .off
         menu.addItem(login)
         menu.addItem(.separator())
-        menu.addItem(actionItem("关于 NeoShuttle", #selector(showAbout)))
-        menu.addItem(actionItem("退出 NeoShuttle", #selector(quit), key: "q"))
+        menu.addItem(actionItem(String(localized: "关于 NeoShuttle"), #selector(showAbout)))
+        menu.addItem(actionItem(String(localized: "退出 NeoShuttle"), #selector(quit), key: "q"))
     }
 
     private func add(_ nodes: [MenuNode], to menu: NSMenu) {
@@ -221,24 +221,24 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         }
         submenu("NeoShuttle", [
             // Sent up the responder chain to the app delegate, so both About entries show the link.
-            item("关于 NeoShuttle", #selector(AppDelegate.showAbout), ""),
+            item(String(localized: "关于 NeoShuttle"), #selector(AppDelegate.showAbout), ""),
             .separator(),
-            item("隐藏 NeoShuttle", #selector(NSApplication.hide(_:)), "h"),
+            item(String(localized: "隐藏 NeoShuttle"), #selector(NSApplication.hide(_:)), "h"),
             .separator(),
-            item("退出 NeoShuttle", #selector(NSApplication.terminate(_:)), "q"),
+            item(String(localized: "退出 NeoShuttle"), #selector(NSApplication.terminate(_:)), "q"),
         ])
-        submenu("编辑", [
-            item("撤销", Selector(("undo:")), "z"),
-            item("重做", Selector(("redo:")), "z", [.command, .shift]),
+        submenu(String(localized: "编辑"), [
+            item(String(localized: "撤销"), Selector(("undo:")), "z"),
+            item(String(localized: "重做"), Selector(("redo:")), "z", [.command, .shift]),
             .separator(),
-            item("剪切", #selector(NSText.cut(_:)), "x"),
-            item("拷贝", #selector(NSText.copy(_:)), "c"),
-            item("粘贴", #selector(NSText.paste(_:)), "v"),
-            item("全选", #selector(NSText.selectAll(_:)), "a"),
+            item(String(localized: "剪切"), #selector(NSText.cut(_:)), "x"),
+            item(String(localized: "拷贝"), #selector(NSText.copy(_:)), "c"),
+            item(String(localized: "粘贴"), #selector(NSText.paste(_:)), "v"),
+            item(String(localized: "全选"), #selector(NSText.selectAll(_:)), "a"),
         ])
-        submenu("窗口", [
-            item("关闭", #selector(NSWindow.performClose(_:)), "w"),
-            item("最小化", #selector(NSWindow.performMiniaturize(_:)), "m"),
+        submenu(String(localized: "窗口"), [
+            item(String(localized: "关闭"), #selector(NSWindow.performClose(_:)), "w"),
+            item(String(localized: "最小化"), #selector(NSWindow.performMiniaturize(_:)), "m"),
         ])
         return main
     }
@@ -308,7 +308,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             .foregroundColor: NSColor.secondaryLabelColor,
             .paragraphStyle: paragraph,
         ]
-        let credits = NSMutableAttributedString(string: "菜单栏快捷命令工具，原生重写自 Shuttle\n", attributes: base)
+        let credits = NSMutableAttributedString(string: String(localized: "菜单栏快捷命令工具，原生重写自 Shuttle\n"), attributes: base)
         var link = base
         link[.link] = Self.projectURL
         credits.append(NSAttributedString(string: Self.projectURL.absoluteString.replacingOccurrences(of: "https://", with: ""), attributes: link))

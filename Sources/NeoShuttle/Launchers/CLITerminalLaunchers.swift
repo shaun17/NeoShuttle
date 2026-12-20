@@ -181,7 +181,7 @@ enum CustomLauncher {
             let result = try await CommandRunner.run(AppLocator.loginShell, ["-l", "-c", line], timeout: 20)
             guard result.succeeded else {
                 let detail = result.error.trimmingCharacters(in: .whitespacesAndNewlines)
-                throw LaunchError.commandFailed(terminal.name, detail.isEmpty ? "退出码 \(result.status)" : detail)
+                throw LaunchError.commandFailed(terminal.name, detail.isEmpty ? String(localized: "退出码 \(Int(result.status))") : detail)
             }
         case .keystroke(let appName, let delay):
             guard let app = AppLocator.find(named: appName),
@@ -192,7 +192,7 @@ enum CustomLauncher {
             let wasRunning = AppLocator.isRunning(bundleIdentifier)
             await AppLocator.activate(app)
             guard await SystemInput.waitUntilFrontmost(bundleIdentifier, timeout: .seconds(10)) else {
-                throw LaunchError.commandFailed(terminal.name, "没能切到前台，命令尚未发送。")
+                throw LaunchError.commandFailed(terminal.name, String(localized: "没能切到前台，命令尚未发送。"))
             }
             // A freshly launched terminal already has an empty window to type into.
             if wasRunning {
@@ -204,7 +204,7 @@ enum CustomLauncher {
             }
             try await Task.sleep(for: .seconds(wasRunning ? delay : max(delay, 2)))
             guard NSWorkspace.shared.frontmostApplication?.bundleIdentifier == bundleIdentifier else {
-                throw LaunchError.commandFailed(terminal.name, "等待期间焦点切走了，命令尚未发送。")
+                throw LaunchError.commandFailed(terminal.name, String(localized: "等待期间焦点切走了，命令尚未发送。"))
             }
             await SystemInput.type(request.command)
             SystemInput.press(.returnKey)

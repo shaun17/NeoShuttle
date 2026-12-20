@@ -1,0 +1,2535 @@
+{
+  "sourceLanguage": "zh-Hans",
+  "strings": {
+    "  经由 %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "  via %@"
+          }
+        }
+      }
+    },
+    "%@\n修好之前这里不能编辑，以免保存时覆盖原文件。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\nEditing is disabled until the file is fixed to prevent overwriting the original."
+          }
+        }
+      }
+    },
+    "%@ 不使用主题，只影响指定了 Terminal / iTerm 的条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ does not use themes. This setting only affects items using Terminal or iTerm."
+          }
+        }
+      }
+    },
+    "%@ 不支持按名字切换外观，主题只对 Terminal 和 iTerm 有效。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ does not support switching appearance by name. Themes apply only to Terminal and iTerm."
+          }
+        }
+      }
+    },
+    "%@ 副本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Copy"
+          }
+        }
+      }
+    },
+    "%@ 单独设置了位置，不跟随这里": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom opening location (not inherited): %@"
+          }
+        }
+      }
+    },
+    "%@ 启动失败：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Failed to launch %@: %@"
+          }
+        }
+      }
+    },
+    "%@ 执行失败（%lld）：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ failed (%lld): %@"
+          }
+        }
+      }
+    },
+    "%@ 秒": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ s"
+          }
+        }
+      }
+    },
+    "%@ 等 %lld 个条目单独设置了位置，不跟随这里": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ and others (%lld items) use custom opening locations rather than this default"
+          }
+        }
+      }
+    },
+    "%@ 需要模拟按键。请到 系统设置 › 隐私与安全性 › 辅助功能 中允许 NeoShuttle，然后重试。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ requires simulated keystrokes. Allow NeoShuttle in System Settings › Privacy & Security › Accessibility, then try again."
+          }
+        }
+      }
+    },
+    "%@（Terminal 当前默认）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (current Terminal default)"
+          }
+        }
+      }
+    },
+    "%@（不支持）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (unsupported)"
+          }
+        }
+      }
+    },
+    "%@（未安装）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (not installed)"
+          }
+        }
+      }
+    },
+    "%@（未找到）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (not found)"
+          }
+        }
+      }
+    },
+    "%@（自定义）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (custom)"
+          }
+        }
+      }
+    },
+    "%@：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@: %@"
+          }
+        }
+      }
+    },
+    "%lld / %lld 台主机已加入菜单": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH hosts added: %lld of %lld"
+          }
+        }
+      }
+    },
+    "%lld 个": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        }
+      }
+    },
+    "%lld 个条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld 个条目 · %lld 台 SSH 主机": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Items: %lld · SSH hosts: %lld"
+          }
+        }
+      }
+    },
+    "%lld 台主机已加入菜单": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld SSH host added to the menu"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld SSH hosts added to the menu"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "Host 名里的 / 会变成子菜单；隐藏和忽略规则在保存后生效。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A / in a Host name creates a submenu. Hiding hosts and ignore rules take effect after saving."
+          }
+        }
+      }
+    },
+    "JSON 格式错误：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Invalid JSON: %@"
+          }
+        }
+      }
+    },
+    "NeoShuttle 无法执行命令": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle Could Not Run the Command"
+          }
+        }
+      }
+    },
+    "NeoShuttle 测试": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle Test"
+          }
+        }
+      }
+    },
+    "NeoShuttle 测试成功": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle test successful"
+          }
+        }
+      }
+    },
+    "NeoShuttle 设置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle Settings"
+          }
+        }
+      }
+    },
+    "SSH 主机": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH Hosts"
+          }
+        }
+      }
+    },
+    "Seedmux 拒绝了请求 %@：%@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux rejected the request %@: %@"
+          }
+        }
+      }
+    },
+    "Seedmux 新页签的 shell 在 20 秒内没有就绪；命令尚未发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The shell in the new Seedmux tab did not become ready within 20 seconds. The command was not sent."
+          }
+        }
+      }
+    },
+    "Seedmux 本地控制接口未就绪。请确认 Seedmux 已启动，并在设置 › Agent Team 中保持本地桥开启。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Seedmux local control interface is not ready. Make sure Seedmux is running and the local bridge is enabled in Settings › Agent Team."
+          }
+        }
+      }
+    },
+    "Seedmux 本地桥未运行。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Seedmux local bridge is not running."
+          }
+        }
+      }
+    },
+    "Seedmux 本地桥配置无效。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Seedmux local bridge configuration is invalid."
+          }
+        }
+      }
+    },
+    "Seedmux 没能切到前台，命令尚未发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not bring Seedmux to the foreground. The command was not sent."
+          }
+        }
+      }
+    },
+    "Seedmux 请求地址无效。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Seedmux request URL is invalid."
+          }
+        }
+      }
+    },
+    "Terminal 描述文件": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal Profiles"
+          }
+        }
+      }
+    },
+    "Terminal 描述文件或 iTerm Profile": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal or iTerm profiles"
+          }
+        }
+      }
+    },
+    "custom_terminals 必须是对象": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals must be an object"
+          }
+        }
+      }
+    },
+    "custom_terminals: launch 模板用 {cmd} / {title} 占位；没有命令行接口的终端可用 \"keystroke\": true 模拟按键（需辅助功能权限）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals: launch templates use {cmd} / {title} placeholders. For terminals without a command-line interface, use \"keystroke\": true (requires Accessibility permission)."
+          }
+        }
+      }
+    },
+    "editor: default 表示用系统默认应用打开；写应用名或 bundle id（如 Cursor、Zed、Visual Studio Code）就用该应用打开；写 vi、nano 等则在终端里编辑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "editor: default uses the system default app. Specify an app name or bundle ID (such as Cursor, Zed, Visual Studio Code), or a terminal editor such as vi or nano."
+          }
+        }
+      }
+    },
+    "macOS 未允许 NeoShuttle 控制 %@。请到 系统设置 › 隐私与安全性 › 自动化 中打开对应开关。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS has not allowed NeoShuttle to control %@. Enable the corresponding switch in System Settings › Privacy & Security › Automation."
+          }
+        }
+      }
+    },
+    "ssh.disabled": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Off"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
+        }
+      }
+    },
+    "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty，或 custom_terminals 里的名字；单个条目也可以写 \"terminal\" 覆盖": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty, or a name in custom_terminals. An item can override this with \"terminal\"."
+          }
+        }
+      }
+    },
+    "“%@” 的终端 “%@” 不支持，已改用默认终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Item “%@” uses unsupported terminal “%@”; using the default terminal instead."
+          }
+        }
+      }
+    },
+    "“编辑…”和 ~/.ssh/config 用它打开": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Used by “Edit…” and to open ~/.ssh/config"
+          }
+        }
+      }
+    },
+    "⌘T 后 20 秒内没有出现新的 Seedmux 页签；命令尚未发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No new Seedmux tab appeared within 20 seconds of ⌘T. The command was not sent."
+          }
+        }
+      }
+    },
+    "、": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", "
+          }
+        }
+      }
+    },
+    "上一个 Seedmux 启动还没完成，请稍后再试。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A previous Seedmux launch is still in progress. Try again shortly."
+          }
+        }
+      }
+    },
+    "不保存": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don’t Save"
+          }
+        }
+      }
+    },
+    "不保存的话，这些修改会丢失。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you do not save, your changes will be lost."
+          }
+        }
+      }
+    },
+    "不支持的终端 “%@”，已改用 Terminal；可在 custom_terminals 中定义它": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsupported terminal “%@”; using Terminal instead. You can define it in custom_terminals."
+          }
+        }
+      }
+    },
+    "不设置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        }
+      }
+    },
+    "与内置终端同名：使用这个名字的地方会改用这里的定义": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This name matches a built-in terminal. References to this name will use the custom definition."
+          }
+        }
+      }
+    },
+    "主题": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Theme"
+          }
+        }
+      }
+    },
+    "也可以点左下角的 + 新建条目或分组。菜单按名称排序，分组在前。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You can also click + below to create an item or group. The menu is sorted by name, with groups first."
+          }
+        }
+      }
+    },
+    "从 ~/.ssh/config 添加主机": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add hosts from ~/.ssh/config"
+          }
+        }
+      }
+    },
+    "位置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In"
+          }
+        }
+      }
+    },
+    "保存": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save"
+          }
+        }
+      }
+    },
+    "保存会覆盖那些修改。也可以先放弃这里的编辑，重新载入文件。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saving will overwrite those changes. You can also discard your edits here and reload the file."
+          }
+        }
+      }
+    },
+    "保存对配置的修改吗？": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Save Changes to the Configuration?"
+          }
+        }
+      }
+    },
+    "全选": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select All"
+          }
+        }
+      }
+    },
+    "全部改为跟随默认": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Default for All"
+          }
+        }
+      }
+    },
+    "关于 NeoShuttle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "About NeoShuttle"
+          }
+        }
+      }
+    },
+    "关闭": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        }
+      }
+    },
+    "关闭时只在设置窗口打开期间显示": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "When disabled, the icon appears only while the settings window is open"
+          }
+        }
+      }
+    },
+    "关闭（文件中有 %lld 台主机）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Off (%lld host in file)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Off (%lld hosts in file)"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "其他…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other…"
+          }
+        }
+      }
+    },
+    "内置 8 种终端以外的应用可以在这里接入：能用命令行启动的写启动模板，完全没有接口的用模拟按键。定义好之后，在条目或通用设置里就能选它。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add applications other than the eight built-in terminals here. Use a launch template for apps with a command-line interface, or simulated keystrokes for apps without one. Once configured, they can be selected in a menu item or in General settings."
+          }
+        }
+      }
+    },
+    "分屏": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Split Pane"
+          }
+        }
+      }
+    },
+    "分组名称": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group Name"
+          }
+        }
+      }
+    },
+    "分组里的 %lld 个条目会一起删除。保存前都可以放弃修改。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "All items in the group (%lld) will be deleted. You can discard the changes before saving."
+          }
+        }
+      }
+    },
+    "删除": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete"
+          }
+        }
+      }
+    },
+    "删除分组": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete Group"
+          }
+        }
+      }
+    },
+    "删除分组“%@”？": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete group “%@”?"
+          }
+        }
+      }
+    },
+    "删除选中项（~/.ssh/config 里的主机只能隐藏）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete the selected item (hosts from ~/.ssh/config can only be hidden)"
+          }
+        }
+      }
+    },
+    "剪切": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cut"
+          }
+        }
+      }
+    },
+    "加入“忽略这些主机”，保存后生效": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Adds the host to the ignore list; takes effect after saving"
+          }
+        }
+      }
+    },
+    "包含条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Items"
+          }
+        }
+      }
+    },
+    "取消": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        }
+      }
+    },
+    "可选，三个小写字母，如 aaa": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Optional; three lowercase letters, e.g. aaa"
+          }
+        }
+      }
+    },
+    "同时出现了多个新面板，无法确定哪个是本次 ⌘T 创建的；命令尚未发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Multiple new panes appeared, so NeoShuttle could not determine which one was created by ⌘T. The command was not sent."
+          }
+        }
+      }
+    },
+    "名字里包含的词，逗号分隔": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Words contained in names, separated by commas"
+          }
+        }
+      }
+    },
+    "名称": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name"
+          }
+        }
+      }
+    },
+    "名称不能为空": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The name cannot be empty"
+          }
+        }
+      }
+    },
+    "名称前缀 [aaa] 控制排序且不显示，[---] 会在该项后加分隔线": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The [aaa] name prefix controls sorting and is not displayed; [---] adds a separator after the item."
+          }
+        }
+      }
+    },
+    "名称和分组来自 Host 名（/ 会变成子菜单），也可以在 Host 下一行写 # shuttle.name 分组/名字 单独改。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Names and groups come from the Host name (/ creates submenus). Add # shuttle.name group/name below Host to override the display name."
+          }
+        }
+      }
+    },
+    "含“%@”": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contains “%@”"
+          }
+        }
+      }
+    },
+    "启动命令": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Launch Command"
+          }
+        }
+      }
+    },
+    "启动模板": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Launch Template"
+          }
+        }
+      }
+    },
+    "命令": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command"
+          }
+        }
+      }
+    },
+    "在 Dock 中常驻图标": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keep Icon in Dock"
+          }
+        }
+      }
+    },
+    "在 Finder 中显示": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Finder"
+          }
+        }
+      }
+    },
+    "在哪里打开": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Where to Open"
+          }
+        }
+      }
+    },
+    "在此分组中新建条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Item in This Group"
+          }
+        }
+      }
+    },
+    "在此分组后加分隔线": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Separator After This Group"
+          }
+        }
+      }
+    },
+    "在此项后加分隔线": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Add Separator After This Item"
+          }
+        }
+      }
+    },
+    "在登录 shell 里执行。{cmd} 和 {title} 会替换成已加好引号的参数，不要再给它们加引号。例如：open -na Rio --args -e /bin/zsh -lic {cmd}": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Runs in a login shell. {cmd} and {title} are replaced with already-quoted arguments; do not quote them again. Example: open -na Rio --args -e /bin/zsh -lic {cmd}"
+          }
+        }
+      }
+    },
+    "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command to run in the terminal. URLs such as https:// are opened directly."
+          }
+        }
+      }
+    },
+    "在编辑器中打开": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Editor"
+          }
+        }
+      }
+    },
+    "在菜单中隐藏": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide from Menu"
+          }
+        }
+      }
+    },
+    "复制成普通条目，并隐藏 ssh 配置里的这一项，避免重复": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copies the host to a regular item and hides its SSH configuration entry to avoid duplicates"
+          }
+        }
+      }
+    },
+    "复制条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Duplicate Item"
+          }
+        }
+      }
+    },
+    "完全匹配的名字，逗号分隔": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exact names, separated by commas"
+          }
+        }
+      }
+    },
+    "已保存 %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Saved at %@"
+          }
+        }
+      }
+    },
+    "已放弃未保存的修改": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsaved changes discarded"
+          }
+        }
+      }
+    },
+    "已有同名的自定义终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A custom terminal with this name already exists"
+          }
+        }
+      }
+    },
+    "已隐藏": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hidden"
+          }
+        }
+      }
+    },
+    "应用": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Application"
+          }
+        }
+      }
+    },
+    "应用名": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AppName"
+          }
+        }
+      }
+    },
+    "应用名或 bundle id，留空则用名称": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App name or bundle ID; leave blank to use the name"
+          }
+        }
+      }
+    },
+    "应用名，或 vi、nano 等终端编辑器": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "App name or terminal editor, such as vi or nano"
+          }
+        }
+      }
+    },
+    "当前窗口": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Current Window"
+          }
+        }
+      }
+    },
+    "忽略主机": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore Hosts"
+          }
+        }
+      }
+    },
+    "忽略关键词": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore Keywords"
+          }
+        }
+      }
+    },
+    "忽略规则": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore Rules"
+          }
+        }
+      }
+    },
+    "忽略规则（%lld 台已隐藏）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignore Rules (%lld hidden)"
+          }
+        }
+      }
+    },
+    "想单独指定终端或位置，可以“转为可编辑条目”。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To choose a different terminal or opening location, convert this host to an editable item."
+          }
+        }
+      }
+    },
+    "所在分组": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Group"
+          }
+        }
+      }
+    },
+    "所在文件": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Source File"
+          }
+        }
+      }
+    },
+    "打开 ~/.ssh/config": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open ~/.ssh/config"
+          }
+        }
+      }
+    },
+    "打开位置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open In"
+          }
+        }
+      }
+    },
+    "打开所在文件编辑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open source file in editor"
+          }
+        }
+      }
+    },
+    "打开方式": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening Behavior"
+          }
+        }
+      }
+    },
+    "执行命令": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Command to Run"
+          }
+        }
+      }
+    },
+    "把应用切到前台，按 ⌘N（新窗口）或 ⌘T（标签），等待上面的时间后输入命令并回车。需要在 系统设置 › 隐私与安全性 › 辅助功能 中允许 NeoShuttle。等待期间焦点被切走会放弃发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Brings the app to the foreground, presses ⌘N (new window) or ⌘T (tab), then waits for the configured delay before typing the command and pressing Return. Allow NeoShuttle in System Settings › Privacy & Security › Accessibility. If focus changes while waiting, the command is not sent."
+          }
+        }
+      }
+    },
+    "拷贝": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copy"
+          }
+        }
+      }
+    },
+    "排序键": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort Key"
+          }
+        }
+      }
+    },
+    "撤销": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Undo"
+          }
+        }
+      }
+    },
+    "放弃修改": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Discard Changes"
+          }
+        }
+      }
+    },
+    "文件中还没有主机": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hosts in the file"
+          }
+        }
+      }
+    },
+    "新分组": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Group"
+          }
+        }
+      }
+    },
+    "新建分组": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Group"
+          }
+        }
+      }
+    },
+    "新建条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Item"
+          }
+        }
+      }
+    },
+    "新建条目或分组，放在当前选中的分组里": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Create an item or group inside the currently selected group"
+          }
+        }
+      }
+    },
+    "新建自定义终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Custom Terminal"
+          }
+        }
+      }
+    },
+    "新条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Item"
+          }
+        }
+      }
+    },
+    "新标签页": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Tab"
+          }
+        }
+      }
+    },
+    "新窗口": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Window"
+          }
+        }
+      }
+    },
+    "新终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Terminal"
+          }
+        }
+      }
+    },
+    "新终端 %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New Terminal %lld"
+          }
+        }
+      }
+    },
+    "方式": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Method"
+          }
+        }
+      }
+    },
+    "无法读取配置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to read configuration"
+          }
+        }
+      }
+    },
+    "最小化": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minimize"
+          }
+        }
+      }
+    },
+    "有未保存的修改": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unsaved Changes"
+          }
+        }
+      }
+    },
+    "未知原因": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown reason"
+          }
+        }
+      }
+    },
+    "未知错误": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unknown error"
+          }
+        }
+      }
+    },
+    "未设置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Not Set"
+          }
+        }
+      }
+    },
+    "来自 ~/.ssh/config（只读）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From ~/.ssh/config (Read-Only)"
+          }
+        }
+      }
+    },
+    "来自 ~/.ssh/config，只读": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "From ~/.ssh/config, read-only"
+          }
+        }
+      }
+    },
+    "模拟按键": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulated Keystrokes"
+          }
+        }
+      }
+    },
+    "模板里没有 {cmd}，命令不会被传给终端。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The template does not contain {cmd}, so the command will not be passed to the terminal."
+          }
+        }
+      }
+    },
+    "此条目来自旧的 Seedmux 转接配置，编辑的是 seedmux_command，原来的 cmd 链接保持不变。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This item uses a legacy Seedmux configuration. Editing changes seedmux_command; the original cmd URL is preserved."
+          }
+        }
+      }
+    },
+    "此项后有分隔线": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A separator follows this item"
+          }
+        }
+      }
+    },
+    "每个条目还可以单独指定": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Each item can override this setting"
+          }
+        }
+      }
+    },
+    "没有找到 %@，请先安装，或在配置中改用其他终端。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ was not found. Install it first or select another terminal in the configuration."
+          }
+        }
+      }
+    },
+    "没能切到前台，命令尚未发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Could not bring the app to the foreground. The command was not sent."
+          }
+        }
+      }
+    },
+    "测试": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test"
+          }
+        }
+      }
+    },
+    "点击 Dock 图标打开设置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Click the Dock icon to open settings"
+          }
+        }
+      }
+    },
+    "点击菜单条目时，命令在这里执行": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commands run here when you select a menu item"
+          }
+        }
+      }
+    },
+    "用当前（未保存的）设置在新标签执行 echo": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run echo in a new tab using the current (unsaved) settings"
+          }
+        }
+      }
+    },
+    "用当前（未保存的）设置运行一次": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run once using the current (unsaved) settings"
+          }
+        }
+      }
+    },
+    "用编辑器打开": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open in Editor"
+          }
+        }
+      }
+    },
+    "登录时启动": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Launch at Login"
+          }
+        }
+      }
+    },
+    "移动到": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Move To"
+          }
+        }
+      }
+    },
+    "窗口": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Window"
+          }
+        }
+      }
+    },
+    "窗口标题": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Window Title"
+          }
+        }
+      }
+    },
+    "立即生效，不需要保存": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Takes effect immediately without saving"
+          }
+        }
+      }
+    },
+    "等待时间": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delay"
+          }
+        }
+      }
+    },
+    "等待期间焦点切走了，命令尚未发送。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Focus changed while waiting. The command was not sent."
+          }
+        }
+      }
+    },
+    "粘贴": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Paste"
+          }
+        }
+      }
+    },
+    "系统": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
+          }
+        }
+      }
+    },
+    "系统默认（%@）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System Default (%@)"
+          }
+        }
+      }
+    },
+    "终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal"
+          }
+        }
+      }
+    },
+    "编辑": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit"
+          }
+        }
+      }
+    },
+    "编辑 ~/.ssh/config": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit ~/.ssh/config"
+          }
+        }
+      }
+    },
+    "编辑…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit…"
+          }
+        }
+      }
+    },
+    "编辑后切回本窗口也会自动重新读取": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hosts are also reloaded automatically when you return to this window after editing"
+          }
+        }
+      }
+    },
+    "编辑器": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor"
+          }
+        }
+      }
+    },
+    "编辑器名称": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Editor Name"
+          }
+        }
+      }
+    },
+    "编辑配置文件…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Edit Configuration File…"
+          }
+        }
+      }
+    },
+    "脚本无法创建": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to create the script"
+          }
+        }
+      }
+    },
+    "自定义终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom Terminals"
+          }
+        }
+      }
+    },
+    "自定义终端 “%@” 的 launch 里没有 {cmd}，命令不会被传入": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The launch template for custom terminal “%@” does not contain {cmd}; the command will not be passed through."
+          }
+        }
+      }
+    },
+    "自定义终端 “%@” 需要 launch 模板，或 \"keystroke\": true": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Custom terminal “%@” requires a launch template or \"keystroke\": true"
+          }
+        }
+      }
+    },
+    "菜单": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
+        }
+      }
+    },
+    "菜单位置": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu Location"
+          }
+        }
+      }
+    },
+    "菜单名称": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu Name"
+          }
+        }
+      }
+    },
+    "菜单按名称排序；排序键会以 [abc] 的形式加在名称前，但不会显示": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The menu is sorted by name. The sort key is prepended as [abc] but is not displayed."
+          }
+        }
+      }
+    },
+    "菜单条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu Items"
+          }
+        }
+      }
+    },
+    "菜单条目和这里的设置都保存在这个文件里": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu items and these settings are stored in this file"
+          }
+        }
+      }
+    },
+    "菜单栏快捷命令工具，原生重写自 Shuttle\n": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A native rewrite of Shuttle for launching commands from the menu bar.\n"
+          }
+        }
+      }
+    },
+    "菜单里显示的名字": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Name shown in the menu"
+          }
+        }
+      }
+    },
+    "被 %lld 个条目使用": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Used by %lld item"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Used by %lld items"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "覆盖保存": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Overwrite and Save"
+          }
+        }
+      }
+    },
+    "设置…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Settings…"
+          }
+        }
+      }
+    },
+    "跟随默认（%@）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Default (%@)"
+          }
+        }
+      }
+    },
+    "跟随默认（终端自己的外观）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Use Default (terminal appearance)"
+          }
+        }
+      }
+    },
+    "转为可编辑条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convert to Editable Item"
+          }
+        }
+      }
+    },
+    "运行": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Run"
+          }
+        }
+      }
+    },
+    "运行测试": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test Run"
+          }
+        }
+      }
+    },
+    "还没有主机。点下方“编辑”添加 Host，保存后切回这里会自动出现。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No hosts yet. Click “Edit” below to add a Host entry. Your changes will appear here when you return after saving."
+          }
+        }
+      }
+    },
+    "还没有自定义终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Custom Terminals"
+          }
+        }
+      }
+    },
+    "这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 %lld 项。改名或调整要在 ssh 配置里改。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This submenu comes from Host names containing / in ~/.ssh/config. Item count: %lld. Rename or rearrange items in the SSH configuration."
+          }
+        }
+      }
+    },
+    "连接信息": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connection Details"
+          }
+        }
+      }
+    },
+    "退出 NeoShuttle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quit NeoShuttle"
+          }
+        }
+      }
+    },
+    "退出码 %lld": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exit code %lld"
+          }
+        }
+      }
+    },
+    "选择左侧的条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Select an Item on the Left"
+          }
+        }
+      }
+    },
+    "通用": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "General"
+          }
+        }
+      }
+    },
+    "通配规则": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wildcard Rule"
+          }
+        }
+      }
+    },
+    "配置中没有条目": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No items in the configuration"
+          }
+        }
+      }
+    },
+    "配置文件": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Configuration File"
+          }
+        }
+      }
+    },
+    "配置文件在别处被修改过": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The configuration file was modified elsewhere"
+          }
+        }
+      }
+    },
+    "配置文件无法解析": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Parse Configuration File"
+          }
+        }
+      }
+    },
+    "重做": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Redo"
+          }
+        }
+      }
+    },
+    "重新在菜单中显示": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Show in Menu Again"
+          }
+        }
+      }
+    },
+    "重新读取": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload"
+          }
+        }
+      }
+    },
+    "重新载入": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reload"
+          }
+        }
+      }
+    },
+    "隐藏 NeoShuttle": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hide NeoShuttle"
+          }
+        }
+      }
+    },
+    "页面": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Page"
+          }
+        }
+      }
+    },
+    "顶层": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Top Level"
+          }
+        }
+      }
+    },
+    "顶层必须是 JSON 对象": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The top level must be a JSON object"
+          }
+        }
+      }
+    },
+    "默认终端": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Default Terminal"
+          }
+        }
+      }
+    },
+    "（未命名分组）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(Untitled Group)"
+          }
+        }
+      }
+    },
+    "（未命名）": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(Untitled)"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

@@ -1242,17 +1242,6 @@
         }
       }
     },
-    "应用名": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "AppName"
-          }
-        }
-      }
-    },
     "应用名或 bundle id，留空则用名称": {
       "extractionState": "manual",
       "localizations": {

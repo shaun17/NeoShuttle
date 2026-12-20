@@ -342,7 +342,7 @@ final class ConfigEditorStore {
             name = String(localized: "新终端 \(number)")
             number += 1
         }
-        let terminal = CustomTerminalSpec(name: name, launch: "open -na \(String(localized: "应用名")) --args -e /bin/zsh -lic {cmd}")
+        let terminal = CustomTerminalSpec(name: name, launch: "open -na AppName --args -e /bin/zsh -lic {cmd}")
         document.customTerminals.append(terminal)
         terminalSelection = terminal.id
     }

@@ -57,7 +57,7 @@ final class ConfigEditorStore {
 
     func revert() {
         document = saved
-        status = "已放弃未保存的修改"
+        status = String(localized: "已放弃未保存的修改")
     }
 
     @discardableResult
@@ -66,10 +66,10 @@ final class ConfigEditorStore {
         let url = ConfigStore.configURL
         if let loaded = loadedModification, let current = Self.modificationDate(url), current > loaded {
             let alert = NSAlert()
-            alert.messageText = "配置文件在别处被修改过"
-            alert.informativeText = "保存会覆盖那些修改。也可以先放弃这里的编辑，重新载入文件。"
-            alert.addButton(withTitle: "覆盖保存")
-            alert.addButton(withTitle: "取消")
+            alert.messageText = String(localized: "配置文件在别处被修改过")
+            alert.informativeText = String(localized: "保存会覆盖那些修改。也可以先放弃这里的编辑，重新载入文件。")
+            alert.addButton(withTitle: String(localized: "覆盖保存"))
+            alert.addButton(withTitle: String(localized: "取消"))
             guard alert.runModal() == .alertFirstButtonReturn else { return false }
         }
         do {
@@ -83,7 +83,7 @@ final class ConfigEditorStore {
             try document.serialized().write(to: url, options: .atomic)
             saved = document
             loadedModification = Self.modificationDate(url)
-            status = "已保存 \(Date().formatted(date: .omitted, time: .standard))"
+            status = String(localized: "已保存 \(Date().formatted(date: .omitted, time: .standard))")
             return true
         } catch {
             Launcher.present(error)
@@ -100,13 +100,13 @@ final class ConfigEditorStore {
     }
 
     func addEntry() {
-        let entry = ConfigEntry(name: "新条目", command: "")
+        let entry = ConfigEntry(name: String(localized: "新条目"), command: "")
         document.insert(.entry(entry), into: insertionGroup)
         hostSelection = entry.id
     }
 
     func addGroup() {
-        let group = ConfigGroup(name: "新分组")
+        let group = ConfigGroup(name: String(localized: "新分组"))
         document.insert(.group(group), into: insertionGroup)
         hostSelection = group.id
     }
@@ -114,7 +114,7 @@ final class ConfigEditorStore {
     func duplicate(_ id: UUID) {
         guard let source = document.entry(id) else { return }
         var name = source.menuName
-        name.title += " 副本"
+        name.title = String(localized: "\(name.title) 副本")
         name.separatorAfter = false
         let copy = ConfigEntry(name: name.raw, command: source.command, from: source)
         document.insert(.entry(copy), into: document.parentGroup(of: id))
@@ -125,10 +125,10 @@ final class ConfigEditorStore {
         guard document.node(id) != nil else { return }
         if case .group(let group) = document.node(id), group.entryCount > 0 {
             let alert = NSAlert()
-            alert.messageText = "删除分组“\(group.menuName.title)”？"
-            alert.informativeText = "分组里的 \(group.entryCount) 个条目会一起删除。保存前都可以放弃修改。"
-            alert.addButton(withTitle: "删除")
-            alert.addButton(withTitle: "取消")
+            alert.messageText = String(localized: "删除分组“\(group.menuName.title)”？")
+            alert.informativeText = String(localized: "分组里的 \(group.entryCount) 个条目会一起删除。保存前都可以放弃修改。")
+            alert.addButton(withTitle: String(localized: "删除"))
+            alert.addButton(withTitle: String(localized: "取消"))
             guard alert.runModal() == .alertFirstButtonReturn else { return }
         }
         let parent = document.parentGroup(of: id)
@@ -336,13 +336,13 @@ final class ConfigEditorStore {
     // MARK: Custom terminals
 
     func addTerminal() {
-        var name = "新终端"
+        var name = String(localized: "新终端")
         var number = 2
         while document.customTerminals.contains(where: { $0.name == name }) {
-            name = "新终端 \(number)"
+            name = String(localized: "新终端 \(number)")
             number += 1
         }
-        let terminal = CustomTerminalSpec(name: name, launch: "open -na 应用名 --args -e /bin/zsh -lic {cmd}")
+        let terminal = CustomTerminalSpec(name: name, launch: "open -na AppName --args -e /bin/zsh -lic {cmd}")
         document.customTerminals.append(terminal)
         terminalSelection = terminal.id
     }
@@ -374,7 +374,7 @@ final class ConfigEditorStore {
             let config = try ShuttleConfig.parse(document.serialized())
             guard let target = config.resolveTerminal(name) else { return }
             let request = TerminalRequest(
-                terminal: target, command: "echo NeoShuttle 测试成功", mode: .tab, theme: nil, title: "NeoShuttle 测试")
+                terminal: target, command: "echo \(ShellQuote.quote(String(localized: "NeoShuttle 测试成功")))", mode: .tab, theme: nil, title: String(localized: "NeoShuttle 测试"))
             launcher.launch(.run(request))
         } catch {
             Launcher.present(error)
@@ -386,9 +386,9 @@ final class ConfigEditorStore {
     /// Built-in terminals plus custom ones, with what the menu shows for each.
     var terminalChoices: [(value: String, label: String)] {
         let builtin = TerminalKind.allCases.map { kind in
-            (kind.rawValue, AppLocator.isInstalled(kind) ? kind.rawValue : "\(kind.rawValue)（未安装）")
+            (kind.rawValue, AppLocator.isInstalled(kind) ? kind.rawValue : String(localized: "\(kind.rawValue)（未安装）"))
         }
-        let custom = document.customTerminals.map { ($0.name, "\($0.name)（自定义）") }
+        let custom = document.customTerminals.map { ($0.name, String(localized: "\($0.name)（自定义）")) }
         return builtin + custom
     }
 

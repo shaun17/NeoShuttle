@@ -12,7 +12,7 @@ final class SettingsWindowController: NSWindowController, NSWindowDelegate {
         // Lets the SwiftUI .toolbar (the page switcher) appear in the window's title bar.
         hosting.sceneBridgingOptions = [.toolbars]
         let window = NSWindow(contentViewController: hosting)
-        window.title = "NeoShuttle 设置"
+        window.title = String(localized: "NeoShuttle 设置")
         window.styleMask = [.titled, .closable, .miniaturizable, .resizable]
         window.toolbarStyle = .unified
         window.setContentSize(Self.defaultSize)
@@ -71,11 +71,11 @@ final class SettingsWindowController: NSWindowController, NSWindowDelegate {
     func windowShouldClose(_ sender: NSWindow) -> Bool {
         guard store.isDirty else { return true }
         let alert = NSAlert()
-        alert.messageText = "保存对配置的修改吗？"
-        alert.informativeText = "不保存的话，这些修改会丢失。"
-        alert.addButton(withTitle: "保存")
-        alert.addButton(withTitle: "不保存")
-        alert.addButton(withTitle: "取消")
+        alert.messageText = String(localized: "保存对配置的修改吗？")
+        alert.informativeText = String(localized: "不保存的话，这些修改会丢失。")
+        alert.addButton(withTitle: String(localized: "保存"))
+        alert.addButton(withTitle: String(localized: "不保存"))
+        alert.addButton(withTitle: String(localized: "取消"))
         switch alert.runModal() {
         case .alertFirstButtonReturn: return store.save()
         case .alertSecondButtonReturn:

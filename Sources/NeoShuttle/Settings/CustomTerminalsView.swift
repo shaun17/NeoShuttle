@@ -102,7 +102,7 @@ private struct TerminalEditor: View {
                     LabeledContent("等待时间") {
                         HStack {
                             Slider(value: $terminal.delay, in: 0.2...5, step: 0.1)
-                            Text(terminal.delay.formatted(.number.precision(.fractionLength(1))) + " 秒")
+                            Text(String(localized: "\(terminal.delay.formatted(.number.precision(.fractionLength(1)))) 秒"))
                                 .monospacedDigit()
                                 .frame(width: 52, alignment: .trailing)
                         }
@@ -116,7 +116,7 @@ private struct TerminalEditor: View {
 
             Section {
                 HStack {
-                    Text("被 \(usageCount) 个条目使用").foregroundStyle(.secondary)
+                    Text(String(localized: "被 \(usageCount) 个条目使用")).foregroundStyle(.secondary)
                     Spacer()
                     Button("测试") { store.testTerminal(terminal.name) }
                         .help("用当前（未保存的）设置在新标签执行 echo")
@@ -128,12 +128,12 @@ private struct TerminalEditor: View {
 
     private var nameProblem: String? {
         let trimmed = name.trimmingCharacters(in: .whitespaces)
-        if trimmed.isEmpty { return "名称不能为空" }
+        if trimmed.isEmpty { return String(localized: "名称不能为空") }
         if store.document.customTerminals.contains(where: { $0.id != terminal.id && $0.name.lowercased() == trimmed.lowercased() }) {
-            return "已有同名的自定义终端"
+            return String(localized: "已有同名的自定义终端")
         }
         if TerminalKind(configValue: trimmed) != nil {
-            return "与内置终端同名：使用这个名字的地方会改用这里的定义"
+            return String(localized: "与内置终端同名：使用这个名字的地方会改用这里的定义")
         }
         return nil
     }

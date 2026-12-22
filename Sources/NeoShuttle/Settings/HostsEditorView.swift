@@ -101,7 +101,7 @@ struct HostsEditorView: View {
     private var countSummary: String {
         let entries = ConfigGroup(name: "", children: store.document.hosts).entryCount
         let ssh = store.visibleSSHHosts.count
-        return ssh > 0 ? "\(entries) 个条目 · \(ssh) 台 SSH 主机" : "\(entries) 个条目"
+        return ssh > 0 ? String(localized: "\(entries) 个条目 · \(ssh) 台 SSH 主机") : String(localized: "\(entries) 个条目")
     }
 
     private func find(_ id: UUID, in rows: [HostRow]) -> HostRow? {
@@ -147,11 +147,11 @@ struct HostRow: Identifiable, Hashable {
         switch node {
         case .entry(let entry):
             let name = entry.menuName
-            return HostRow(id: entry.id, sortName: entry.name, title: name.title.isEmpty ? "（未命名）" : name.title,
+            return HostRow(id: entry.id, sortName: entry.name, title: name.title.isEmpty ? String(localized: "（未命名）") : name.title,
                            detail: entry.terminal, kind: .entry, separatorAfter: name.separatorAfter, children: nil)
         case .group(let group):
             let name = group.menuName
-            return HostRow(id: group.id, sortName: group.name, title: name.title.isEmpty ? "（未命名分组）" : name.title,
+            return HostRow(id: group.id, sortName: group.name, title: name.title.isEmpty ? String(localized: "（未命名分组）") : name.title,
                            detail: nil, kind: .group, separatorAfter: name.separatorAfter,
                            children: group.children.map(row))
         }
@@ -206,7 +206,7 @@ private struct HostRowLabel: View {
                     .help("此项后有分隔线")
             }
         }
-        .help(row.kind == .ssh ? "来自 ~/.ssh/config，只读" : "")
+        .help(row.kind == .ssh ? String(localized: "来自 ~/.ssh/config，只读") : "")
     }
 
     private var icon: String {
@@ -243,18 +243,18 @@ private struct EntryEditor: View {
 
             Section("在哪里打开") {
                 Picker("终端", selection: terminal) {
-                    Text("跟随默认（\(store.canonicalTerminal(store.document.string("terminal")) ?? "Terminal")）")
+                    Text(String(localized: "跟随默认（\(store.canonicalTerminal(store.document.string("terminal")) ?? "Terminal")）"))
                         .tag(String?.none)
                     Divider()
                     ForEach(store.terminalChoices, id: \.value) { choice in
                         Text(choice.label).tag(String?.some(choice.value))
                     }
                     if let unknown = unknownTerminal {
-                        Text("\(unknown)（不支持）").tag(String?.some(unknown))
+                        Text(String(localized: "\(unknown)（不支持）")).tag(String?.some(unknown))
                     }
                 }
                 Picker("位置", selection: $entry.mode) {
-                    Text("跟随默认（\(ModeChoice.label(store.document.string("open_in") == "new" ? "new" : "tab"))）")
+                    Text(String(localized: "跟随默认（\(ModeChoice.label(store.document.string("open_in") == "new" ? "new" : "tab"))）"))
                         .tag(String?.none)
                     Divider()
                     ForEach(ModeChoice.all, id: \.value) { choice in
@@ -264,7 +264,7 @@ private struct EntryEditor: View {
                 ThemePicker(value: $entry.theme, terminals: themeTerminals,
                             noneLabel: inheritedTheme, store: store)
                 if themeTerminals.isEmpty {
-                    Text("\(effectiveTerminal) 不支持按名字切换外观，主题只对 Terminal 和 iTerm 有效。")
+                    Text(String(localized: "\(effectiveTerminal) 不支持按名字切换外观，主题只对 Terminal 和 iTerm 有效。"))
                         .font(.caption)
                         .foregroundStyle(.secondary)
                 }
@@ -305,14 +305,14 @@ private struct EntryEditor: View {
 
     private var inheritedTheme: String {
         let global = store.document.string("default_theme").flatMap { $0.isEmpty ? nil : $0 }
-        return global.map { "跟随默认（\($0)）" } ?? "跟随默认（终端自己的外观）"
+        return global.map { String(localized: "跟随默认（\($0)）") } ?? String(localized: "跟随默认（终端自己的外观）")
     }
 
     private var commandHint: String {
         if entry.usesSeedmuxCommand {
-            return "此条目来自旧的 Seedmux 转接配置，编辑的是 seedmux_command，原来的 cmd 链接保持不变。"
+            return String(localized: "此条目来自旧的 Seedmux 转接配置，编辑的是 seedmux_command，原来的 cmd 链接保持不变。")
         }
-        return "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。"
+        return String(localized: "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。")
     }
 
     /// Stored values like "Seedmux.app" are shown as the canonical "Seedmux".
@@ -341,7 +341,7 @@ private struct GroupEditor: View {
         Form {
             Section {
                 TextField("分组名称", text: $group.menuName.title)
-                LabeledContent("包含条目", value: "\(group.entryCount) 个")
+                LabeledContent("包含条目", value: String(localized: "\(group.entryCount) 个"))
             }
             Section("菜单") {
                 Picker("所在分组", selection: $parent) {
@@ -396,7 +396,7 @@ private struct SSHHostDetail: View {
         Form {
             Section {
                 LabeledContent("菜单名称", value: item.leaf)
-                LabeledContent("菜单位置", value: item.groups.isEmpty ? "顶层" : item.groups.joined(separator: " / "))
+                LabeledContent("菜单位置", value: item.groups.isEmpty ? String(localized: "顶层") : item.groups.joined(separator: " / "))
                 LabeledContent("执行命令") {
                     Text(item.command).font(.system(.body, design: .monospaced)).textSelection(.enabled)
                 }
@@ -423,8 +423,8 @@ private struct SSHHostDetail: View {
             }
 
             Section("打开方式") {
-                LabeledContent("终端", value: "跟随默认（\(store.canonicalTerminal(store.document.string("terminal")) ?? "Terminal")）")
-                LabeledContent("位置", value: "跟随默认（\(ModeChoice.label(store.document.string("open_in") == "new" ? "new" : "tab"))）")
+                LabeledContent("终端", value: String(localized: "跟随默认（\(store.canonicalTerminal(store.document.string("terminal")) ?? "Terminal")）"))
+                LabeledContent("位置", value: String(localized: "跟随默认（\(ModeChoice.label(store.document.string("open_in") == "new" ? "new" : "tab"))）"))
                 Text("想单独指定终端或位置，可以“转为可编辑条目”。")
                     .font(.caption)
                     .foregroundStyle(.secondary)
@@ -467,7 +467,7 @@ private struct SSHGroupDetail: View {
         ContentUnavailableView {
             Label(row.title, systemImage: "folder.badge.gearshape")
         } description: {
-            Text("这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 \(row.children?.count ?? 0) 项。改名或调整要在 ssh 配置里改。")
+            Text(String(localized: "这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 \(row.children?.count ?? 0) 项。改名或调整要在 ssh 配置里改。"))
         } actions: {
             Button("打开 ~/.ssh/config") { store.openSSHConfig() }
         }

@@ -33,7 +33,7 @@ struct GeneralSettingsView: View {
                     Text(choice.label).tag(choice.value)
                 }
                 if let unknown = unknownTerminal {
-                    Text("\(unknown)（不支持）").tag(unknown)
+                    Text(String(localized: "\(unknown)（不支持）")).tag(unknown)
                 }
             } label: {
                 Text("默认终端")
@@ -52,7 +52,7 @@ struct GeneralSettingsView: View {
                     Image(systemName: "info.circle").foregroundStyle(.orange)
                     Text(modeOverrideSummary)
                         .foregroundStyle(.secondary)
-                        .help(modeOverrides.map { "\($0.menuName.title)：\(ModeChoice.label($0.mode ?? ""))" }
+                        .help(modeOverrides.map { String(localized: "\($0.menuName.title)：\(ModeChoice.label($0.mode ?? ""))") }
                             .joined(separator: "\n"))
                     Spacer()
                     Button("全部改为跟随默认") {
@@ -63,7 +63,7 @@ struct GeneralSettingsView: View {
                 .transition(.opacity.combined(with: .move(edge: .top)))
             }
             ThemePicker(value: defaultTheme, terminals: [.terminal, .iTerm],
-                        noneLabel: "不设置", subtitle: themeHint, store: store)
+                        noneLabel: String(localized: "不设置"), subtitle: themeHint, store: store)
         }
     }
 
@@ -81,7 +81,7 @@ struct GeneralSettingsView: View {
                 Text("菜单条目和这里的设置都保存在这个文件里")
             }
             Picker(selection: editorSelection) {
-                Text("系统默认（\(systemJSONEditor)）").tag(Self.systemEditor)
+                Text(String(localized: "系统默认（\(systemJSONEditor)）")).tag(Self.systemEditor)
                 Divider()
                 ForEach(EditorChoice.installed, id: \.self) { name in
                     Text(name).tag(name)
@@ -147,7 +147,7 @@ struct GeneralSettingsView: View {
                         Text("忽略关键词")
                     }
                 } label: {
-                    Text(ignoredCount > 0 ? "忽略规则（\(ignoredCount) 台已隐藏）" : "忽略规则")
+                    Text(ignoredCount > 0 ? String(localized: "忽略规则（\(ignoredCount) 台已隐藏）") : String(localized: "忽略规则"))
                         .contentTransition(.numericText())
                 }
                 .transition(.opacity)
@@ -179,7 +179,7 @@ struct GeneralSettingsView: View {
             }
             Toggle(isOn: $showDockIcon) {
                 Text("在 Dock 中常驻图标")
-                Text(showDockIcon ? "点击 Dock 图标打开设置" : "关闭时只在设置窗口打开期间显示")
+                Text(showDockIcon ? String(localized: "点击 Dock 图标打开设置") : String(localized: "关闭时只在设置窗口打开期间显示"))
             }
             .onChange(of: showDockIcon) { _, enabled in
                 AppPreferences.showDockIcon = enabled
@@ -198,26 +198,26 @@ struct GeneralSettingsView: View {
 
     private var modeOverrideSummary: String {
         let names = modeOverrides.map(\.menuName.title)
-        let shown = names.prefix(2).joined(separator: "、")
+        let shown = names.prefix(2).joined(separator: String(localized: "、"))
         return names.count > 2
-            ? "\(shown) 等 \(names.count) 个条目单独设置了位置，不跟随这里"
-            : "\(shown) 单独设置了位置，不跟随这里"
+            ? String(localized: "\(shown) 等 \(names.count) 个条目单独设置了位置，不跟随这里")
+            : String(localized: "\(shown) 单独设置了位置，不跟随这里")
     }
 
     private var themeHint: String {
-        guard store.themeTerminal(nil) == nil else { return "Terminal 描述文件或 iTerm Profile" }
+        guard store.themeTerminal(nil) == nil else { return String(localized: "Terminal 描述文件或 iTerm Profile") }
         let current = store.canonicalTerminal(store.document.string("terminal")) ?? "Terminal"
-        return "\(current) 不使用主题，只影响指定了 Terminal / iTerm 的条目"
+        return String(localized: "\(current) 不使用主题，只影响指定了 Terminal / iTerm 的条目")
     }
 
     private var sshSummary: String {
         let hosts = store.sshHosts.filter { store.sshStatus($0) != .pattern }
         guard store.showsSSHHosts else {
-            return hosts.isEmpty ? "关闭" : "关闭（文件中有 \(hosts.count) 台主机）"
+            return hosts.isEmpty ? String(localized: "ssh.disabled", defaultValue: "关闭") : String(localized: "关闭（文件中有 \(hosts.count) 台主机）")
         }
-        guard !hosts.isEmpty else { return "文件中还没有主机" }
+        guard !hosts.isEmpty else { return String(localized: "文件中还没有主机") }
         let shown = store.visibleSSHHosts.count
-        return shown == hosts.count ? "\(shown) 台主机已加入菜单" : "\(shown) / \(hosts.count) 台主机已加入菜单"
+        return shown == hosts.count ? String(localized: "\(shown) 台主机已加入菜单") : String(localized: "\(shown) / \(hosts.count) 台主机已加入菜单")
     }
 
     private var ignoredCount: Int {
@@ -230,7 +230,7 @@ struct GeneralSettingsView: View {
     }
 
     private var systemJSONEditor: String {
-        guard let app = NSWorkspace.shared.urlForApplication(toOpen: UTType.json) else { return "未设置" }
+        guard let app = NSWorkspace.shared.urlForApplication(toOpen: UTType.json) else { return String(localized: "未设置") }
         return FileManager.default.displayName(atPath: app.path).replacingOccurrences(of: ".app", with: "")
     }
 
@@ -386,7 +386,7 @@ private struct SSHHostRow: View {
                         .contentTransition(.symbolEffect(.replace))
                         .frame(width: 20)
                 }
-                .help(shown ? "在菜单中隐藏" : "重新在菜单中显示")
+                .help(shown ? String(localized: "在菜单中隐藏") : String(localized: "重新在菜单中显示"))
             }
             Button {
                 store.openSSHConfig(file: host.file)
@@ -406,16 +406,16 @@ private struct SSHHostRow: View {
         var text = options["hostname"] ?? host.alias
         if let user = options["user"] { text = "\(user)@\(text)" }
         if let port = options["port"], port != "22" { text += ":\(port)" }
-        if let jump = options["proxyjump"] { text += "  经由 \(jump)" }
+        if let jump = options["proxyjump"] { text += String(localized: "  经由 \(jump)") }
         return text
     }
 
     private func badge(_ status: SSHHostStatus) -> String? {
         switch status {
         case .shown: nil
-        case .hiddenByName: "已隐藏"
-        case .hiddenByKeyword(let keyword): "含“\(keyword)”"
-        case .pattern: "通配规则"
+        case .hiddenByName: String(localized: "已隐藏")
+        case .hiddenByKeyword(let keyword): String(localized: "含“\(keyword)”")
+        case .pattern: String(localized: "通配规则")
         }
     }
 }

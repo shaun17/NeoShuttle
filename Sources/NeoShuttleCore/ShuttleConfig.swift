@@ -22,8 +22,8 @@ public struct ShuttleConfig: Sendable {
 
         public var errorDescription: String? {
             switch self {
-            case .invalidJSON(let reason): "JSON 格式错误：\(reason)"
-            case .notAnObject: "顶层必须是 JSON 对象"
+            case .invalidJSON(let reason): String(localized: "JSON 格式错误：\(reason)")
+            case .notAnObject: String(localized: "顶层必须是 JSON 对象")
             }
         }
     }
@@ -49,7 +49,7 @@ public struct ShuttleConfig: Sendable {
         } else {
             // The original treated anything that wasn't iTerm as Terminal.app.
             terminal = .builtin(.terminal)
-            warnings.append("不支持的终端 “\(terminalSetting)”，已改用 Terminal；可在 custom_terminals 中定义它")
+            warnings.append(String(localized: "不支持的终端 “\(terminalSetting)”，已改用 Terminal；可在 custom_terminals 中定义它"))
         }
         // Like the original, only "tab" and "new" are valid defaults; anything else means "tab".
         let openIn: OpenMode = switch (json["open_in"] as? String).flatMap(OpenMode.init(configValue:)) {
@@ -138,7 +138,7 @@ public struct ShuttleConfig: Sendable {
     private static func parseCustomTerminals(_ value: Any?, warnings: inout [String]) -> [CustomTerminal] {
         guard let value else { return [] }
         guard let table = value as? [String: Any] else {
-            warnings.append("custom_terminals 必须是对象")
+            warnings.append(String(localized: "custom_terminals 必须是对象"))
             return []
         }
         var result: [CustomTerminal] = []
@@ -146,7 +146,7 @@ public struct ShuttleConfig: Sendable {
             let spec = table[name] as? [String: Any] ?? [:]
             if let template = (spec["launch"] as? String).flatMap(\.nonEmpty) {
                 if !template.contains("{cmd}") {
-                    warnings.append("自定义终端 “\(name)” 的 launch 里没有 {cmd}，命令不会被传入")
+                    warnings.append(String(localized: "自定义终端 “\(name)” 的 launch 里没有 {cmd}，命令不会被传入"))
                 }
                 result.append(CustomTerminal(name: name, method: .launch(template: template)))
             } else if spec["keystroke"] as? Bool == true {
@@ -154,7 +154,7 @@ public struct ShuttleConfig: Sendable {
                 let delay = (spec["delay"] as? Double).map { min(max($0, 0), 10) } ?? 0.8
                 result.append(CustomTerminal(name: name, method: .keystroke(app: app, delay: delay)))
             } else {
-                warnings.append("自定义终端 “\(name)” 需要 launch 模板，或 \"keystroke\": true")
+                warnings.append(String(localized: "自定义终端 “\(name)” 需要 launch 模板，或 \"keystroke\": true"))
             }
         }
         return result
@@ -174,7 +174,7 @@ public struct ShuttleConfig: Sendable {
                 if let setting = (item["terminal"] as? String).flatMap(\.nonEmpty) {
                     terminal = resolve(setting)
                     if terminal == nil {
-                        warnings.append("“\(name)” 的终端 “\(setting)” 不支持，已改用默认终端")
+                        warnings.append(String(localized: "“\(name)” 的终端 “\(setting)” 不支持，已改用默认终端"))
                     }
                 }
                 let entry = HostEntry(

@@ -64,7 +64,7 @@ private struct LoadErrorView: View {
         ContentUnavailableView {
             Label("配置文件无法解析", systemImage: "exclamationmark.triangle")
         } description: {
-            Text("\(message)\n修好之前这里不能编辑，以免保存时覆盖原文件。")
+            Text(String(localized: "\(message)\n修好之前这里不能编辑，以免保存时覆盖原文件。"))
         } actions: {
             Button("用编辑器打开") { NSWorkspace.shared.open(ConfigStore.configURL) }
             Button("重新载入") { store.reload() }
@@ -76,7 +76,7 @@ private struct LoadErrorView: View {
 /// Shared pieces for the entry editor and the general settings.
 enum ModeChoice {
     static let all: [(value: String, label: String)] = [
-        ("new", "新窗口"), ("tab", "新标签页"), ("current", "当前窗口"), ("split", "分屏"),
+        ("new", String(localized: "新窗口")), ("tab", String(localized: "新标签页")), ("current", String(localized: "当前窗口")), ("split", String(localized: "分屏")),
     ]
 
     static func label(_ value: String) -> String {
@@ -107,7 +107,7 @@ struct ThemePicker: View {
             if terminals.contains(.terminal), !store.terminalProfiles.isEmpty {
                 Section("Terminal 描述文件") {
                     ForEach(store.terminalProfiles, id: \.self) { name in
-                        Text(name == store.terminalDefaultProfile ? "\(name)（Terminal 当前默认）" : name)
+                        Text(name == store.terminalDefaultProfile ? String(localized: "\(name)（Terminal 当前默认）") : name)
                             .tag(String?.some(name))
                     }
                 }
@@ -122,7 +122,7 @@ struct ThemePicker: View {
             if let missing {
                 Section {
                     // With no supporting terminal nothing is offered, so the name isn't "missing".
-                    Text(terminals.isEmpty ? missing : "\(missing)（未找到）").tag(String?.some(missing))
+                    Text(terminals.isEmpty ? missing : String(localized: "\(missing)（未找到）")).tag(String?.some(missing))
                 }
             }
         } label: {

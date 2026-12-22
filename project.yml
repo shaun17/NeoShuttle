@@ -15,8 +15,13 @@ settings:
     SWIFT_VERSION: "6.0"
     CODE_SIGN_STYLE: Automatic
     ENABLE_HARDENED_RUNTIME: YES
-    MARKETING_VERSION: "1.1.0"
-    CURRENT_PROJECT_VERSION: "3"
+    MARKETING_VERSION: "1.2.0"
+    CURRENT_PROJECT_VERSION: "4"
+
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.11.0
 
 targets:
   NeoShuttleCore:
@@ -36,6 +41,7 @@ targets:
       - path: Sources/NeoShuttle
     dependencies:
       - target: NeoShuttleCore
+      - package: Sparkle
     entitlements:
       path: Config/NeoShuttle.entitlements
       properties:
@@ -52,6 +58,15 @@ targets:
         NSAppleEventsUsageDescription: "NeoShuttle 需要控制终端应用，才能执行你在菜单中选择的命令。"
         NSAppTransportSecurity:
           NSAllowsLocalNetworking: true
+        # Updates: the feed is an asset of the latest GitHub release, and both the feed and
+        # the DMG must carry a signature made with the private key matching SUPublicEDKey.
+        SUFeedURL: https://github.com/shaun17/NeoShuttle/releases/latest/download/appcast.xml
+        SUPublicEDKey: NvwqmqWDZFMbRURfwT0vjaiExRq3XqNU4282OgRJTgE=
+        SUEnableAutomaticChecks: true
+        SUAutomaticallyUpdate: false
+        SURequireSignedFeed: true
+        SURequireFeedBundleIdentifier: true
+        SUVerifyUpdateBeforeExtraction: true
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: $(BUNDLE_ID_PREFIX).neoshuttle

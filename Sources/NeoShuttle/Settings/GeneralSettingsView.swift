@@ -6,6 +6,8 @@ struct GeneralSettingsView: View {
     @Bindable var store: ConfigEditorStore
     @State private var launchAtLogin = LoginItem.isEnabled
     @State private var showDockIcon = AppPreferences.showDockIcon
+    @State private var checksForUpdates = Updater.shared.checksAutomatically
+    @State private var installsUpdates = Updater.shared.installsAutomatically
     @State private var customEditor = false
     @State private var showIgnoreRules = false
     @State private var refreshTick = 0
@@ -185,6 +187,19 @@ struct GeneralSettingsView: View {
                 AppPreferences.showDockIcon = enabled
                 // This window is open, so the icon stays until it closes either way.
                 AppPreferences.applyActivationPolicy(settingsOpen: true)
+            }
+            Toggle(isOn: $checksForUpdates.animation(.snappy)) {
+                Text("自动检查更新")
+                Text("每天从 GitHub 检查一次新版本")
+            }
+            .onChange(of: checksForUpdates) { _, enabled in Updater.shared.checksAutomatically = enabled }
+            if checksForUpdates {
+                Toggle(isOn: $installsUpdates) {
+                    Text("自动下载并安装")
+                    Text("下载后在退出 NeoShuttle 时安装")
+                }
+                .onChange(of: installsUpdates) { _, enabled in Updater.shared.installsAutomatically = enabled }
+                .transition(.opacity.combined(with: .move(edge: .top)))
             }
         }
     }

@@ -570,6 +570,17 @@
         }
       }
     },
+    "下载后在退出 NeoShuttle 时安装": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Updates are installed when you quit NeoShuttle"
+          }
+        }
+      }
+    },
     "不保存": {
       "extractionState": "manual",
       "localizations": {
@@ -1264,6 +1275,17 @@
         }
       }
     },
+    "当前版本是 NeoShuttle %@。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You have NeoShuttle %@."
+          }
+        }
+      }
+    },
     "当前窗口": {
       "extractionState": "manual",
       "localizations": {
@@ -1605,6 +1627,39 @@
         }
       }
     },
+    "无法验证更新信息": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Verify Update Information"
+          }
+        }
+      }
+    },
+    "暂时无法检查更新": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to Check for Updates"
+          }
+        }
+      }
+    },
+    "更新到 %@…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Update to %@…"
+          }
+        }
+      }
+    },
     "最小化": {
       "extractionState": "manual",
       "localizations": {
@@ -1682,6 +1737,17 @@
         }
       }
     },
+    "检查更新…": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for Updates…"
+          }
+        }
+      }
+    },
     "模拟按键": {
       "extractionState": "manual",
       "localizations": {
@@ -1733,6 +1799,39 @@
           "stringUnit": {
             "state": "translated",
             "value": "Each item can override this setting"
+          }
+        }
+      }
+    },
+    "每天从 GitHub 检查一次新版本": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Checks GitHub for a new version once a day"
+          }
+        }
+      }
+    },
+    "没有可用的更新": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No Updates Available"
+          }
+        }
+      }
+    },
+    "没有安装任何内容。请稍后再试，或到 GitHub 查看最新版本。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nothing was installed. Try again later, or check GitHub for the latest version."
           }
         }
       }
@@ -2034,6 +2133,28 @@
         }
       }
     },
+    "自动下载并安装": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Download and Install Automatically"
+          }
+        }
+      }
+    },
+    "自动检查更新": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check for Updates Automatically"
+          }
+        }
+      }
+    },
     "自定义终端": {
       "extractionState": "manual",
       "localizations": {
@@ -2196,6 +2317,17 @@
           "stringUnit": {
             "state": "translated",
             "value": "Settings…"
+          }
+        }
+      }
+    },
+    "请检查网络连接，稍后再试。": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check your internet connection and try again later."
           }
         }
       }

@@ -58,9 +58,9 @@ NeoShuttle 是一个 macOS 菜单栏工具。你把常用的 SSH 登录、脚本
 
 发布的 DMG 都经过 Developer ID 签名和 Apple 公证，双击即可打开。需要 macOS 14 或更高版本。
 
-界面支持简体中文和英语，默认跟随 macOS 的语言设置。也可以在「系统设置 › 通用 › 语言与地区 › 应用程序」中为 NeoShuttle 单独选择语言，重新启动应用后生效。
+界面支持简体中文和英语，默认跟随 macOS 的语言设置。如果首选语言均不受支持，则使用英语。也可以在「系统设置 › 通用 › 语言与地区 › 应用程序」中为 NeoShuttle 单独选择语言，重新启动应用后生效。
 
-**English:** NeoShuttle follows your macOS language preferences. To use English independently of your system language, select NeoShuttle in System Settings › General › Language & Region › Applications, choose English, and relaunch the app.
+**English:** NeoShuttle follows your macOS language preferences and falls back to English when none of your preferred languages is supported. To use English independently of your system language, select NeoShuttle in System Settings › General › Language & Region › Applications, choose English, and relaunch the app.
 
 ## 快速开始
 
@@ -214,6 +214,8 @@ cp Config/Signing.local.xcconfig.example Config/Signing.local.xcconfig
 ```sh
 xcodebuild -project NeoShuttle.xcodeproj -scheme NeoShuttle test
 ```
+
+生成工程后，可运行 `Scripts/test_localization_fallback.sh` 验证语言选择和回退，无需启动应用。
 
 `NeoShuttleCore` 包含全部纯逻辑（配置解析与写回、ssh_config、转义与模板、提示符识别），由单元测试覆盖；`NeoShuttle` 是菜单栏应用、设置界面和各终端的启动器。
 

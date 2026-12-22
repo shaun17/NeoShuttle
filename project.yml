@@ -49,6 +49,8 @@ targets:
     info:
       path: Config/Info.plist
       properties:
+        # The catalog retains its Chinese source keys; unsupported locales fall back to English.
+        CFBundleDevelopmentRegion: en
         CFBundleDisplayName: NeoShuttle
         CFBundleShortVersionString: $(MARKETING_VERSION)
         CFBundleVersion: $(CURRENT_PROJECT_VERSION)

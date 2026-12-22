@@ -33,5 +33,19 @@
 	<string>NeoShuttle 需要控制终端应用，才能执行你在菜单中选择的命令。</string>
 	<key>NSHumanReadableCopyright</key>
 	<string>MIT License. Inspired by fitztrev/shuttle.</string>
+	<key>SUAutomaticallyUpdate</key>
+	<false/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUFeedURL</key>
+	<string>https://github.com/shaun17/NeoShuttle/releases/latest/download/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>NvwqmqWDZFMbRURfwT0vjaiExRq3XqNU4282OgRJTgE=</string>
+	<key>SURequireFeedBundleIdentifier</key>
+	<true/>
+	<key>SURequireSignedFeed</key>
+	<true/>
+	<key>SUVerifyUpdateBeforeExtraction</key>
+	<true/>
 </dict>
 </plist>

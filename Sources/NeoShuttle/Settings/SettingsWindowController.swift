@@ -68,8 +68,12 @@ final class SettingsWindowController: NSWindowController, NSWindowDelegate {
         window.center()
     }
 
-    func windowShouldClose(_ sender: NSWindow) -> Bool {
+    func windowShouldClose(_ sender: NSWindow) -> Bool { confirmUnsavedChanges() }
+
+    /// False when the user cancels, or when saving fails.
+    func confirmUnsavedChanges() -> Bool {
         guard store.isDirty else { return true }
+        NSApp.activate()
         let alert = NSAlert()
         alert.messageText = String(localized: "保存对配置的修改吗？")
         alert.informativeText = String(localized: "不保存的话，这些修改会丢失。")

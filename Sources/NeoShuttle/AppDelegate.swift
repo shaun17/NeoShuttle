@@ -26,6 +26,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // here, so the icon is drawn from the bundle's artwork instead.
         if let icon = Self.appIcon { NSApp.applicationIconImage = icon }
         AppPreferences.applyActivationPolicy(settingsOpen: false)
+        Updater.shared.start()
         #if DEBUG
         // Lets tests open the settings window the way the menu does: while another app is frontmost.
         DistributedNotificationCenter.default().addObserver(
@@ -135,6 +136,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         #endif
     }
 
+    /// Quitting, including the relaunch that installs an update, must not drop unsaved edits.
+    func applicationShouldTerminate(_ sender: NSApplication) -> NSApplication.TerminateReply {
+        // Looked up rather than read from `settings`, which would create the window just to quit.
+        let open = sender.windows.lazy.compactMap { $0.windowController as? SettingsWindowController }.first
+        return open?.confirmUnsavedChanges() ?? true ? .terminateNow : .terminateCancel
+    }
+
     // Rebuilt on every open, so edits to the config show up without a reload command.
     func menuNeedsUpdate(_ menu: NSMenu) {
         menu.removeAllItems()
@@ -163,6 +171,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         menu.addItem(login)
         menu.addItem(.separator())
         menu.addItem(actionItem(String(localized: "关于 NeoShuttle"), #selector(showAbout)))
+        let update = actionItem(
+            Updater.shared.availableVersion.map { String(localized: "更新到 \($0)…") } ?? String(localized: "检查更新…"),
+            #selector(checkForUpdates))
+        update.isEnabled = Updater.shared.canCheck
+        menu.addItem(update)
         menu.addItem(actionItem(String(localized: "退出 NeoShuttle"), #selector(quit), key: "q"))
     }
 
@@ -222,6 +235,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         submenu("NeoShuttle", [
             // Sent up the responder chain to the app delegate, so both About entries show the link.
             item(String(localized: "关于 NeoShuttle"), #selector(AppDelegate.showAbout), ""),
+            item(String(localized: "检查更新…"), #selector(AppDelegate.checkForUpdates), ""),
             .separator(),
             item(String(localized: "隐藏 NeoShuttle"), #selector(NSApplication.hide(_:)), "h"),
             .separator(),
@@ -317,6 +331,11 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // Passed explicitly: the panel's own lookup returns the blank placeholder in this process.
         if let icon = Self.appIcon { options[.applicationIcon] = icon }
         NSApp.orderFrontStandardAboutPanel(options: options)
+    }
+
+    @objc func checkForUpdates() {
+        // Wait for the status menu to finish closing before taking focus.
+        DispatchQueue.main.async { Updater.shared.checkForUpdates() }
     }
 
     @objc private func quit() {

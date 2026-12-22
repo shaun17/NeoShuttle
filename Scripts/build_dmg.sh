@@ -3,7 +3,9 @@
 #
 #   Scripts/build_dmg.sh                         # development: for installing on your own Macs
 #   RELEASE_MODE=developer-id NOTARY_KEYCHAIN_PROFILE=<profile> Scripts/build_dmg.sh
-#                                                # signed + notarized, for publishing
+#                                                # signed + notarized, for publishing,
+#                                                # plus the Sparkle update feed appcast.xml.
+#                                                # RELEASE_NOTES=<file.md> puts notes in the feed.
 #
 # Signing comes from Config/Signing.local.xcconfig (see the .example next to it).
 # Without it the app is ad-hoc signed, which still installs and runs on this Mac.
@@ -23,6 +25,8 @@ DMG_BACKGROUND_SOURCE="${PROJECT_DIRECTORY}/Branding/DmgBackground.svg"
 DMG_LAYOUT_SCRIPT="${SCRIPT_DIRECTORY}/layout_dmg.applescript"
 BUILD_TMP_DIRECTORY="${PROJECT_DIRECTORY}/build/tmp"
 DIST_DIRECTORY="${PROJECT_DIRECTORY}/dist"
+# Kept between builds; generate_appcast.sh uses the Sparkle tools in it.
+SOURCE_PACKAGES_DIRECTORY="${PROJECT_DIRECTORY}/build/SourcePackages"
 RELEASE_MODE="${RELEASE_MODE:-development}"
 APP_NAME="NeoShuttle"
 
@@ -107,6 +111,7 @@ xcodebuild \
   -scheme "${APP_NAME}" \
   -configuration Release \
   -destination "generic/platform=macOS" \
+  -clonedSourcePackagesDirPath "${SOURCE_PACKAGES_DIRECTORY}" \
   -derivedDataPath "${WORK_DIRECTORY}/DerivedData" \
   -archivePath "${ARCHIVE_PATH}" \
   -allowProvisioningUpdates \
@@ -204,6 +209,11 @@ fi
 hdiutil verify "${WORK_DMG_PATH}" >/dev/null
 mv -f -- "${WORK_DMG_PATH}" "${DMG_PATH}"
 ( cd "${DIST_DIRECTORY}" && shasum -a 256 "${DMG_FILENAME}" > "${SHA256_FILENAME}" )
+
+# The update feed is signed over these exact bytes, so it comes last.
+if [[ "${RELEASE_MODE}" == "developer-id" ]]; then
+  "${SCRIPT_DIRECTORY}/generate_appcast.sh" "${DMG_PATH}" ${RELEASE_NOTES:+"${RELEASE_NOTES}"}
+fi
 
 print "DMG：${DMG_PATH}"
 print "SHA-256：${DIST_DIRECTORY}/${SHA256_FILENAME}"

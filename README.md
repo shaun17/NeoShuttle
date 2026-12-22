@@ -19,6 +19,10 @@
 </p>
 
 <p align="center">
+  <strong>简体中文</strong> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <a href="https://github.com/shaun17/NeoShuttle/releases/latest">下载</a> ·
   <a href="#快速开始">快速开始</a> ·
   <a href="#配置参考">配置参考</a> ·

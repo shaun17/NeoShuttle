@@ -170,7 +170,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         login.state = LoginItem.isEnabled ? .on : .off
         menu.addItem(login)
         menu.addItem(.separator())
-        menu.addItem(actionItem(String(localized: "关于 NeoShuttle"), #selector(showAbout)))
         let update = actionItem(
             Updater.shared.availableVersion.map { String(localized: "更新到 \($0)…") } ?? String(localized: "检查更新…"),
             #selector(checkForUpdates))
@@ -233,7 +232,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
             return item
         }
         submenu("NeoShuttle", [
-            // Sent up the responder chain to the app delegate, so both About entries show the link.
+            // Sent up the responder chain to the app delegate, so the About panel shows the project link.
             item(String(localized: "关于 NeoShuttle"), #selector(AppDelegate.showAbout), ""),
             item(String(localized: "检查更新…"), #selector(AppDelegate.checkForUpdates), ""),
             .separator(),

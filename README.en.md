@@ -58,7 +58,7 @@ It is a native rewrite of [fitztrev/shuttle](https://github.com/fitztrev/shuttle
 
 Released DMGs are signed with a Developer ID and notarized by Apple. macOS 14 or later is required.
 
-The interface is available in English and Simplified Chinese, and follows your macOS language preferences. To choose a language just for NeoShuttle, go to System Settings › General › Language & Region › Applications, then relaunch the app.
+The interface is available in English and Simplified Chinese, follows your macOS language preferences, and falls back to English when none of your preferred languages is supported. To choose a language just for NeoShuttle, go to System Settings › General › Language & Region › Applications, then relaunch the app.
 
 ## Quick start
 
@@ -212,6 +212,8 @@ cp Config/Signing.local.xcconfig.example Config/Signing.local.xcconfig
 ```sh
 xcodebuild -project NeoShuttle.xcodeproj -scheme NeoShuttle test
 ```
+
+After generating the project, run `Scripts/test_localization_fallback.sh` to verify language selection and fallback without launching the app.
 
 `NeoShuttleCore` holds all the pure logic (reading and writing the configuration, ssh_config, escaping and templates, prompt detection) and is covered by unit tests. `NeoShuttle` is the menu bar app, the settings window and the terminal launchers.
 

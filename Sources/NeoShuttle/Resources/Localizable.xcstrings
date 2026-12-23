@@ -9,6 +9,18 @@
             "state": "translated",
             "value": "  via %@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "  %@ 経由"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "  經由 %@"
+          }
         }
       }
     },
@@ -19,6 +31,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@\nEditing is disabled until the file is fixed to prevent overwriting the original."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n元のファイルの上書きを防ぐため、修正されるまでここでは編集できません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\n修正之前無法在此編輯，以免儲存時覆寫原檔案。"
           }
         }
       }
@@ -31,6 +55,18 @@
             "state": "translated",
             "value": "%@ does not use themes. This setting only affects items using Terminal or iTerm."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ はテーマを使用しません。この設定は Terminal / iTerm を指定した項目にのみ適用されます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 不使用主題，只影響指定了 Terminal / iTerm 的項目"
+          }
         }
       }
     },
@@ -41,6 +77,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ does not support switching appearance by name. Themes apply only to Terminal and iTerm."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ は名前による外観の切り替えに対応していません。テーマは Terminal と iTerm でのみ有効です。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 不支援依名稱切換外觀，主題只對 Terminal 和 iTerm 有效。"
           }
         }
       }
@@ -53,6 +101,18 @@
             "state": "translated",
             "value": "%@ Copy"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ のコピー"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 副本"
+          }
         }
       }
     },
@@ -63,6 +123,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Custom opening location (not inherited): %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ は開く場所を個別に設定しているため、この設定には従いません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 單獨設定了位置，不跟隨這裡"
           }
         }
       }
@@ -75,6 +147,18 @@
             "state": "translated",
             "value": "Failed to launch %@: %@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ を起動できませんでした：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 啟動失敗：%@"
+          }
         }
       }
     },
@@ -85,6 +169,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ failed (%lld): %@"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ の実行に失敗しました（%lld）：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 執行失敗（%lld）：%@"
           }
         }
       }
@@ -97,6 +193,18 @@
             "state": "translated",
             "value": "%@ s"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 秒"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 秒"
+          }
         }
       }
     },
@@ -107,6 +215,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ and others (%lld items) use custom opening locations rather than this default"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ など %lld 個の項目は開く場所を個別に設定しているため、この設定には従いません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 等 %lld 個項目單獨設定了位置，不跟隨這裡"
           }
         }
       }
@@ -119,6 +239,18 @@
             "state": "translated",
             "value": "%@ requires simulated keystrokes. Allow NeoShuttle in System Settings › Privacy & Security › Accessibility, then try again."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ではキー入力のシミュレーションが必要です。システム設定 › プライバシーとセキュリティ › アクセシビリティ で NeoShuttle を許可してから、もう一度お試しください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 需要模擬按鍵。請到 系統設定 › 隱私權與安全性 › 輔助使用 中允許 NeoShuttle，然後重試。"
+          }
         }
       }
     },
@@ -129,6 +261,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ (current Terminal default)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（Terminal の現在のデフォルト）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（Terminal 目前預設）"
           }
         }
       }
@@ -141,6 +285,18 @@
             "state": "translated",
             "value": "%@ (unsupported)"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（非対応）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（不支援）"
+          }
         }
       }
     },
@@ -151,6 +307,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ (not installed)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（未インストール）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（未安裝）"
           }
         }
       }
@@ -163,6 +331,18 @@
             "state": "translated",
             "value": "%@ (not found)"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（見つかりません）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（找不到）"
+          }
         }
       }
     },
@@ -173,6 +353,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ (custom)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（カスタム）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（自訂）"
           }
         }
       }
@@ -185,6 +377,18 @@
             "state": "translated",
             "value": "%@: %@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@：%@"
+          }
         }
       }
     },
@@ -196,6 +400,18 @@
             "state": "translated",
             "value": "SSH hosts added: %lld of %lld"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld 台のホストをメニューに追加済み"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld / %lld 台主機已加入選單"
+          }
         }
       }
     },
@@ -206,6 +422,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個"
           }
         }
       }
@@ -230,6 +458,18 @@
               }
             }
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個の項目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個項目"
+          }
         }
       }
     },
@@ -240,6 +480,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Items: %lld · SSH hosts: %lld"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個の項目 · %lld 台の SSH ホスト"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個項目 · %lld 台 SSH 主機"
           }
         }
       }
@@ -264,6 +516,18 @@
               }
             }
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 台のホストをメニューに追加済み"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 台主機已加入選單"
+          }
         }
       }
     },
@@ -274,6 +538,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A / in a Host name creates a submenu. Hiding hosts and ignore rules take effect after saving."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Host 名に含まれる / はサブメニューになります。非表示と除外ルールは保存後に反映されます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Host 名稱裡的 / 會變成子選單；隱藏和忽略規則在儲存後生效。"
           }
         }
       }
@@ -286,6 +562,18 @@
             "state": "translated",
             "value": "Invalid JSON: %@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON の形式が正しくありません：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON 格式錯誤：%@"
+          }
         }
       }
     },
@@ -296,6 +584,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "NeoShuttle Could Not Run the Command"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle はコマンドを実行できませんでした"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle 無法執行指令"
           }
         }
       }
@@ -308,6 +608,18 @@
             "state": "translated",
             "value": "NeoShuttle Test"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle テスト"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle 測試"
+          }
         }
       }
     },
@@ -318,6 +630,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "NeoShuttle test successful"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle のテストに成功しました"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle 測試成功"
           }
         }
       }
@@ -330,6 +654,18 @@
             "state": "translated",
             "value": "NeoShuttle Settings"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle 設定"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle 設定"
+          }
         }
       }
     },
@@ -340,6 +676,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "SSH Hosts"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH ホスト"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SSH 主機"
           }
         }
       }
@@ -352,6 +700,18 @@
             "state": "translated",
             "value": "Seedmux rejected the request %@: %@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux がリクエスト %@ を拒否しました：%@"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux 拒絕了請求 %@：%@"
+          }
         }
       }
     },
@@ -362,6 +722,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "The shell in the new Seedmux tab did not become ready within 20 seconds. The command was not sent."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux の新規タブのシェルが 20 秒以内に準備できませんでした。コマンドは送信されていません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux 新標籤頁的 shell 在 20 秒內沒有就緒；指令尚未送出。"
           }
         }
       }
@@ -374,6 +746,18 @@
             "state": "translated",
             "value": "The Seedmux local control interface is not ready. Make sure Seedmux is running and the local bridge is enabled in Settings › Agent Team."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux のローカル制御インターフェイスの準備ができていません。Seedmux が起動していること、設定 › Agent Team でローカルブリッジが有効になっていることを確認してください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux 本機控制介面未就緒。請確認 Seedmux 已啟動，並在設定 › Agent Team 中保持本機橋接開啟。"
+          }
         }
       }
     },
@@ -384,6 +768,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "The Seedmux local bridge is not running."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux のローカルブリッジが動作していません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux 本機橋接未執行。"
           }
         }
       }
@@ -396,6 +792,18 @@
             "state": "translated",
             "value": "The Seedmux local bridge configuration is invalid."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux のローカルブリッジの設定が無効です。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux 本機橋接設定無效。"
+          }
         }
       }
     },
@@ -406,6 +814,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not bring Seedmux to the foreground. The command was not sent."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux を最前面に表示できませんでした。コマンドは送信されていません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法將 Seedmux 切換到最前方，指令尚未送出。"
           }
         }
       }
@@ -418,6 +838,18 @@
             "state": "translated",
             "value": "The Seedmux request URL is invalid."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux のリクエスト URL が無効です。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux 請求網址無效。"
+          }
         }
       }
     },
@@ -428,6 +860,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Terminal Profiles"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal プロファイル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal 描述檔"
           }
         }
       }
@@ -440,6 +884,18 @@
             "state": "translated",
             "value": "Terminal or iTerm profiles"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal または iTerm のプロファイル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal 描述檔或 iTerm Profile"
+          }
         }
       }
     },
@@ -450,6 +906,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "custom_terminals must be an object"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals はオブジェクトである必要があります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals 必須是物件"
           }
         }
       }
@@ -462,6 +930,18 @@
             "state": "translated",
             "value": "custom_terminals: launch templates use {cmd} / {title} placeholders. For terminals without a command-line interface, use \"keystroke\": true (requires Accessibility permission)."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals: launch テンプレートでは {cmd} / {title} をプレースホルダとして使います。コマンドラインインターフェイスのないターミナルでは \"keystroke\": true でキー入力をシミュレートできます（アクセシビリティの許可が必要）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals: launch 範本用 {cmd} / {title} 佔位；沒有命令列介面的終端機可用 \"keystroke\": true 模擬按鍵（需要輔助使用權限）"
+          }
         }
       }
     },
@@ -473,6 +953,18 @@
             "state": "translated",
             "value": "editor: default uses the system default app. Specify an app name or bundle ID (such as Cursor, Zed, Visual Studio Code), or a terminal editor such as vi or nano."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "editor: default はシステムのデフォルトアプリで開きます。アプリ名または bundle id（Cursor、Zed、Visual Studio Code など）を指定するとそのアプリで開き、vi、nano などを指定するとターミナル内で編集します"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "editor: default 表示用系統預設應用程式打開；填寫應用程式名稱或 bundle id（如 Cursor、Zed、Visual Studio Code）就用該應用程式打開；填寫 vi、nano 等則在終端機裡編輯"
+          }
         }
       }
     },
@@ -483,6 +975,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "macOS has not allowed NeoShuttle to control %@. Enable the corresponding switch in System Settings › Privacy & Security › Automation."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS が NeoShuttle による %@ の制御を許可していません。システム設定 › プライバシーとセキュリティ › オートメーション で該当するスイッチをオンにしてください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 未允許 NeoShuttle 控制 %@。請到 系統設定 › 隱私權與安全性 › 自動化 中打開對應開關。"
           }
         }
       }
@@ -496,10 +1000,22 @@
             "value": "Off"
           }
         },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ"
+          }
+        },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "关闭"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關閉"
           }
         }
       }
@@ -512,6 +1028,18 @@
             "state": "translated",
             "value": "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty, or a name in custom_terminals. An item can override this with \"terminal\"."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty、または custom_terminals 内の名前。項目ごとに \"terminal\" を書いて上書きすることもできます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty，或 custom_terminals 裡的名稱；單個項目也可以寫 \"terminal\" 覆寫"
+          }
         }
       }
     },
@@ -522,6 +1050,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Item “%@” uses unsupported terminal “%@”; using the default terminal instead."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」のターミナル「%@」には対応していないため、デフォルトのターミナルを使用します"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」的終端機「%@」不支援，已改用預設終端機"
           }
         }
       }
@@ -534,6 +1074,18 @@
             "state": "translated",
             "value": "Used by “Edit…” and to open ~/.ssh/config"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「編集…」と ~/.ssh/config を開くときに使用します"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「編輯…」和 ~/.ssh/config 用它打開"
+          }
         }
       }
     },
@@ -544,6 +1096,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "No new Seedmux tab appeared within 20 seconds of ⌘T. The command was not sent."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⌘T の後、20 秒以内に新しい Seedmux タブが表示されませんでした。コマンドは送信されていません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "⌘T 後 20 秒內沒有出現新的 Seedmux 標籤頁；指令尚未送出。"
           }
         }
       }
@@ -556,6 +1120,18 @@
             "state": "translated",
             "value": ", "
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "、"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "、"
+          }
         }
       }
     },
@@ -566,6 +1142,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A previous Seedmux launch is still in progress. Try again shortly."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "前回の Seedmux の起動がまだ完了していません。しばらくしてからもう一度お試しください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上一個 Seedmux 啟動還沒完成，請稍後再試。"
           }
         }
       }
@@ -578,6 +1166,18 @@
             "state": "translated",
             "value": "Updates are installed when you quit NeoShuttle"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ダウンロード後、NeoShuttle の終了時にインストールします"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "下載後在結束 NeoShuttle 時安裝"
+          }
         }
       }
     },
@@ -588,6 +1188,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Don’t Save"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存しない"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不儲存"
           }
         }
       }
@@ -600,6 +1212,18 @@
             "state": "translated",
             "value": "If you do not save, your changes will be lost."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存しない場合、変更内容は失われます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "如果不儲存，這些修改將會遺失。"
+          }
         }
       }
     },
@@ -610,6 +1234,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unsupported terminal “%@”; using Terminal instead. You can define it in custom_terminals."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターミナル「%@」には対応していないため、Terminal を使用します。custom_terminals で定義できます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不支援的終端機「%@」，已改用 Terminal；可在 custom_terminals 中定義它"
           }
         }
       }
@@ -622,6 +1258,18 @@
             "state": "translated",
             "value": "None"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定しない"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不設定"
+          }
         }
       }
     },
@@ -632,6 +1280,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "This name matches a built-in terminal. References to this name will use the custom definition."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内蔵ターミナルと同じ名前です。この名前を使用している箇所では、ここでの定義が使われます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "與內建終端機同名：使用這個名稱的地方會改用這裡的定義"
           }
         }
       }
@@ -644,6 +1304,18 @@
             "state": "translated",
             "value": "Theme"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テーマ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "主題"
+          }
         }
       }
     },
@@ -654,6 +1326,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "You can also click + below to create an item or group. The menu is sorted by name, with groups first."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左下の + をクリックして項目やグループを作成することもできます。メニューは名前順に並び、グループが先に表示されます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "也可以按左下角的 + 新增項目或群組。選單依名稱排序，群組在前。"
           }
         }
       }
@@ -666,6 +1350,18 @@
             "state": "translated",
             "value": "Add hosts from ~/.ssh/config"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~/.ssh/config からホストを追加"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "從 ~/.ssh/config 加入主機"
+          }
         }
       }
     },
@@ -676,6 +1372,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open In"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "場所"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "位置"
           }
         }
       }
@@ -688,6 +1396,18 @@
             "state": "translated",
             "value": "Save"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存"
+          }
         }
       }
     },
@@ -698,6 +1418,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Saving will overwrite those changes. You can also discard your edits here and reload the file."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存するとそれらの変更は上書きされます。ここでの編集を破棄して、ファイルを再読み込みすることもできます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "儲存會覆寫那些修改。也可以先放棄這裡的編輯，重新載入檔案。"
           }
         }
       }
@@ -710,6 +1442,18 @@
             "state": "translated",
             "value": "Save Changes to the Configuration?"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定の変更内容を保存しますか？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要儲存對設定的修改嗎？"
+          }
         }
       }
     },
@@ -720,6 +1464,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Select All"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてを選択"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全選"
           }
         }
       }
@@ -732,6 +1488,18 @@
             "state": "translated",
             "value": "Use Default for All"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "すべてデフォルトに合わせる"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部改為跟隨預設"
+          }
         }
       }
     },
@@ -742,6 +1510,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "About NeoShuttle"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle について"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關於 NeoShuttle"
           }
         }
       }
@@ -754,6 +1534,18 @@
             "state": "translated",
             "value": "Close"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "閉じる"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關閉"
+          }
         }
       }
     },
@@ -764,6 +1556,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "When disabled, the icon appears only while the settings window is open"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフの場合、設定ウインドウを開いている間だけ表示されます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關閉時只在設定視窗打開期間顯示"
           }
         }
       }
@@ -788,6 +1592,18 @@
               }
             }
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "オフ（ファイル内に %lld 台のホスト）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "關閉（檔案中有 %lld 台主機）"
+          }
         }
       }
     },
@@ -798,6 +1614,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Other…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その他…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "其他…"
           }
         }
       }
@@ -810,6 +1638,18 @@
             "state": "translated",
             "value": "Add applications other than the eight built-in terminals here. Use a launch template for apps with a command-line interface, or simulated keystrokes for apps without one. Once configured, they can be selected in a menu item or in General settings."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内蔵の 8 種類以外のターミナルをここで追加できます。コマンドラインから起動できるアプリには起動テンプレートを、インターフェイスのないアプリにはキー入力のシミュレーションを使います。定義すると、項目や一般設定で選択できるようになります。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "內建 8 種終端機以外的應用程式可以在這裡接入：能用命令列啟動的填寫啟動範本，完全沒有介面的用模擬按鍵。定義好之後，在項目或一般設定裡就能選擇它。"
+          }
         }
       }
     },
@@ -820,6 +1660,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Split Pane"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分割ペイン"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分割面板"
           }
         }
       }
@@ -832,6 +1684,18 @@
             "state": "translated",
             "value": "Group Name"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "グループ名"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "群組名稱"
+          }
         }
       }
     },
@@ -842,6 +1706,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "All items in the group (%lld) will be deleted. You can discard the changes before saving."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "グループ内の %lld 個の項目も削除されます。保存するまでは変更を破棄できます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "群組裡的 %lld 個項目會一起刪除。儲存前都可以放棄修改。"
           }
         }
       }
@@ -854,6 +1730,18 @@
             "state": "translated",
             "value": "Delete"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "削除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除"
+          }
         }
       }
     },
@@ -864,6 +1752,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete Group"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "グループを削除"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除群組"
           }
         }
       }
@@ -876,6 +1776,18 @@
             "state": "translated",
             "value": "Delete group “%@”?"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "グループ「%@」を削除しますか？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除群組「%@」？"
+          }
         }
       }
     },
@@ -886,6 +1798,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete the selected item (hosts from ~/.ssh/config can only be hidden)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択した項目を削除（~/.ssh/config のホストは非表示にのみできます）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刪除所選項目（~/.ssh/config 裡的主機只能隱藏）"
           }
         }
       }
@@ -898,6 +1822,18 @@
             "state": "translated",
             "value": "Cut"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カット"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剪下"
+          }
         }
       }
     },
@@ -908,6 +1844,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adds the host to the ignore list; takes effect after saving"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「除外するホスト」に追加します。保存後に反映されます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加入「忽略這些主機」，儲存後生效"
           }
         }
       }
@@ -920,6 +1868,18 @@
             "state": "translated",
             "value": "Items"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "含まれる項目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包含項目"
+          }
         }
       }
     },
@@ -930,6 +1890,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キャンセル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
           }
         }
       }
@@ -942,6 +1914,18 @@
             "state": "translated",
             "value": "Optional; three lowercase letters, e.g. aaa"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "任意。英小文字 3 文字（例：aaa）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選填，三個小寫字母，如 aaa"
+          }
         }
       }
     },
@@ -952,6 +1936,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Multiple new panes appeared, so NeoShuttle could not determine which one was created by ⌘T. The command was not sent."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複数の新しいペインが同時に表示されたため、今回の ⌘T で作成されたものを特定できませんでした。コマンドは送信されていません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同時出現了多個新面板，無法確定哪個是本次 ⌘T 建立的；指令尚未送出。"
           }
         }
       }
@@ -964,6 +1960,18 @@
             "state": "translated",
             "value": "Words contained in names, separated by commas"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前に含まれる語句（カンマ区切り）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名稱裡包含的詞，以逗號分隔"
+          }
         }
       }
     },
@@ -974,6 +1982,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Name"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名稱"
           }
         }
       }
@@ -986,6 +2006,18 @@
             "state": "translated",
             "value": "The name cannot be empty"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前を入力してください"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名稱不能為空"
+          }
         }
       }
     },
@@ -996,6 +2028,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "The [aaa] name prefix controls sorting and is not displayed; [---] adds a separator after the item."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前の先頭の [aaa] は並び順を制御し、表示されません。[---] を付けると項目の後に区切り線が入ります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名稱前綴 [aaa] 控制排序且不顯示，[---] 會在該項後加分隔線"
           }
         }
       }
@@ -1008,6 +2052,18 @@
             "state": "translated",
             "value": "Names and groups come from the Host name (/ creates submenus). Add # shuttle.name group/name below Host to override the display name."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前とグループは Host 名から取得されます（/ はサブメニューになります）。Host の次の行に # shuttle.name グループ/名前 と書いて個別に変更することもできます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名稱和群組來自 Host 名稱（/ 會變成子選單），也可以在 Host 下一行寫 # shuttle.name 群組/名稱 單獨修改。"
+          }
         }
       }
     },
@@ -1018,6 +2074,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Contains “%@”"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「%@」を含む"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "包含「%@」"
           }
         }
       }
@@ -1030,6 +2098,18 @@
             "state": "translated",
             "value": "Launch Command"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起動コマンド"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "啟動指令"
+          }
         }
       }
     },
@@ -1040,6 +2120,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Launch Template"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "起動テンプレート"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "啟動範本"
           }
         }
       }
@@ -1052,6 +2144,18 @@
             "state": "translated",
             "value": "Command"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コマンド"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "指令"
+          }
         }
       }
     },
@@ -1062,6 +2166,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keep Icon in Dock"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dock にアイコンを常に表示"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Dock 中保留圖像"
           }
         }
       }
@@ -1074,6 +2190,18 @@
             "state": "translated",
             "value": "Show in Finder"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finder に表示"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 Finder 中顯示"
+          }
         }
       }
     },
@@ -1084,6 +2212,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Where to Open"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く場所"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在哪裡打開"
           }
         }
       }
@@ -1096,6 +2236,18 @@
             "state": "translated",
             "value": "New Item in This Group"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このグループに新規項目を作成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此群組中新增項目"
+          }
         }
       }
     },
@@ -1106,6 +2258,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add Separator After This Group"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このグループの後に区切り線を追加"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此群組後加分隔線"
           }
         }
       }
@@ -1118,6 +2282,18 @@
             "state": "translated",
             "value": "Add Separator After This Item"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この項目の後に区切り線を追加"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此項後加分隔線"
+          }
         }
       }
     },
@@ -1128,6 +2304,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Runs in a login shell. {cmd} and {title} are replaced with already-quoted arguments; do not quote them again. Example: open -na Rio --args -e /bin/zsh -lic {cmd}"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログインシェルで実行されます。{cmd} と {title} は引用符付きの引数に置き換えられるため、さらに引用符で囲まないでください。例：open -na Rio --args -e /bin/zsh -lic {cmd}"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在登入 shell 裡執行。{cmd} 和 {title} 會替換成已加好引號的參數，不要再給它們加引號。例如：open -na Rio --args -e /bin/zsh -lic {cmd}"
           }
         }
       }
@@ -1140,6 +2328,18 @@
             "state": "translated",
             "value": "Command to run in the terminal. URLs such as https:// are opened directly."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターミナルで実行するコマンド。https:// などの URL を入力した場合は、直接開きます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在終端機裡執行的指令；寫成 https:// 之類的連結時會直接打開連結。"
+          }
         }
       }
     },
@@ -1150,6 +2350,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open in Editor"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エディタで開く"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在編輯器中打開"
           }
         }
       }
@@ -1162,6 +2374,18 @@
             "state": "translated",
             "value": "Hide from Menu"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューに表示しない"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在選單中隱藏"
+          }
         }
       }
     },
@@ -1172,6 +2396,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copies the host to a regular item and hides its SSH configuration entry to avoid duplicates"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "通常の項目としてコピーし、重複を避けるため ssh 設定側の項目を非表示にします"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複製成一般項目，並隱藏 ssh 設定裡的這一項，避免重複"
           }
         }
       }
@@ -1184,6 +2420,18 @@
             "state": "translated",
             "value": "Duplicate Item"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目を複製"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "複製項目"
+          }
         }
       }
     },
@@ -1194,6 +2442,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exact names, separated by commas"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完全に一致する名前（カンマ区切り）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完全符合的名稱，以逗號分隔"
           }
         }
       }
@@ -1206,6 +2466,18 @@
             "state": "translated",
             "value": "Saved at %@"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ に保存しました"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已儲存 %@"
+          }
         }
       }
     },
@@ -1216,6 +2488,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unsaved changes discarded"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存されていない変更を破棄しました"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已放棄未儲存的修改"
           }
         }
       }
@@ -1228,6 +2512,18 @@
             "state": "translated",
             "value": "A custom terminal with this name already exists"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同じ名前のカスタムターミナルがすでにあります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已有同名的自訂終端機"
+          }
         }
       }
     },
@@ -1238,6 +2534,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hidden"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "非表示"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已隱藏"
           }
         }
       }
@@ -1250,6 +2558,18 @@
             "state": "translated",
             "value": "Application"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "應用程式"
+          }
         }
       }
     },
@@ -1260,6 +2580,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "App name or bundle ID; leave blank to use the name"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ名または bundle id（空欄の場合は名前を使用）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "應用程式名稱或 bundle id，留空則使用名稱"
           }
         }
       }
@@ -1272,6 +2604,18 @@
             "state": "translated",
             "value": "App name or terminal editor, such as vi or nano"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリ名、または vi、nano などのターミナルエディタ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "應用程式名稱，或 vi、nano 等終端機編輯器"
+          }
         }
       }
     },
@@ -1282,6 +2626,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "You have NeoShuttle %@."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のバージョンは NeoShuttle %@ です。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前版本是 NeoShuttle %@。"
           }
         }
       }
@@ -1294,6 +2650,18 @@
             "state": "translated",
             "value": "Current Window"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在のウインドウ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "目前視窗"
+          }
         }
       }
     },
@@ -1304,6 +2672,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ignore Hosts"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "除外するホスト"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略主機"
           }
         }
       }
@@ -1316,6 +2696,18 @@
             "state": "translated",
             "value": "Ignore Keywords"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "除外キーワード"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略關鍵字"
+          }
         }
       }
     },
@@ -1326,6 +2718,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ignore Rules"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "除外ルール"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略規則"
           }
         }
       }
@@ -1338,6 +2742,18 @@
             "state": "translated",
             "value": "Ignore Rules (%lld hidden)"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "除外ルール（%lld 台を非表示中）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "忽略規則（%lld 台已隱藏）"
+          }
         }
       }
     },
@@ -1348,6 +2764,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "To choose a different terminal or opening location, convert this host to an editable item."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターミナルや開く場所を個別に指定するには、「編集可能な項目に変換」を使用してください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "想單獨指定終端機或位置，可以「轉為可編輯項目」。"
           }
         }
       }
@@ -1360,6 +2788,18 @@
             "state": "translated",
             "value": "Group"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所属グループ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所在群組"
+          }
         }
       }
     },
@@ -1370,6 +2810,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Source File"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元のファイル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所在檔案"
           }
         }
       }
@@ -1382,6 +2834,18 @@
             "state": "translated",
             "value": "Open ~/.ssh/config"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~/.ssh/config を開く"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開 ~/.ssh/config"
+          }
         }
       }
     },
@@ -1392,6 +2856,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open In"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く場所"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開位置"
           }
         }
       }
@@ -1404,6 +2880,18 @@
             "state": "translated",
             "value": "Open source file in editor"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "元のファイルを開いて編集"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開所在檔案編輯"
+          }
         }
       }
     },
@@ -1414,6 +2902,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Opening Behavior"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開く方法"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打開方式"
           }
         }
       }
@@ -1426,6 +2926,18 @@
             "state": "translated",
             "value": "Command to Run"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行するコマンド"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行指令"
+          }
         }
       }
     },
@@ -1436,6 +2948,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Brings the app to the foreground, presses ⌘N (new window) or ⌘T (tab), then waits for the configured delay before typing the command and pressing Return. Allow NeoShuttle in System Settings › Privacy & Security › Accessibility. If focus changes while waiting, the command is not sent."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを最前面に表示し、⌘N（新規ウインドウ）または ⌘T（タブ）を押して、上記の時間だけ待ってからコマンドを入力し、Return キーを押します。システム設定 › プライバシーとセキュリティ › アクセシビリティ で NeoShuttle を許可してください。待機中にフォーカスが移ると、送信を中止します。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把應用程式切換到最前方，按 ⌘N（新視窗）或 ⌘T（標籤頁），等待上面的時間後輸入指令並按 Return。需要在 系統設定 › 隱私權與安全性 › 輔助使用 中允許 NeoShuttle。等待期間焦點被切走會放棄送出。"
           }
         }
       }
@@ -1448,6 +2972,18 @@
             "state": "translated",
             "value": "Copy"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コピー"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷貝"
+          }
         }
       }
     },
@@ -1458,6 +2994,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sort Key"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "並べ替えキー"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排序鍵"
           }
         }
       }
@@ -1470,6 +3018,18 @@
             "state": "translated",
             "value": "Undo"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取り消す"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還原"
+          }
         }
       }
     },
@@ -1480,6 +3040,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Discard Changes"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "変更を破棄"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放棄修改"
           }
         }
       }
@@ -1492,6 +3064,18 @@
             "state": "translated",
             "value": "No hosts in the file"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ファイルにホストがありません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檔案中還沒有主機"
+          }
         }
       }
     },
@@ -1502,6 +3086,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Group"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規グループ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新群組"
           }
         }
       }
@@ -1514,6 +3110,18 @@
             "state": "translated",
             "value": "New Group"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規グループ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增群組"
+          }
         }
       }
     },
@@ -1524,6 +3132,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Item"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規項目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增項目"
           }
         }
       }
@@ -1536,6 +3156,18 @@
             "state": "translated",
             "value": "Create an item or group inside the currently selected group"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選択中のグループ内に項目またはグループを作成"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增項目或群組，放在目前選取的群組裡"
+          }
         }
       }
     },
@@ -1546,6 +3178,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Custom Terminal"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規カスタムターミナル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新增自訂終端機"
           }
         }
       }
@@ -1558,6 +3202,18 @@
             "state": "translated",
             "value": "New Item"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規項目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新項目"
+          }
         }
       }
     },
@@ -1568,6 +3224,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Tab"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規タブ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新標籤頁"
           }
         }
       }
@@ -1580,6 +3248,18 @@
             "state": "translated",
             "value": "New Window"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規ウインドウ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新視窗"
+          }
         }
       }
     },
@@ -1590,6 +3270,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Terminal"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規ターミナル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新終端機"
           }
         }
       }
@@ -1602,6 +3294,18 @@
             "state": "translated",
             "value": "New Terminal %lld"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新規ターミナル %lld"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "新終端機 %lld"
+          }
         }
       }
     },
@@ -1612,6 +3316,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Method"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "方法"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "方式"
           }
         }
       }
@@ -1624,6 +3340,18 @@
             "state": "translated",
             "value": "Unable to read configuration"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定を読み込めません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法讀取設定"
+          }
         }
       }
     },
@@ -1634,6 +3362,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unable to Verify Update Information"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデート情報を検証できません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法驗證更新資訊"
           }
         }
       }
@@ -1646,6 +3386,18 @@
             "state": "translated",
             "value": "Unable to Check for Updates"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在アップデートを確認できません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暫時無法檢查更新"
+          }
         }
       }
     },
@@ -1656,6 +3408,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Update to %@…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ にアップデート…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "更新到 %@…"
           }
         }
       }
@@ -1668,6 +3432,18 @@
             "state": "translated",
             "value": "Minimize"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "しまう"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "縮到最小"
+          }
         }
       }
     },
@@ -1678,6 +3454,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unsaved Changes"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存されていない変更があります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "有未儲存的修改"
           }
         }
       }
@@ -1690,6 +3478,18 @@
             "state": "translated",
             "value": "Unknown reason"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不明な理由"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知原因"
+          }
         }
       }
     },
@@ -1700,6 +3500,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unknown error"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不明なエラー"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未知錯誤"
           }
         }
       }
@@ -1712,6 +3524,18 @@
             "state": "translated",
             "value": "Not Set"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未設定"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未設定"
+          }
         }
       }
     },
@@ -1722,6 +3546,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "From ~/.ssh/config (Read-Only)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~/.ssh/config から取得（読み出し専用）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自 ~/.ssh/config（唯讀）"
           }
         }
       }
@@ -1734,6 +3570,18 @@
             "state": "translated",
             "value": "From ~/.ssh/config, read-only"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~/.ssh/config から取得、読み出し専用"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "來自 ~/.ssh/config，唯讀"
+          }
         }
       }
     },
@@ -1744,6 +3592,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check for Updates…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートを確認…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "檢查更新…"
           }
         }
       }
@@ -1756,6 +3616,18 @@
             "state": "translated",
             "value": "Simulated Keystrokes"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "キー入力のシミュレーション"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模擬按鍵"
+          }
         }
       }
     },
@@ -1766,6 +3638,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "The template does not contain {cmd}, so the command will not be passed to the terminal."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テンプレートに {cmd} がないため、コマンドはターミナルに渡されません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "範本裡沒有 {cmd}，指令不會傳給終端機。"
           }
         }
       }
@@ -1778,6 +3662,18 @@
             "state": "translated",
             "value": "This item uses a legacy Seedmux configuration. Editing changes seedmux_command; the original cmd URL is preserved."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この項目は旧 Seedmux 連携の設定によるものです。編集されるのは seedmux_command で、元の cmd リンクは変更されません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此項目來自舊的 Seedmux 轉接設定，編輯的是 seedmux_command，原來的 cmd 連結保持不變。"
+          }
         }
       }
     },
@@ -1788,6 +3684,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "A separator follows this item"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "この項目の後に区切り線があります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此項後有分隔線"
           }
         }
       }
@@ -1800,6 +3708,18 @@
             "state": "translated",
             "value": "Each item can override this setting"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目ごとに個別に指定することもできます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每個項目還可以單獨指定"
+          }
         }
       }
     },
@@ -1810,6 +3730,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Checks GitHub for a new version once a day"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "1 日に 1 回、GitHub で新しいバージョンを確認します"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "每天從 GitHub 檢查一次新版本"
           }
         }
       }
@@ -1822,6 +3754,18 @@
             "state": "translated",
             "value": "No Updates Available"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "利用できるアップデートはありません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有可用的更新"
+          }
         }
       }
     },
@@ -1832,6 +3776,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Nothing was installed. Try again later, or check GitHub for the latest version."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "何もインストールされていません。しばらくしてからもう一度試すか、GitHub で最新バージョンを確認してください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "沒有安裝任何內容。請稍後再試，或到 GitHub 查看最新版本。"
           }
         }
       }
@@ -1844,6 +3800,18 @@
             "state": "translated",
             "value": "%@ was not found. Install it first or select another terminal in the configuration."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ が見つかりません。先にインストールするか、設定で別のターミナルを選択してください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到 %@，請先安裝，或在設定中改用其他終端機。"
+          }
         }
       }
     },
@@ -1854,6 +3822,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not bring the app to the foreground. The command was not sent."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを最前面に表示できませんでした。コマンドは送信されていません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法切換到最前方，指令尚未送出。"
           }
         }
       }
@@ -1866,6 +3846,18 @@
             "state": "translated",
             "value": "Test"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テスト"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "測試"
+          }
         }
       }
     },
@@ -1876,6 +3868,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Click the Dock icon to open settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dock アイコンをクリックして設定を開く"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按一下 Dock 圖像打開設定"
           }
         }
       }
@@ -1888,6 +3892,18 @@
             "state": "translated",
             "value": "Commands run here when you select a menu item"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー項目をクリックすると、コマンドがここで実行されます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按下選單項目時，指令在這裡執行"
+          }
         }
       }
     },
@@ -1898,6 +3914,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Run echo in a new tab using the current (unsaved) settings"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在の（未保存の）設定を使い、新規タブで echo を実行します"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用目前（未儲存的）設定在新標籤頁執行 echo"
           }
         }
       }
@@ -1910,6 +3938,18 @@
             "state": "translated",
             "value": "Run once using the current (unsaved) settings"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在の（未保存の）設定で 1 回実行します"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用目前（未儲存的）設定執行一次"
+          }
         }
       }
     },
@@ -1920,6 +3960,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open in Editor"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エディタで開く"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用編輯器打開"
           }
         }
       }
@@ -1932,6 +3984,18 @@
             "state": "translated",
             "value": "Launch at Login"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ログイン時に起動"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "登入時啟動"
+          }
         }
       }
     },
@@ -1942,6 +4006,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Move To"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移動先"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "移動到"
           }
         }
       }
@@ -1954,6 +4030,18 @@
             "state": "translated",
             "value": "Window"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "視窗"
+          }
         }
       }
     },
@@ -1964,6 +4052,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Window Title"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ウインドウタイトル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "視窗標題"
           }
         }
       }
@@ -1976,6 +4076,18 @@
             "state": "translated",
             "value": "Takes effect immediately without saving"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存しなくてもすぐに反映されます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "立即生效，不需要儲存"
+          }
         }
       }
     },
@@ -1986,6 +4098,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delay"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待ち時間"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待時間"
           }
         }
       }
@@ -1998,6 +4122,18 @@
             "state": "translated",
             "value": "Focus changed while waiting. The command was not sent."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "待機中にフォーカスが移りました。コマンドは送信されていません。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "等待期間焦點切走了，指令尚未送出。"
+          }
         }
       }
     },
@@ -2008,6 +4144,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Paste"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ペースト"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "貼上"
           }
         }
       }
@@ -2020,6 +4168,18 @@
             "state": "translated",
             "value": "System"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システム"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統"
+          }
         }
       }
     },
@@ -2030,6 +4190,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "System Default (%@)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムのデフォルト（%@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系統預設（%@）"
           }
         }
       }
@@ -2042,6 +4214,18 @@
             "state": "translated",
             "value": "Terminal"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ターミナル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終端機"
+          }
         }
       }
     },
@@ -2052,6 +4236,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Edit"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編集"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯"
           }
         }
       }
@@ -2064,6 +4260,18 @@
             "state": "translated",
             "value": "Edit ~/.ssh/config"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "~/.ssh/config を編集"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯 ~/.ssh/config"
+          }
         }
       }
     },
@@ -2074,6 +4282,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Edit…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編集…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯…"
           }
         }
       }
@@ -2086,6 +4306,18 @@
             "state": "translated",
             "value": "Hosts are also reloaded automatically when you return to this window after editing"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編集後にこのウインドウへ戻ると、自動的に再読み込みされます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯後切回本視窗也會自動重新讀取"
+          }
         }
       }
     },
@@ -2096,6 +4328,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Editor"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エディタ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器"
           }
         }
       }
@@ -2108,6 +4352,18 @@
             "state": "translated",
             "value": "Editor Name"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "エディタ名"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯器名稱"
+          }
         }
       }
     },
@@ -2118,6 +4374,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Edit Configuration File…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ファイルを編集…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編輯設定檔…"
           }
         }
       }
@@ -2130,6 +4398,18 @@
             "state": "translated",
             "value": "Unable to create the script"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "スクリプトを作成できません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法建立工序指令"
+          }
         }
       }
     },
@@ -2140,6 +4420,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Download and Install Automatically"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動的にダウンロードしてインストール"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動下載並安裝"
           }
         }
       }
@@ -2152,6 +4444,18 @@
             "state": "translated",
             "value": "Check for Updates Automatically"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アップデートを自動的に確認"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自動檢查更新"
+          }
         }
       }
     },
@@ -2162,6 +4466,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Custom Terminals"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタムターミナル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂終端機"
           }
         }
       }
@@ -2174,6 +4490,18 @@
             "state": "translated",
             "value": "The launch template for custom terminal “%@” does not contain {cmd}; the command will not be passed through."
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタムターミナル「%@」の launch に {cmd} がないため、コマンドは渡されません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂終端機「%@」的 launch 裡沒有 {cmd}，指令不會傳入"
+          }
         }
       }
     },
@@ -2184,6 +4512,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Custom terminal “%@” requires a launch template or \"keystroke\": true"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタムターミナル「%@」には launch テンプレートまたは \"keystroke\": true が必要です"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自訂終端機「%@」需要 launch 範本，或 \"keystroke\": true"
           }
         }
       }
@@ -2196,6 +4536,18 @@
             "state": "translated",
             "value": "Menu"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單"
+          }
         }
       }
     },
@@ -2206,6 +4558,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Menu Location"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー内の位置"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單位置"
           }
         }
       }
@@ -2218,6 +4582,18 @@
             "state": "translated",
             "value": "Menu Name"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー名"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單名稱"
+          }
         }
       }
     },
@@ -2228,6 +4604,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "The menu is sorted by name. The sort key is prepended as [abc] but is not displayed."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューは名前順に並びます。並べ替えキーは [abc] の形式で名前の前に付加されますが、表示されません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單依名稱排序；排序鍵會以 [abc] 的形式加在名稱前，但不會顯示"
           }
         }
       }
@@ -2240,6 +4628,18 @@
             "state": "translated",
             "value": "Menu Items"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー項目"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單項目"
+          }
         }
       }
     },
@@ -2250,6 +4650,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Menu items and these settings are stored in this file"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニュー項目とここでの設定は、すべてこのファイルに保存されます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單項目和這裡的設定都儲存在這個檔案裡"
           }
         }
       }
@@ -2262,6 +4674,18 @@
             "state": "translated",
             "value": "A native rewrite of Shuttle for launching commands from the menu bar.\n"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューバーからコマンドをすばやく実行するツール。Shuttle をネイティブで書き直したものです\n"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單列快捷指令工具，原生重寫自 Shuttle\n"
+          }
         }
       }
     },
@@ -2272,6 +4696,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Name shown in the menu"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューに表示される名前"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單裡顯示的名稱"
           }
         }
       }
@@ -2296,6 +4732,18 @@
               }
             }
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld 個の項目で使用中"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "被 %lld 個項目使用"
+          }
         }
       }
     },
@@ -2306,6 +4754,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Overwrite and Save"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上書き保存"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覆寫儲存"
           }
         }
       }
@@ -2318,6 +4778,18 @@
             "state": "translated",
             "value": "Settings…"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定…"
+          }
         }
       }
     },
@@ -2328,6 +4800,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check your internet connection and try again later."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ネットワーク接続を確認して、しばらくしてからもう一度お試しください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請檢查網路連線，稍後再試。"
           }
         }
       }
@@ -2340,6 +4824,18 @@
             "state": "translated",
             "value": "Use Default (%@)"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトに合わせる（%@）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟隨預設（%@）"
+          }
         }
       }
     },
@@ -2350,6 +4846,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Use Default (terminal appearance)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトに合わせる（ターミナル自体の外観）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "跟隨預設（終端機自己的外觀）"
           }
         }
       }
@@ -2362,6 +4870,18 @@
             "state": "translated",
             "value": "Convert to Editable Item"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "編集可能な項目に変換"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轉為可編輯項目"
+          }
         }
       }
     },
@@ -2372,6 +4892,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Run"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "実行"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行"
           }
         }
       }
@@ -2384,6 +4916,18 @@
             "state": "translated",
             "value": "Test Run"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "テストを実行"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行測試"
+          }
         }
       }
     },
@@ -2394,6 +4938,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "No hosts yet. Click “Edit” below to add a Host entry. Your changes will appear here when you return after saving."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ホストがまだありません。下の「編集」をクリックして Host を追加してください。保存してここに戻ると自動的に表示されます。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒有主機。按下方的「編輯」加入 Host，儲存後切回這裡會自動出現。"
           }
         }
       }
@@ -2406,6 +4962,18 @@
             "state": "translated",
             "value": "No Custom Terminals"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "カスタムターミナルがまだありません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "還沒有自訂終端機"
+          }
         }
       }
     },
@@ -2416,6 +4984,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "This submenu comes from Host names containing / in ~/.ssh/config. Item count: %lld. Rename or rearrange items in the SSH configuration."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このサブメニューは ~/.ssh/config 内の / を含む Host 名から作成され、%lld 個の項目があります。名前や構成を変更するには ssh 設定を編集してください。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這個子選單來自 ~/.ssh/config 裡帶 / 的 Host 名稱，包含 %lld 項。改名或調整要在 ssh 設定裡修改。"
           }
         }
       }
@@ -2428,6 +5008,18 @@
             "state": "translated",
             "value": "Connection Details"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接続情報"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "連線資訊"
+          }
         }
       }
     },
@@ -2438,6 +5030,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quit NeoShuttle"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle を終了"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結束 NeoShuttle"
           }
         }
       }
@@ -2450,6 +5054,18 @@
             "state": "translated",
             "value": "Exit code %lld"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "終了コード %lld"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "結束代碼 %lld"
+          }
         }
       }
     },
@@ -2460,6 +5076,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Select an Item on the Left"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "左側の項目を選択してください"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇左側的項目"
           }
         }
       }
@@ -2472,6 +5100,18 @@
             "state": "translated",
             "value": "General"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "一般"
+          }
         }
       }
     },
@@ -2482,6 +5122,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wildcard Rule"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ワイルドカードルール"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "萬用字元規則"
           }
         }
       }
@@ -2494,6 +5146,18 @@
             "state": "translated",
             "value": "No items in the configuration"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定に項目がありません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定中沒有項目"
+          }
         }
       }
     },
@@ -2504,6 +5168,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Configuration File"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ファイル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定檔"
           }
         }
       }
@@ -2516,6 +5192,18 @@
             "state": "translated",
             "value": "The configuration file was modified elsewhere"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ファイルが別の場所で変更されました"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定檔在別處被修改過"
+          }
         }
       }
     },
@@ -2526,6 +5214,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unable to Parse Configuration File"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "設定ファイルを解析できません"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "無法解析設定檔"
           }
         }
       }
@@ -2538,6 +5238,18 @@
             "state": "translated",
             "value": "Redo"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "やり直す"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重做"
+          }
         }
       }
     },
@@ -2548,6 +5260,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Show in Menu Again"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューに再表示"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新在選單中顯示"
           }
         }
       }
@@ -2560,6 +5284,18 @@
             "state": "translated",
             "value": "Reload"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再読み込み"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新讀取"
+          }
         }
       }
     },
@@ -2570,6 +5306,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reload"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "再読み込み"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新載入"
           }
         }
       }
@@ -2582,6 +5330,18 @@
             "state": "translated",
             "value": "Hide NeoShuttle"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "NeoShuttle を非表示"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "隱藏 NeoShuttle"
+          }
         }
       }
     },
@@ -2592,6 +5352,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "Page"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ページ"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "頁面"
           }
         }
       }
@@ -2604,6 +5376,18 @@
             "state": "translated",
             "value": "Top Level"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最上位"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "頂層"
+          }
         }
       }
     },
@@ -2614,6 +5398,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "The top level must be a JSON object"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最上位は JSON オブジェクトである必要があります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "頂層必須是 JSON 物件"
           }
         }
       }
@@ -2626,6 +5422,18 @@
             "state": "translated",
             "value": "Default Terminal"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "デフォルトのターミナル"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "預設終端機"
+          }
         }
       }
     },
@@ -2637,6 +5445,18 @@
             "state": "translated",
             "value": "(Untitled Group)"
           }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（名称未設定グループ）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（未命名群組）"
+          }
         }
       }
     },
@@ -2647,6 +5467,18 @@
           "stringUnit": {
             "state": "translated",
             "value": "(Untitled)"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（名称未設定）"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "（未命名）"
           }
         }
       }

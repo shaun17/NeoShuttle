@@ -58,7 +58,7 @@ It is a native rewrite of [fitztrev/shuttle](https://github.com/fitztrev/shuttle
 
 Released DMGs are signed with a Developer ID and notarized by Apple. macOS 14 or later is required.
 
-The interface is available in English and Simplified Chinese, follows your macOS language preferences, and falls back to English when none of your preferred languages is supported. To choose a language just for NeoShuttle, go to System Settings › General › Language & Region › Applications, then relaunch the app.
+The interface is available in English, Simplified Chinese, Traditional Chinese, and Japanese, follows your macOS language preferences, and falls back to English when none of your preferred languages is supported. To choose a language just for NeoShuttle, go to System Settings › General › Language & Region › Applications, then relaunch the app.
 
 ## Quick start
 

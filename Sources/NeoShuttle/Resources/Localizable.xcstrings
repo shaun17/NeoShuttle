@@ -3513,7 +3513,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Pour choisir un autre terminal ou emplacement d’ouverture, convertir cet hôte en élément modifiable."
+            "value": "Pour choisir un autre terminal ou emplacement d’ouverture, convertissez cet hôte en élément modifiable."
           }
         },
         "ja": {
@@ -5920,7 +5920,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Un lanceur de commandes natif pour la barre des menus, inspiré de Shuttle.\n"
+            "value": "Une réécriture native de Shuttle pour lancer des commandes depuis la barre des menus.\n"
           }
         },
         "ja": {

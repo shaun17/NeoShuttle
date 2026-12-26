@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  <a href="README.md">简体中文</a> · <strong>English</strong>
+  <a href="README.md">简体中文</a> · <strong>English</strong> · <a href="README.ja.md">日本語</a> · <a href="README.fr.md">Français</a>
 </p>
 
 <p align="center">
@@ -255,7 +255,7 @@ python3 Scripts/make-menu-bar-icon.py    # needs Pillow
 
 ## Acknowledgements
 
-The idea and the configuration format come from Trevor Fitzgerald's [Shuttle](https://github.com/fitztrev/shuttle). The English localization was contributed by [@leto1210](https://github.com/leto1210).
+The idea and the configuration format come from Trevor Fitzgerald's [Shuttle](https://github.com/fitztrev/shuttle). The English and French localizations were contributed by [@leto1210](https://github.com/leto1210).
 
 ## License
 

@@ -36,7 +36,7 @@ NeoShuttle est une app pour la barre des menus de macOS. Ajoutez vos connexions 
 C’est une réécriture native de [fitztrev/shuttle](https://github.com/fitztrev/shuttle), qui n’a pas été mis à jour depuis des années, n’existe que pour Intel et ne prend en charge que Terminal et iTerm. NeoShuttle lit le fichier de configuration d’origine tel quel : vous pouvez l’adopter sans rien modifier.
 
 <p align="center">
-  <img src="Branding/screenshot-settings.png" alt="Fenêtre de réglages de NeoShuttle" width="720">
+  <img src="Branding/screenshot-settings.fr.png" alt="Fenêtre de réglages de NeoShuttle" width="720">
 </p>
 
 ## Fonctionnalités

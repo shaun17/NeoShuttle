@@ -36,7 +36,7 @@ NeoShuttle is a macOS menu bar app. Put your usual SSH logins, scripts and comma
 It is a native rewrite of [fitztrev/shuttle](https://github.com/fitztrev/shuttle), which hasn't been updated in years, is Intel-only, and supports only Terminal and iTerm. NeoShuttle reads the original configuration file as it is, so you can switch without changing anything.
 
 <p align="center">
-  <img src="Branding/screenshot-settings.png" alt="NeoShuttle settings window" width="720">
+  <img src="Branding/screenshot-settings.en.png" alt="NeoShuttle settings window" width="720">
 </p>
 
 ## Features

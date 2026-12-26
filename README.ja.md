@@ -36,7 +36,7 @@ NeoShuttle は macOS のメニューバーアプリです。よく使う SSH ロ
 [fitztrev/shuttle](https://github.com/fitztrev/shuttle) をネイティブで書き直したものです。元の Shuttle は何年も更新されておらず、Intel 版のみで、対応ターミナルも Terminal と iTerm だけです。NeoShuttle は元の設定ファイルをそのまま読み込むので、何も変更せずに乗り換えられます。
 
 <p align="center">
-  <img src="Branding/screenshot-settings.png" alt="NeoShuttle の設定ウインドウ" width="720">
+  <img src="Branding/screenshot-settings.ja.png" alt="NeoShuttle の設定ウインドウ" width="720">
 </p>
 
 ## 機能

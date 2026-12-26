@@ -838,13 +838,13 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "NeoShuttle Settings"
+            "value": "Settings"
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Réglages de NeoShuttle"
+            "value": "Réglages"
           }
         },
         "ja": {

@@ -10,6 +10,12 @@
             "value": "  via %@"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "  via %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -31,6 +37,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@\nEditing is disabled until the file is fixed to prevent overwriting the original."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@\nLa modification est désactivée tant que le fichier n’est pas corrigé, pour éviter d’écraser le fichier d’origine."
           }
         },
         "ja": {
@@ -56,6 +68,12 @@
             "value": "%@ does not use themes. This setting only affects items using Terminal or iTerm."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ n’utilise pas de thèmes. Ce réglage ne concerne que les éléments utilisant Terminal ou iTerm."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -77,6 +95,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ does not support switching appearance by name. Themes apply only to Terminal and iTerm."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ ne permet pas de choisir l’apparence par son nom. Les thèmes ne s’appliquent qu’à Terminal et iTerm."
           }
         },
         "ja": {
@@ -102,6 +126,12 @@
             "value": "%@ Copy"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (copie)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -123,6 +153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Custom opening location (not inherited): %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emplacement d’ouverture personnalisé (non hérité) : %@"
           }
         },
         "ja": {
@@ -148,6 +184,12 @@
             "value": "Failed to launch %@: %@"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec du lancement de %@ : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -171,6 +213,12 @@
             "value": "%@ failed (%lld): %@"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Échec de %@ (%lld) : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -189,6 +237,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ s"
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ s"
@@ -217,6 +271,12 @@
             "value": "%@ and others (%lld items) use custom opening locations rather than this default"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ et d’autres éléments (%lld au total) utilisent un emplacement d’ouverture personnalisé plutôt que celui par défaut."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -238,6 +298,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ requires simulated keystrokes. Allow NeoShuttle in System Settings › Privacy & Security › Accessibility, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ nécessite la simulation de frappes. Autorisez NeoShuttle dans Réglages Système › Confidentialité et sécurité › Accessibilité, puis réessayez."
           }
         },
         "ja": {
@@ -263,6 +329,12 @@
             "value": "%@ (current Terminal default)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (réglage actuel de Terminal)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -284,6 +356,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ (unsupported)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (non pris en charge)"
           }
         },
         "ja": {
@@ -309,6 +387,12 @@
             "value": "%@ (not installed)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (non installé)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -330,6 +414,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ (not found)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (introuvable)"
           }
         },
         "ja": {
@@ -355,6 +445,12 @@
             "value": "%@ (custom)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ (personnalisé)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -376,6 +472,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@: %@"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ : %@"
           }
         },
         "ja": {
@@ -401,6 +503,12 @@
             "value": "SSH hosts added: %lld of %lld"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hôtes SSH ajoutés : %lld sur %lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -419,6 +527,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld"
@@ -459,6 +573,24 @@
             }
           }
         },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld élément"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld éléments"
+                }
+              }
+            }
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -480,6 +612,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Items: %lld · SSH hosts: %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éléments : %lld · Hôtes SSH : %lld"
           }
         },
         "ja": {
@@ -517,6 +655,24 @@
             }
           }
         },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld hôte SSH ajouté au menu"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "%lld hôtes SSH ajoutés au menu"
+                }
+              }
+            }
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -538,6 +694,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "A / in a Host name creates a submenu. Hiding hosts and ignore rules take effect after saving."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un / dans un nom Host crée un sous-menu. Les règles de masquage et d’exclusion prennent effet après l’enregistrement."
           }
         },
         "ja": {
@@ -563,6 +725,12 @@
             "value": "Invalid JSON: %@"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JSON non valide : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -584,6 +752,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "NeoShuttle Could Not Run the Command"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’exécuter la commande"
           }
         },
         "ja": {
@@ -609,6 +783,12 @@
             "value": "NeoShuttle Test"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test NeoShuttle"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -630,6 +810,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "NeoShuttle test successful"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Test NeoShuttle réussi"
           }
         },
         "ja": {
@@ -655,6 +841,12 @@
             "value": "NeoShuttle Settings"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages de NeoShuttle"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -676,6 +868,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "SSH Hosts"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hôtes SSH"
           }
         },
         "ja": {
@@ -701,6 +899,12 @@
             "value": "Seedmux rejected the request %@: %@"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seedmux a refusé la requête %@ : %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -722,6 +926,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The shell in the new Seedmux tab did not become ready within 20 seconds. The command was not sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le shell du nouvel onglet Seedmux n’a pas été prêt dans les 20 secondes. La commande n’a pas été envoyée."
           }
         },
         "ja": {
@@ -747,6 +957,12 @@
             "value": "The Seedmux local control interface is not ready. Make sure Seedmux is running and the local bridge is enabled in Settings › Agent Team."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’interface de contrôle local de Seedmux n’est pas prête. Vérifiez que Seedmux est lancé et que le pont local est activé dans Réglages › Agent Team."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -768,6 +984,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The Seedmux local bridge is not running."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le pont local de Seedmux n’est pas actif."
           }
         },
         "ja": {
@@ -793,6 +1015,12 @@
             "value": "The Seedmux local bridge configuration is invalid."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La configuration du pont local de Seedmux n’est pas valide."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -814,6 +1042,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Could not bring Seedmux to the foreground. The command was not sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de placer Seedmux au premier plan. La commande n’a pas été envoyée."
           }
         },
         "ja": {
@@ -839,6 +1073,12 @@
             "value": "The Seedmux request URL is invalid."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’URL de la requête Seedmux n’est pas valide."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -860,6 +1100,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Terminal Profiles"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profils de Terminal"
           }
         },
         "ja": {
@@ -885,6 +1131,12 @@
             "value": "Terminal or iTerm profiles"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Profils de Terminal ou d’iTerm"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -906,6 +1158,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "custom_terminals must be an object"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals doit être un objet"
           }
         },
         "ja": {
@@ -931,6 +1189,12 @@
             "value": "custom_terminals: launch templates use {cmd} / {title} placeholders. For terminals without a command-line interface, use \"keystroke\": true (requires Accessibility permission)."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "custom_terminals : les modèles launch utilisent les paramètres {cmd} et {title}. Pour les terminaux sans interface de ligne de commande, utilisez \"keystroke\": true pour simuler des frappes (autorisation Accessibilité requise)."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -952,6 +1216,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "editor: default uses the system default app. Specify an app name or bundle ID (such as Cursor, Zed, Visual Studio Code), or a terminal editor such as vi or nano."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "editor : default utilise l’app par défaut du système. Indiquez un nom d’app ou un identifiant de bundle (Cursor, Zed, Visual Studio Code, etc.), ou un éditeur dans le terminal comme vi ou nano."
           }
         },
         "ja": {
@@ -977,6 +1247,12 @@
             "value": "macOS has not allowed NeoShuttle to control %@. Enable the corresponding switch in System Settings › Privacy & Security › Automation."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS n’a pas autorisé NeoShuttle à contrôler %@. Activez l’interrupteur correspondant dans Réglages Système › Confidentialité et sécurité › Automatisation."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -998,6 +1274,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Off"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Désactivé"
           }
         },
         "ja": {
@@ -1029,6 +1311,12 @@
             "value": "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty, or a name in custom_terminals. An item can override this with \"terminal\"."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "terminal : Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty, ou un nom défini dans custom_terminals. Un élément peut remplacer ce réglage avec \"terminal\"."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1050,6 +1338,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Item “%@” uses unsupported terminal “%@”; using the default terminal instead."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’élément « %@ » utilise le terminal non pris en charge « %@ ». Le terminal par défaut sera utilisé."
           }
         },
         "ja": {
@@ -1075,6 +1369,12 @@
             "value": "Used by “Edit…” and to open ~/.ssh/config"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utilisé par « Modifier… » et pour ouvrir ~/.ssh/config"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1098,6 +1398,12 @@
             "value": "No new Seedmux tab appeared within 20 seconds of ⌘T. The command was not sent."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun nouvel onglet Seedmux n’est apparu dans les 20 secondes suivant ⌘T. La commande n’a pas été envoyée."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1116,6 +1422,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", "
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": ", "
@@ -1144,6 +1456,12 @@
             "value": "A previous Seedmux launch is still in progress. Try again shortly."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un lancement Seedmux est déjà en cours. Réessayez dans un instant."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1165,6 +1483,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Updates are installed when you quit NeoShuttle"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les mises à jour sont installées à la fermeture de NeoShuttle"
           }
         },
         "ja": {
@@ -1190,6 +1514,12 @@
             "value": "Don’t Save"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ne pas enregistrer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1211,6 +1541,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "If you do not save, your changes will be lost."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si vous n’enregistrez pas, vos modifications seront perdues."
           }
         },
         "ja": {
@@ -1236,6 +1572,12 @@
             "value": "Unsupported terminal “%@”; using Terminal instead. You can define it in custom_terminals."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le terminal « %@ » n’est pas pris en charge. Terminal sera utilisé à la place. Vous pouvez le définir dans custom_terminals."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1257,6 +1599,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "None"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun"
           }
         },
         "ja": {
@@ -1282,6 +1630,12 @@
             "value": "This name matches a built-in terminal. References to this name will use the custom definition."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce nom correspond à un terminal intégré. Les références à ce nom utiliseront cette définition personnalisée."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1303,6 +1657,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Theme"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thème"
           }
         },
         "ja": {
@@ -1328,6 +1688,12 @@
             "value": "You can also click + below to create an item or group. The menu is sorted by name, with groups first."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vous pouvez aussi cliquer sur + ci-dessous pour créer un élément ou un groupe. Le menu est trié par nom, les groupes en premier."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1349,6 +1715,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add hosts from ~/.ssh/config"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter des hôtes depuis ~/.ssh/config"
           }
         },
         "ja": {
@@ -1374,6 +1746,12 @@
             "value": "Open In"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1395,6 +1773,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Save"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer"
           }
         },
         "ja": {
@@ -1420,6 +1804,12 @@
             "value": "Saving will overwrite those changes. You can also discard your edits here and reload the file."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L’enregistrement écrasera ces modifications. Vous pouvez aussi abandonner vos modifications ici et recharger le fichier."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1441,6 +1831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Save Changes to the Configuration?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistrer les modifications de la configuration ?"
           }
         },
         "ja": {
@@ -1466,6 +1862,12 @@
             "value": "Select All"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tout sélectionner"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1487,6 +1889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Use Default for All"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser le réglage par défaut pour tous"
           }
         },
         "ja": {
@@ -1512,6 +1920,12 @@
             "value": "About NeoShuttle"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "À propos de NeoShuttle"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1535,6 +1949,12 @@
             "value": "Close"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1556,6 +1976,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "When disabled, the icon appears only while the settings window is open"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Si cette option est désactivée, l’icône apparaît uniquement lorsque la fenêtre Réglages est ouverte"
           }
         },
         "ja": {
@@ -1593,6 +2019,24 @@
             }
           }
         },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Désactivé (%lld hôte dans le fichier)"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Désactivé (%lld hôtes dans le fichier)"
+                }
+              }
+            }
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1614,6 +2058,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Other…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autre…"
           }
         },
         "ja": {
@@ -1639,6 +2089,12 @@
             "value": "Add applications other than the eight built-in terminals here. Use a launch template for apps with a command-line interface, or simulated keystrokes for apps without one. Once configured, they can be selected in a menu item or in General settings."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoutez des apps autres que les huit terminaux intégrés. Utilisez un modèle de lancement pour les apps dotées d’une interface de ligne de commande, ou la simulation de frappes pour les autres. Une fois configurées, elles peuvent être sélectionnées dans un élément de menu ou dans les réglages généraux."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1660,6 +2116,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Split Pane"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volet scindé"
           }
         },
         "ja": {
@@ -1685,6 +2147,12 @@
             "value": "Group Name"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom du groupe"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1706,6 +2174,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "All items in the group (%lld) will be deleted. You can discard the changes before saving."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tous les éléments de ce groupe (%lld) seront supprimés. Vous pouvez abandonner vos modifications avant l’enregistrement."
           }
         },
         "ja": {
@@ -1731,6 +2205,12 @@
             "value": "Delete"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1752,6 +2232,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete Group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le groupe"
           }
         },
         "ja": {
@@ -1777,6 +2263,12 @@
             "value": "Delete group “%@”?"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer le groupe « %@ » ?"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1798,6 +2290,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Delete the selected item (hosts from ~/.ssh/config can only be hidden)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer l’élément sélectionné (les hôtes de ~/.ssh/config peuvent uniquement être masqués)"
           }
         },
         "ja": {
@@ -1823,6 +2321,12 @@
             "value": "Cut"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Couper"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1844,6 +2348,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Adds the host to the ignore list; takes effect after saving"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajoute l’hôte à la liste d’exclusion. Prend effet après l’enregistrement"
           }
         },
         "ja": {
@@ -1869,6 +2379,12 @@
             "value": "Items"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éléments"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1890,6 +2406,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Cancel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
           }
         },
         "ja": {
@@ -1915,6 +2437,12 @@
             "value": "Optional; three lowercase letters, e.g. aaa"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Facultatif : trois lettres minuscules, par ex. aaa"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1936,6 +2464,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Multiple new panes appeared, so NeoShuttle could not determine which one was created by ⌘T. The command was not sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plusieurs nouveaux volets sont apparus. NeoShuttle ne peut pas déterminer lequel a été créé par ⌘T. La commande n’a pas été envoyée."
           }
         },
         "ja": {
@@ -1961,6 +2495,12 @@
             "value": "Words contained in names, separated by commas"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots contenus dans les noms, séparés par des virgules"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -1982,6 +2522,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Name"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom"
           }
         },
         "ja": {
@@ -2007,6 +2553,12 @@
             "value": "The name cannot be empty"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le nom ne peut pas être vide"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2028,6 +2580,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The [aaa] name prefix controls sorting and is not displayed; [---] adds a separator after the item."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le préfixe [aaa] du nom définit l’ordre de tri et reste masqué. [---] ajoute un séparateur après l’élément."
           }
         },
         "ja": {
@@ -2053,6 +2611,12 @@
             "value": "Names and groups come from the Host name (/ creates submenus). Add # shuttle.name group/name below Host to override the display name."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les noms et groupes proviennent du nom Host (/ crée des sous-menus). Ajoutez # shuttle.name groupe/nom sous Host pour personnaliser le nom affiché."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2074,6 +2638,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Contains “%@”"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Contient « %@ »"
           }
         },
         "ja": {
@@ -2099,6 +2669,12 @@
             "value": "Launch Command"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commande de lancement"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2120,6 +2696,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Launch Template"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modèle de lancement"
           }
         },
         "ja": {
@@ -2145,6 +2727,12 @@
             "value": "Command"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commande"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2166,6 +2754,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keep Icon in Dock"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conserver l’icône dans le Dock"
           }
         },
         "ja": {
@@ -2191,6 +2785,12 @@
             "value": "Show in Finder"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Afficher dans le Finder"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2212,6 +2812,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Where to Open"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emplacement d’ouverture"
           }
         },
         "ja": {
@@ -2237,6 +2843,12 @@
             "value": "New Item in This Group"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel élément dans ce groupe"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2258,6 +2870,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Add Separator After This Group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un séparateur après ce groupe"
           }
         },
         "ja": {
@@ -2283,6 +2901,12 @@
             "value": "Add Separator After This Item"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ajouter un séparateur après cet élément"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2304,6 +2928,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Runs in a login shell. {cmd} and {title} are replaced with already-quoted arguments; do not quote them again. Example: open -na Rio --args -e /bin/zsh -lic {cmd}"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "S’exécute dans un shell de connexion. {cmd} et {title} sont remplacés par des arguments déjà entre guillemets : n’en ajoutez pas. Exemple : open -na Rio --args -e /bin/zsh -lic {cmd}"
           }
         },
         "ja": {
@@ -2329,6 +2959,12 @@
             "value": "Command to run in the terminal. URLs such as https:// are opened directly."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commande à exécuter dans le terminal. Les URL telles que https:// sont ouvertes directement."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2350,6 +2986,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open in Editor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans l’éditeur"
           }
         },
         "ja": {
@@ -2375,6 +3017,12 @@
             "value": "Hide from Menu"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masquer dans le menu"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2396,6 +3044,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copies the host to a regular item and hides its SSH configuration entry to avoid duplicates"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copie l’hôte en tant qu’élément ordinaire et masque l’entrée de la configuration SSH pour éviter les doublons"
           }
         },
         "ja": {
@@ -2421,6 +3075,12 @@
             "value": "Duplicate Item"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dupliquer l’élément"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2442,6 +3102,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Exact names, separated by commas"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noms exacts, séparés par des virgules"
           }
         },
         "ja": {
@@ -2467,6 +3133,12 @@
             "value": "Saved at %@"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enregistré à %@"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2488,6 +3160,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unsaved changes discarded"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifications non enregistrées abandonnées"
           }
         },
         "ja": {
@@ -2513,6 +3191,12 @@
             "value": "A custom terminal with this name already exists"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un terminal personnalisé porte déjà ce nom"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2536,6 +3220,12 @@
             "value": "Hidden"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masqué"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2554,6 +3244,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Application"
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Application"
@@ -2582,6 +3278,12 @@
             "value": "App name or bundle ID; leave blank to use the name"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom de l’app ou identifiant de bundle ; laissez vide pour utiliser le nom"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2603,6 +3305,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "App name or terminal editor, such as vi or nano"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom de l’app ou éditeur dans le terminal (vi, nano, etc.)"
           }
         },
         "ja": {
@@ -2628,6 +3336,12 @@
             "value": "You have NeoShuttle %@."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Votre version est NeoShuttle %@."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2649,6 +3363,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Current Window"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenêtre actuelle"
           }
         },
         "ja": {
@@ -2674,6 +3394,12 @@
             "value": "Ignore Hosts"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorer les hôtes"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2695,6 +3421,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ignore Keywords"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mots-clés à ignorer"
           }
         },
         "ja": {
@@ -2720,6 +3452,12 @@
             "value": "Ignore Rules"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Règles d’exclusion"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2741,6 +3479,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ignore Rules (%lld hidden)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Règles d’exclusion (%lld masqués)"
           }
         },
         "ja": {
@@ -2766,6 +3510,12 @@
             "value": "To choose a different terminal or opening location, convert this host to an editable item."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour choisir un autre terminal ou emplacement d’ouverture, convertir cet hôte en élément modifiable."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2787,6 +3537,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Groupe"
           }
         },
         "ja": {
@@ -2812,6 +3568,12 @@
             "value": "Source File"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fichier source"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2833,6 +3595,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open ~/.ssh/config"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir ~/.ssh/config"
           }
         },
         "ja": {
@@ -2858,6 +3626,12 @@
             "value": "Open In"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2879,6 +3653,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Open source file in editor"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir le fichier source dans l’éditeur"
           }
         },
         "ja": {
@@ -2904,6 +3684,12 @@
             "value": "Opening Behavior"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mode d’ouverture"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2925,6 +3711,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Command to Run"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Commande à exécuter"
           }
         },
         "ja": {
@@ -2950,6 +3742,12 @@
             "value": "Brings the app to the foreground, presses ⌘N (new window) or ⌘T (tab), then waits for the configured delay before typing the command and pressing Return. Allow NeoShuttle in System Settings › Privacy & Security › Accessibility. If focus changes while waiting, the command is not sent."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Place l’app au premier plan, appuie sur ⌘N (nouvelle fenêtre) ou ⌘T (onglet), puis attend le délai configuré avant de saisir la commande et d’appuyer sur Retour. Autorisez NeoShuttle dans Réglages Système › Confidentialité et sécurité › Accessibilité. Si le focus change pendant l’attente, la commande n’est pas envoyée."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -2971,6 +3769,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Copy"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Copier"
           }
         },
         "ja": {
@@ -2996,6 +3800,12 @@
             "value": "Sort Key"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clé de tri"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3017,6 +3827,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Undo"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
           }
         },
         "ja": {
@@ -3042,6 +3858,12 @@
             "value": "Discard Changes"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abandonner les modifications"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3063,6 +3885,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No hosts in the file"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun hôte dans le fichier"
           }
         },
         "ja": {
@@ -3088,6 +3916,12 @@
             "value": "New Group"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau groupe"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3109,6 +3943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau groupe"
           }
         },
         "ja": {
@@ -3134,6 +3974,12 @@
             "value": "New Item"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel élément"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3155,6 +4001,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Create an item or group inside the currently selected group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Créer un élément ou un groupe dans le groupe sélectionné"
           }
         },
         "ja": {
@@ -3180,6 +4032,12 @@
             "value": "New Custom Terminal"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau terminal personnalisé"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3201,6 +4059,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Item"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel élément"
           }
         },
         "ja": {
@@ -3226,6 +4090,12 @@
             "value": "New Tab"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvel onglet"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3247,6 +4117,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Window"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle fenêtre"
           }
         },
         "ja": {
@@ -3272,6 +4148,12 @@
             "value": "New Terminal"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau terminal"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3293,6 +4175,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "New Terminal %lld"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau terminal %lld"
           }
         },
         "ja": {
@@ -3318,6 +4206,12 @@
             "value": "Method"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Méthode"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3339,6 +4233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unable to read configuration"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de lire la configuration"
           }
         },
         "ja": {
@@ -3364,6 +4264,12 @@
             "value": "Unable to Verify Update Information"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de vérifier les informations de mise à jour"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3385,6 +4291,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unable to Check for Updates"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de rechercher les mises à jour"
           }
         },
         "ja": {
@@ -3410,6 +4322,12 @@
             "value": "Update to %@…"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mettre à jour vers %@…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3431,6 +4349,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Minimize"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réduire"
           }
         },
         "ja": {
@@ -3456,6 +4380,12 @@
             "value": "Unsaved Changes"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifications non enregistrées"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3477,6 +4407,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unknown reason"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cause inconnue"
           }
         },
         "ja": {
@@ -3502,6 +4438,12 @@
             "value": "Unknown error"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erreur inconnue"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3523,6 +4465,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Not Set"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non défini"
           }
         },
         "ja": {
@@ -3548,6 +4496,12 @@
             "value": "From ~/.ssh/config (Read-Only)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depuis ~/.ssh/config (lecture seule)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3569,6 +4523,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "From ~/.ssh/config, read-only"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depuis ~/.ssh/config, en lecture seule"
           }
         },
         "ja": {
@@ -3594,6 +4554,12 @@
             "value": "Check for Updates…"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher les mises à jour…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3615,6 +4581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Simulated Keystrokes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Simulation de frappes"
           }
         },
         "ja": {
@@ -3640,6 +4612,12 @@
             "value": "The template does not contain {cmd}, so the command will not be passed to the terminal."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le modèle ne contient pas {cmd} : la commande ne sera pas transmise au terminal."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3661,6 +4639,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This item uses a legacy Seedmux configuration. Editing changes seedmux_command; the original cmd URL is preserved."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet élément utilise une ancienne configuration Seedmux. La modification concerne seedmux_command ; l’URL cmd d’origine est conservée."
           }
         },
         "ja": {
@@ -3686,6 +4670,12 @@
             "value": "A separator follows this item"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un séparateur suit cet élément"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3707,6 +4697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Each item can override this setting"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chaque élément peut remplacer ce réglage"
           }
         },
         "ja": {
@@ -3732,6 +4728,12 @@
             "value": "Checks GitHub for a new version once a day"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recherche une nouvelle version sur GitHub une fois par jour"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3753,6 +4755,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No Updates Available"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucune mise à jour disponible"
           }
         },
         "ja": {
@@ -3778,6 +4786,12 @@
             "value": "Nothing was installed. Try again later, or check GitHub for the latest version."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rien n’a été installé. Réessayez plus tard ou consultez GitHub pour obtenir la dernière version."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3799,6 +4813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ was not found. Install it first or select another terminal in the configuration."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ est introuvable. Installez-le ou sélectionnez un autre terminal dans la configuration."
           }
         },
         "ja": {
@@ -3824,6 +4844,12 @@
             "value": "Could not bring the app to the foreground. The command was not sent."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de placer l’app au premier plan. La commande n’a pas été envoyée."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3845,6 +4871,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Test"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tester"
           }
         },
         "ja": {
@@ -3870,6 +4902,12 @@
             "value": "Click the Dock icon to open settings"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur l’icône du Dock pour ouvrir les réglages"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3891,6 +4929,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Commands run here when you select a menu item"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les commandes sont exécutées ici lorsque vous sélectionnez un élément du menu"
           }
         },
         "ja": {
@@ -3916,6 +4960,12 @@
             "value": "Run echo in a new tab using the current (unsaved) settings"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécuter echo dans un nouvel onglet avec les réglages actuels (non enregistrés)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3937,6 +4987,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Run once using the current (unsaved) settings"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécuter une fois avec les réglages actuels (non enregistrés)"
           }
         },
         "ja": {
@@ -3962,6 +5018,12 @@
             "value": "Open in Editor"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir dans l’éditeur"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -3983,6 +5045,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Launch at Login"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer à l’ouverture de session"
           }
         },
         "ja": {
@@ -4008,6 +5076,12 @@
             "value": "Move To"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déplacer vers"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4029,6 +5103,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Window"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fenêtre"
           }
         },
         "ja": {
@@ -4054,6 +5134,12 @@
             "value": "Window Title"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Titre de la fenêtre"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4075,6 +5161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Takes effect immediately without saving"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prend effet immédiatement, sans enregistrement"
           }
         },
         "ja": {
@@ -4100,6 +5192,12 @@
             "value": "Delay"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délai"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4121,6 +5219,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Focus changed while waiting. The command was not sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le focus a changé pendant l’attente. La commande n’a pas été envoyée."
           }
         },
         "ja": {
@@ -4146,6 +5250,12 @@
             "value": "Paste"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coller"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4167,6 +5277,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "System"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Système"
           }
         },
         "ja": {
@@ -4192,6 +5308,12 @@
             "value": "System Default (%@)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglage système (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4210,6 +5332,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal"
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Terminal"
@@ -4238,6 +5366,12 @@
             "value": "Edit"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4259,6 +5393,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Edit ~/.ssh/config"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier ~/.ssh/config"
           }
         },
         "ja": {
@@ -4284,6 +5424,12 @@
             "value": "Edit…"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4305,6 +5451,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hosts are also reloaded automatically when you return to this window after editing"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les hôtes sont aussi rechargés automatiquement lorsque vous revenez à cette fenêtre après modification"
           }
         },
         "ja": {
@@ -4330,6 +5482,12 @@
             "value": "Editor"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éditeur"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4351,6 +5509,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Editor Name"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom de l’éditeur"
           }
         },
         "ja": {
@@ -4376,6 +5540,12 @@
             "value": "Edit Configuration File…"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Modifier le fichier de configuration…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4397,6 +5567,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unable to create the script"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de créer le script"
           }
         },
         "ja": {
@@ -4422,6 +5598,12 @@
             "value": "Download and Install Automatically"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Télécharger et installer automatiquement"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4443,6 +5625,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check for Updates Automatically"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rechercher automatiquement les mises à jour"
           }
         },
         "ja": {
@@ -4468,6 +5656,12 @@
             "value": "Custom Terminals"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminaux personnalisés"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4489,6 +5683,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The launch template for custom terminal “%@” does not contain {cmd}; the command will not be passed through."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le modèle launch du terminal personnalisé « %@ » ne contient pas {cmd} : la commande ne sera pas transmise."
           }
         },
         "ja": {
@@ -4514,6 +5714,12 @@
             "value": "Custom terminal “%@” requires a launch template or \"keystroke\": true"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le terminal personnalisé « %@ » nécessite un modèle launch ou \"keystroke\": true"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4532,6 +5738,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Menu"
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Menu"
@@ -4560,6 +5772,12 @@
             "value": "Menu Location"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Emplacement dans le menu"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4581,6 +5799,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Menu Name"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom dans le menu"
           }
         },
         "ja": {
@@ -4606,6 +5830,12 @@
             "value": "The menu is sorted by name. The sort key is prepended as [abc] but is not displayed."
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le menu est trié par nom. La clé de tri est ajoutée au début du nom sous la forme [abc], mais reste masquée."
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4627,6 +5857,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Menu Items"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Éléments du menu"
           }
         },
         "ja": {
@@ -4652,6 +5888,12 @@
             "value": "Menu items and these settings are stored in this file"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les éléments du menu et ces réglages sont enregistrés dans ce fichier"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4675,6 +5917,12 @@
             "value": "A native rewrite of Shuttle for launching commands from the menu bar.\n"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Un lanceur de commandes natif pour la barre des menus, inspiré de Shuttle.\n"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4696,6 +5944,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Name shown in the menu"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nom affiché dans le menu"
           }
         },
         "ja": {
@@ -4733,6 +5987,24 @@
             }
           }
         },
+        "fr": {
+          "variations": {
+            "plural": {
+              "one": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Utilisé par %lld élément"
+                }
+              },
+              "other": {
+                "stringUnit": {
+                  "state": "translated",
+                  "value": "Utilisé par %lld éléments"
+                }
+              }
+            }
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4754,6 +6026,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Overwrite and Save"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écraser et enregistrer"
           }
         },
         "ja": {
@@ -4779,6 +6057,12 @@
             "value": "Settings…"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réglages…"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4800,6 +6084,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Check your internet connection and try again later."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vérifiez votre connexion Internet et réessayez plus tard."
           }
         },
         "ja": {
@@ -4825,6 +6115,12 @@
             "value": "Use Default (%@)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser le réglage par défaut (%@)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4846,6 +6142,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Use Default (terminal appearance)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Utiliser le réglage par défaut (apparence du terminal)"
           }
         },
         "ja": {
@@ -4871,6 +6173,12 @@
             "value": "Convert to Editable Item"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Convertir en élément modifiable"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4892,6 +6200,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Run"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécuter"
           }
         },
         "ja": {
@@ -4917,6 +6231,12 @@
             "value": "Test Run"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lancer le test"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4938,6 +6258,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "No hosts yet. Click “Edit” below to add a Host entry. Your changes will appear here when you return after saving."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun hôte pour le moment. Cliquez sur « Modifier » ci-dessous pour ajouter une entrée Host. Vos modifications apparaîtront ici à votre retour après enregistrement."
           }
         },
         "ja": {
@@ -4963,6 +6289,12 @@
             "value": "No Custom Terminals"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun terminal personnalisé"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -4984,6 +6316,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "This submenu comes from Host names containing / in ~/.ssh/config. Item count: %lld. Rename or rearrange items in the SSH configuration."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce sous-menu provient des noms Host contenant / dans ~/.ssh/config. Nombre d’éléments : %lld. Renommez ou réorganisez les éléments dans la configuration SSH."
           }
         },
         "ja": {
@@ -5009,6 +6347,12 @@
             "value": "Connection Details"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Détails de connexion"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5030,6 +6374,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Quit NeoShuttle"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quitter NeoShuttle"
           }
         },
         "ja": {
@@ -5055,6 +6405,12 @@
             "value": "Exit code %lld"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code de sortie %lld"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5076,6 +6432,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Select an Item on the Left"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sélectionnez un élément à gauche"
           }
         },
         "ja": {
@@ -5101,6 +6463,12 @@
             "value": "General"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Général"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5122,6 +6490,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Wildcard Rule"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Règle avec caractères génériques"
           }
         },
         "ja": {
@@ -5147,6 +6521,12 @@
             "value": "No items in the configuration"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun élément dans la configuration"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5168,6 +6548,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Configuration File"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fichier de configuration"
           }
         },
         "ja": {
@@ -5193,6 +6579,12 @@
             "value": "The configuration file was modified elsewhere"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fichier de configuration a été modifié ailleurs"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5214,6 +6606,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Unable to Parse Configuration File"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d’analyser le fichier de configuration"
           }
         },
         "ja": {
@@ -5239,6 +6637,12 @@
             "value": "Redo"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rétablir"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5260,6 +6664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Show in Menu Again"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réafficher dans le menu"
           }
         },
         "ja": {
@@ -5285,6 +6695,12 @@
             "value": "Reload"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recharger"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5306,6 +6722,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Reload"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Recharger"
           }
         },
         "ja": {
@@ -5331,6 +6753,12 @@
             "value": "Hide NeoShuttle"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Masquer NeoShuttle"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5349,6 +6777,12 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Page"
+          }
+        },
+        "fr": {
           "stringUnit": {
             "state": "translated",
             "value": "Page"
@@ -5377,6 +6811,12 @@
             "value": "Top Level"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Niveau supérieur"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5398,6 +6838,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "The top level must be a JSON object"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le niveau supérieur doit être un objet JSON"
           }
         },
         "ja": {
@@ -5423,6 +6869,12 @@
             "value": "Default Terminal"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminal par défaut"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5446,6 +6898,12 @@
             "value": "(Untitled Group)"
           }
         },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(Groupe sans nom)"
+          }
+        },
         "ja": {
           "stringUnit": {
             "state": "translated",
@@ -5467,6 +6925,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "(Untitled)"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "(Sans nom)"
           }
         },
         "ja": {

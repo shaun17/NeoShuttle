@@ -25,6 +25,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // In-process icon lookups (the About panel's own, alerts) return the blank placeholder
         // here, so the icon is drawn from the bundle's artwork instead.
         if let icon = Self.appIcon { NSApp.applicationIconImage = icon }
+        AppPreferences.disableTextSubstitutions()
         AppPreferences.applyActivationPolicy(settingsOpen: false)
         Updater.shared.start()
         #if DEBUG
@@ -46,7 +47,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                 // After show() has reloaded the document (reloading assigns new ids).
                 DispatchQueue.main.async { [settings] in
                     // The first top-level entry in menu order.
-                    settings.store.hostSelection = ConfigNode.menuOrder(settings.store.document.hosts)
+                    settings.store.hostSelection = settings.store.document.menuOrder.arrange(settings.store.document.hosts)
                         .first { if case .entry = $0 { true } else { false } }?.id
                     if let index = args.firstIndex(of: "--debug-then-tab"), args.count > index + 1 {
                         DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
@@ -179,7 +180,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
 
     private func add(_ nodes: [MenuNode], to menu: NSMenu) {
-        for node in nodes {
+        for (index, node) in nodes.enumerated() {
             let item = NSMenuItem(title: node.title, action: nil, keyEquivalent: "")
             switch node.kind {
             case .host(let host):
@@ -193,16 +194,19 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                 item.submenu = submenu
             }
             menu.addItem(item)
-            if node.separatorAfter { menu.addItem(.separator()) }
+            // After the last item there is nothing to separate.
+            if node.separatorAfter, index < nodes.count - 1 { menu.addItem(.separator()) }
         }
     }
 
     @objc private func openHost(_ sender: NSMenuItem) {
         guard let host = (sender.representedObject as? HostBox)?.host, let config else { return }
-        launcher.launch(config.action(for: host))
+        launcher.launch(host, config: config)
     }
 
-    @objc private func openSettings() {
+    /// Not `openSettings` to AppKit, which gives menu items with that action a gear icon.
+    /// It would be the only icon in the menu.
+    @objc(showMenuEditor) private func openSettings() {
         // Wait for the status menu to finish closing before taking focus.
         DispatchQueue.main.async { self.settings.show() }
     }

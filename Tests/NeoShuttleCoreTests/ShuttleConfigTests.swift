@@ -134,6 +134,19 @@ final class ShuttleConfigTests: XCTestCase {
         XCTAssertEqual(host(config.menu[0])?.name, "First")
     }
 
+    func testManualOrderFollowsTheFile() throws {
+        let config = try parse("""
+        { "menu_order": "Manual", "hosts": [
+          { "name": "z[---]", "cmd": "1" }, { "Work": [ { "name": "b", "cmd": "2" } ] },
+          { "name": "a", "cmd": "3" }, { "Work": [ { "name": "a", "cmd": "4" } ] }
+        ] }
+        """, ssh: [SSHHost(alias: "h", name: "Work/h"), SSHHost(alias: "k", name: "0k")])
+        XCTAssertEqual(titles(config.menu), ["z", "Work", "a", "0k"], "ssh hosts come last")
+        XCTAssertTrue(config.menu[0].separatorAfter)
+        XCTAssertEqual(host(config.menu[0])?.name, "z")
+        XCTAssertEqual(titles(children(config.menu[1])), ["b", "a", "h"], "same-named groups still merge")
+    }
+
     func testSSHHostsMergeIntoGroupsAndRespectFilters() throws {
         let ssh = [
             SSHHost(alias: "web1", name: "Work/web1"),

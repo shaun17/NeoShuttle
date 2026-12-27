@@ -7,36 +7,45 @@ struct HostsEditorView: View {
     var body: some View {
         HSplitView {
             VStack(spacing: 0) {
-                List(selection: $store.hostSelection) {
-                    OutlineGroup(rows, children: \.children) { row in
-                        HostRowLabel(row: row)
-                            .contextMenu { contextMenu(for: row) }
-                    }
+                HostSidebar(rows: rows, store: store) { row in
+                    AnyView(HostRowLabel(row: row).contextMenu { contextMenu(for: row) })
                 }
-                .listStyle(.sidebar)
                 Divider()
-                HStack(spacing: 4) {
+                HStack(spacing: 2) {
                     Menu {
-                        Button("新建条目") { store.addEntry() }
-                        Button("新建分组") { store.addGroup() }
+                        Button { store.addEntry() } label: {
+                            Label("新建条目", systemImage: "terminal").labelStyle(.titleAndIcon)
+                            Text("运行命令或打开链接")
+                        }
+                        Button { store.addGroup() } label: {
+                            Label("新建分组", systemImage: "folder").labelStyle(.titleAndIcon)
+                            Text("把条目收进子菜单")
+                        }
                     } label: {
                         Image(systemName: "plus")
                     }
-                    .menuIndicator(.hidden)
-                    .fixedSize()
                     .help("新建条目或分组，放在当前选中的分组里")
                     Button {
                         if let selection = store.hostSelection { store.delete(selection) }
                     } label: {
                         Image(systemName: "minus")
                     }
-                    .disabled(store.hostSelection.flatMap(store.document.node) == nil)
+                    .disabled(store.hostSelection.map(store.canDelete) != true)
                     .help("删除选中项（~/.ssh/config 里的主机只能隐藏）")
+                    Menu {
+                        Picker("排序方式", selection: menuOrder) {
+                            Text("按名称排序").tag(ItemOrder.name)
+                            Text("手动排序").tag(ItemOrder.manual)
+                        }
+                        .pickerStyle(.inline)
+                    } label: {
+                        Image(systemName: "arrow.up.arrow.down")
+                    }
+                    .help("菜单的排序方式。拖动条目或分组会改为手动排序")
                     Spacer()
                     Text(countSummary).font(.caption).foregroundStyle(.secondary)
                 }
-                .buttonStyle(.borderless)
-                .padding(8)
+                .modifier(SidebarBar())
             }
             .frame(minWidth: 220, idealWidth: 260, maxWidth: 320)
 
@@ -62,7 +71,7 @@ struct HostsEditorView: View {
             ContentUnavailableView(
                 "选择左侧的条目",
                 systemImage: "sidebar.left",
-                description: Text("也可以点左下角的 + 新建条目或分组。菜单按名称排序，分组在前。")
+                description: Text("也可以点左下角的 + 新建条目或分组。拖动可以调整顺序，或移到其他分组。")
             )
         }
     }
@@ -75,9 +84,13 @@ struct HostsEditorView: View {
                 Button("运行") { store.runSSH(item) }
                 Button("转为可编辑条目") { store.convertSSH(item) }
                 Divider()
+                moveMenu(for: row)
+                Divider()
                 Button("在菜单中隐藏") { store.hideSSH(item) }
             }
         case .sshGroup:
+            moveMenu(for: row)
+            Divider()
             Button("打开 ~/.ssh/config") { store.openSSHConfig() }
         case .entry, .group:
             if row.kind == .entry {
@@ -85,18 +98,26 @@ struct HostsEditorView: View {
                 Button("复制条目") { store.duplicate(row.id) }
                 Divider()
             }
-            Menu("移动到") {
-                Button("顶层") { store.document.move(row.id, into: nil) }
-                ForEach(store.document.groupPaths(excluding: row.id), id: \.id) { group in
-                    Button(group.path) { store.document.move(row.id, into: group.id) }
-                }
-            }
+            moveMenu(for: row)
             Divider()
             Button("删除", role: .destructive) { store.delete(row.id) }
         }
     }
 
-    private var rows: [HostRow] { HostRow.build(store.document.hosts, ssh: store.visibleSSHHosts) }
+    private func moveMenu(for row: HostRow) -> some View {
+        Menu("移动到") {
+            Button("顶层") { store.move(row.id, into: nil) }
+            ForEach(store.document.groupPaths(excluding: row.id), id: \.id) { group in
+                Button(group.path) { store.move(row.id, into: group.id) }
+            }
+        }
+    }
+
+    private var rows: [HostRow] { store.document.rows(ssh: store.visibleSSHHosts) }
+
+    private var menuOrder: Binding<ItemOrder> {
+        Binding(get: { store.document.menuOrder }, set: { store.document.setMenuOrder($0, ssh: store.visibleSSHHosts) })
+    }
 
     private var countSummary: String {
         let entries = ConfigGroup(name: "", children: store.document.hosts).entryCount
@@ -113,83 +134,6 @@ struct HostsEditorView: View {
     }
 }
 
-/// The sidebar tree, in the order the menu shows it, ssh_config hosts included.
-struct HostRow: Identifiable, Hashable {
-    enum Kind: Hashable {
-        case entry
-        case group
-        /// A host from ~/.ssh/config (read-only).
-        case ssh
-        /// A group that exists only because an ssh_config host name contains `/`.
-        case sshGroup
-    }
-
-    let id: UUID
-    /// The raw name, which the menu sorts by.
-    let sortName: String
-    let title: String
-    let detail: String?
-    let kind: Kind
-    let separatorAfter: Bool
-    var children: [HostRow]?
-
-    var isGroup: Bool { kind == .group || kind == .sshGroup }
-
-    static func build(_ nodes: [ConfigNode], ssh: [SSHItem]) -> [HostRow] {
-        var rows = nodes.map(row)
-        for item in ssh {
-            insert(item, path: item.groups[...], parentPath: "", into: &rows)
-        }
-        return sorted(rows)
-    }
-
-    private static func row(_ node: ConfigNode) -> HostRow {
-        switch node {
-        case .entry(let entry):
-            let name = entry.menuName
-            return HostRow(id: entry.id, sortName: entry.name, title: name.title.isEmpty ? String(localized: "（未命名）") : name.title,
-                           detail: entry.terminal, kind: .entry, separatorAfter: name.separatorAfter, children: nil)
-        case .group(let group):
-            let name = group.menuName
-            return HostRow(id: group.id, sortName: group.name, title: name.title.isEmpty ? String(localized: "（未命名分组）") : name.title,
-                           detail: nil, kind: .group, separatorAfter: name.separatorAfter,
-                           children: group.children.map(row))
-        }
-    }
-
-    /// Mirrors how the menu merges ssh hosts: into a config group with the same raw name, or a new group.
-    private static func insert(_ item: SSHItem, path: ArraySlice<String>, parentPath: String, into rows: inout [HostRow]) {
-        guard let head = path.first else {
-            rows.append(HostRow(id: item.id, sortName: item.leaf, title: item.leaf, detail: "ssh",
-                                kind: .ssh, separatorAfter: false, children: nil))
-            return
-        }
-        let groupPath = parentPath + "/" + head
-        if let index = rows.firstIndex(where: { $0.isGroup && $0.sortName == head }) {
-            var children = rows[index].children ?? []
-            insert(item, path: path.dropFirst(), parentPath: groupPath, into: &children)
-            rows[index].children = children
-        } else {
-            var children: [HostRow] = []
-            insert(item, path: path.dropFirst(), parentPath: groupPath, into: &children)
-            rows.append(HostRow(id: UUID.stable("ssh-group:\(groupPath)"), sortName: head, title: head,
-                                detail: nil, kind: .sshGroup, separatorAfter: false, children: children))
-        }
-    }
-
-    private static func sorted(_ rows: [HostRow]) -> [HostRow] {
-        let byName: (HostRow, HostRow) -> Bool = {
-            $0.sortName.localizedCaseInsensitiveCompare($1.sortName) == .orderedAscending
-        }
-        let groups = rows.filter(\.isGroup).sorted(by: byName).map { group in
-            var group = group
-            group.children = sorted(group.children ?? [])
-            return group
-        }
-        return groups + rows.filter { !$0.isGroup }.sorted(by: byName)
-    }
-}
-
 private struct HostRowLabel: View {
     let row: HostRow
 
@@ -201,12 +145,24 @@ private struct HostRowLabel: View {
             if let detail = row.detail {
                 Text(detail).font(.caption).foregroundStyle(.secondary)
             }
+            // The whole row can be dragged; the handle is there to say so.
+            Image(systemName: "line.3.horizontal").font(.caption).foregroundStyle(.tertiary)
+                .help("拖动可以调整顺序，或移到其他分组")
+                .accessibilityHidden(true)
+        }
+        .frame(height: HostSidebar.rowHeight)
+        .padding(.bottom, row.separatorAfter ? HostSidebar.separatorHeight : 0)
+        .overlay(alignment: .bottom) {
             if row.separatorAfter {
-                Image(systemName: "line.3.horizontal").font(.caption2).foregroundStyle(.tertiary)
-                    .help("此项后有分隔线")
+                Rectangle().fill(.tertiary).frame(height: 1).padding(.bottom, HostSidebar.separatorHeight / 2)
             }
         }
-        .help(row.kind == .ssh ? String(localized: "来自 ~/.ssh/config，只读") : "")
+        .help(note)
+    }
+
+    private var note: String {
+        if row.separatorAfter { return String(localized: "此项后有分隔线") }
+        return row.kind == .ssh ? String(localized: "来自 ~/.ssh/config，只读") : ""
     }
 
     private var icon: String {
@@ -223,20 +179,17 @@ private struct EntryEditor: View {
     @Binding var entry: ConfigEntry
     @Binding var parent: UUID?
     let store: ConfigEditorStore
+    @FocusState private var editsName: Bool
 
     var body: some View {
         Form {
             Section {
-                TextField("名称", text: $entry.menuName.title, prompt: Text("菜单里显示的名字"))
+                BoxedField(label: "名称", text: $entry.menuName.title, prompt: Text("菜单里显示的名字"))
+                    .focused($editsName)
+                    .onAppear { editsName = store.isJustAdded(entry.id) }
                 VStack(alignment: .leading, spacing: 4) {
                     Text("命令")
-                    TextEditor(text: $entry.command)
-                        .font(.system(.body, design: .monospaced))
-                        .frame(minHeight: 70, maxHeight: 160)
-                        .scrollContentBackground(.hidden)
-                        .padding(4)
-                        .background(.background, in: RoundedRectangle(cornerRadius: 5))
-                        .overlay(RoundedRectangle(cornerRadius: 5).strokeBorder(.separator))
+                    CommandEditor(text: $entry.command)
                     Text(commandHint).font(.caption).foregroundStyle(.secondary)
                 }
             }
@@ -261,14 +214,11 @@ private struct EntryEditor: View {
                         Text(choice.label).tag(String?.some(choice.value))
                     }
                 }
-                ThemePicker(value: $entry.theme, terminals: themeTerminals,
-                            noneLabel: inheritedTheme, store: store)
-                if themeTerminals.isEmpty {
-                    Text(String(localized: "\(effectiveTerminal) 不支持按名字切换外观，主题只对 Terminal 和 iTerm 有效。"))
-                        .font(.caption)
-                        .foregroundStyle(.secondary)
+                if let themeTerminal = store.themeTerminal(entry.terminal) {
+                    ThemePicker(value: $entry.theme, terminals: [themeTerminal],
+                                noneLabel: inheritedTheme, store: store)
                 }
-                TextField("窗口标题", text: $entry.title.orEmpty, prompt: Text(entry.menuName.title))
+                BoxedField(label: "窗口标题", text: $entry.title.orEmpty, prompt: Text(entry.menuName.title))
             }
 
             Section("菜单") {
@@ -278,7 +228,9 @@ private struct EntryEditor: View {
                         Text(group.path).tag(UUID?.some(group.id))
                     }
                 }
-                SortKeyField(value: $entry.menuName.sortKey)
+                if store.document.menuOrder == .name {
+                    SortKeyField(value: $entry.menuName.sortKey)
+                }
                 Toggle("在此项后加分隔线", isOn: $entry.menuName.separatorAfter)
             }
 
@@ -295,14 +247,6 @@ private struct EntryEditor: View {
         .formStyle(.grouped)
     }
 
-    private var effectiveTerminal: String {
-        store.canonicalTerminal(entry.terminal) ?? store.canonicalTerminal(store.document.string("terminal")) ?? "Terminal"
-    }
-
-    private var themeTerminals: [TerminalKind] {
-        store.themeTerminal(entry.terminal).map { [$0] } ?? []
-    }
-
     private var inheritedTheme: String {
         let global = store.document.string("default_theme").flatMap { $0.isEmpty ? nil : $0 }
         return global.map { String(localized: "跟随默认（\($0)）") } ?? String(localized: "跟随默认（终端自己的外观）")
@@ -312,7 +256,7 @@ private struct EntryEditor: View {
         if entry.usesSeedmuxCommand {
             return String(localized: "此条目来自旧的 Seedmux 转接配置，编辑的是 seedmux_command，原来的 cmd 链接保持不变。")
         }
-        return String(localized: "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。")
+        return String(localized: "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。写 {input:名称} 或 {input:名称=默认值}，运行前会先让你填写。")
     }
 
     /// Stored values like "Seedmux.app" are shown as the canonical "Seedmux".
@@ -332,15 +276,46 @@ private struct EntryEditor: View {
 
 }
 
+/// A text editor that looks like the bordered text fields around it.
+private struct CommandEditor: View {
+    @Binding var text: String
+    @FocusState private var isFocused: Bool
+
+    var body: some View {
+        let shape = RoundedRectangle(cornerRadius: 6)
+        TextEditor(text: $text)
+            .focused($isFocused)
+            .font(.system(.body, design: .monospaced))
+            .frame(minHeight: 70, maxHeight: 160)
+            .scrollContentBackground(.hidden)
+            .overlay(alignment: .topLeading) {
+                if text.isEmpty {
+                    Text(verbatim: "ssh user@host")
+                        .font(.system(.body, design: .monospaced))
+                        .foregroundStyle(Color(nsColor: .placeholderTextColor))
+                        .padding(.leading, 5)
+                        .allowsHitTesting(false)
+                }
+            }
+            .padding(4)
+            .background(Color(nsColor: .textBackgroundColor), in: shape)
+            .overlay(shape.strokeBorder(.primary.opacity(0.18)))
+            .overlay(shape.stroke(Color(nsColor: .keyboardFocusIndicatorColor), lineWidth: 3).opacity(isFocused ? 1 : 0))
+    }
+}
+
 private struct GroupEditor: View {
     @Binding var group: ConfigGroup
     @Binding var parent: UUID?
     let store: ConfigEditorStore
+    @FocusState private var editsName: Bool
 
     var body: some View {
         Form {
             Section {
-                TextField("分组名称", text: $group.menuName.title)
+                BoxedField(label: "分组名称", text: $group.menuName.title)
+                    .focused($editsName)
+                    .onAppear { editsName = store.isJustAdded(group.id) }
                 LabeledContent("包含条目", value: String(localized: "\(group.entryCount) 个"))
             }
             Section("菜单") {
@@ -350,7 +325,9 @@ private struct GroupEditor: View {
                         Text(candidate.path).tag(UUID?.some(candidate.id))
                     }
                 }
-                SortKeyField(value: $group.menuName.sortKey)
+                if store.document.menuOrder == .name {
+                    SortKeyField(value: $group.menuName.sortKey)
+                }
                 Toggle("在此分组后加分隔线", isOn: $group.menuName.separatorAfter)
             }
             Section {
@@ -376,7 +353,7 @@ private struct SortKeyField: View {
     @State private var text = ""
 
     var body: some View {
-        TextField("排序键", text: $text, prompt: Text("可选，三个小写字母，如 aaa"))
+        BoxedField(label: "排序键", text: $text, prompt: Text("可选，三个小写字母，如 aaa"))
             .onAppear { text = value }
             .onChange(of: text) { _, newValue in
                 let cleaned = String(newValue.lowercased().filter { $0.isASCII && $0.isLetter }.prefix(3))
@@ -396,14 +373,14 @@ private struct SSHHostDetail: View {
         Form {
             Section {
                 LabeledContent("菜单名称", value: item.leaf)
-                LabeledContent("菜单位置", value: item.groups.isEmpty ? String(localized: "顶层") : item.groups.joined(separator: " / "))
+                LabeledContent("菜单位置", value: store.menuPath(of: item))
                 LabeledContent("执行命令") {
                     Text(item.command).font(.system(.body, design: .monospaced)).textSelection(.enabled)
                 }
             } header: {
                 Label("来自 ~/.ssh/config（只读）", systemImage: "network")
             } footer: {
-                Text("名称和分组来自 Host 名（/ 会变成子菜单），也可以在 Host 下一行写 # shuttle.name 分组/名字 单独改。")
+                Text("名称和分组来自 Host 名（/ 会变成子菜单），也可以在 Host 下一行写 # shuttle.name 分组/名字 单独改。拖动只改变它在菜单里的位置，不会修改 ~/.ssh/config。")
                     .font(.caption)
                     .foregroundStyle(.secondary)
             }
@@ -467,7 +444,7 @@ private struct SSHGroupDetail: View {
         ContentUnavailableView {
             Label(row.title, systemImage: "folder.badge.gearshape")
         } description: {
-            Text(String(localized: "这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 \(row.children?.count ?? 0) 项。改名或调整要在 ssh 配置里改。"))
+            Text(String(localized: "这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 \(row.children?.count ?? 0) 项。改名要在 ssh 配置里改，拖动可以调整位置。"))
         } actions: {
             Button("打开 ~/.ssh/config") { store.openSSHConfig() }
         }

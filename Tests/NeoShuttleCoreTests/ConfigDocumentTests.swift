@@ -75,7 +75,8 @@ final class ConfigDocumentTests: XCTestCase {
     func testMenuNameParts() {
         let name = MenuName(raw: "[aaa][---]Jump")
         XCTAssertEqual(name, MenuName(sortKey: "aaa", separatorAfter: true, title: "Jump"))
-        XCTAssertEqual(name.raw, "[aaa][---]Jump")
+        XCTAssertEqual(name.raw, "[aaa]Jump[---]")
+        XCTAssertEqual(MenuName(raw: name.raw), name)
         XCTAssertEqual(MenuName(sortKey: "AB", separatorAfter: false, title: "x").raw, "x", "invalid keys are dropped")
         XCTAssertEqual(MenuName(raw: "plain"), MenuName(title: "plain"))
     }
@@ -98,16 +99,64 @@ final class ConfigDocumentTests: XCTestCase {
         doc.insert(.entry(added), into: inner)
         XCTAssertEqual(doc.parentGroup(of: added.id), inner)
 
-        doc.move(added.id, into: nil)
+        doc.move(added.id, into: nil, ssh: [])
         XCTAssertNil(doc.parentGroup(of: added.id))
         XCTAssertNotNil(doc.entry(added.id))
 
-        doc.move(work, into: inner)
+        doc.move(work, into: inner, ssh: [])
         XCTAssertEqual(doc.parentGroup(of: inner), work, "a group can't move into its own descendant")
 
         XCTAssertNotNil(doc.remove(work))
         XCTAssertNil(doc.node(inner))
         XCTAssertEqual(doc.groupPaths().count, 0)
+    }
+
+    private func names(_ nodes: [ConfigNode]) -> [String] { nodes.map(\.rawName) }
+
+    func testMovingToAPosition() throws {
+        var doc = ConfigDocument(hosts: ["a", "b", "c", "d"].map { .entry(ConfigEntry(name: $0, command: "ls")) })
+        let ids = doc.hosts.map(\.id)
+        doc.move(ids[0], into: nil, at: 3, ssh: [])
+        XCTAssertEqual(names(doc.hosts), ["b", "c", "a", "d"], "down: lands before the item that was at 3")
+        XCTAssertEqual(doc.menuOrder, .manual)
+        doc.move(ids[3], into: nil, at: 0, ssh: [])
+        XCTAssertEqual(names(doc.hosts), ["d", "b", "c", "a"], "up")
+        doc.move(ids[1], into: nil, at: 1, ssh: [])
+        doc.move(ids[1], into: nil, at: 2, ssh: [])
+        XCTAssertEqual(names(doc.hosts), ["d", "b", "c", "a"], "either side of itself is where it already is")
+        doc.move(ids[3], into: nil, at: 99, ssh: [])
+        XCTAssertEqual(names(doc.hosts), ["b", "c", "a", "d"])
+
+        let group = ConfigGroup(name: "G", children: [.entry(ConfigEntry(name: "x", command: "ls"))])
+        doc.insert(.group(group), into: nil, at: 1)
+        doc.move(ids[3], into: group.id, at: 0, ssh: [])
+        XCTAssertEqual(names(doc.hosts), ["b", "G", "c", "a"])
+        XCTAssertEqual(names(doc.children(of: group.id)), ["d", "x"])
+        let before = doc
+        doc.move(group.id, into: group.id, ssh: [])
+        doc.move(ids[0], into: UUID(), ssh: [])
+        XCTAssertEqual(doc, before, "into itself, or a group that doesn't exist")
+    }
+
+    func testSwitchingToManualOrderKeepsWhatIsShown() throws {
+        var doc = try ConfigDocument(data: Data("""
+        { "show_ssh_config_hosts": false, "hosts": [
+          { "name": "b", "cmd": "1" }, { "name": "[aaa]z", "cmd": "2" },
+          { "Work": [ { "name": "y", "cmd": "3" }, { "name": "x", "cmd": "4" }, { "Sub": [] } ] }
+        ] }
+        """.utf8))
+        let before = try ShuttleConfig.parse(doc.serialized()).menu
+        doc.setMenuOrder(.manual, ssh: [])
+        XCTAssertEqual(names(doc.hosts), ["Work", "[aaa]z", "b"])
+        XCTAssertEqual(try ShuttleConfig.parse(doc.serialized()).menu, before)
+
+        // Now an entry can go above a group, and the menu follows after a save.
+        doc.move(doc.hosts[2].id, into: nil, at: 0, ssh: [])
+        XCTAssertEqual(try ShuttleConfig.parse(doc.serialized()).menu.map(\.title), ["b", "Work", "z"])
+
+        doc.setMenuOrder(.name, ssh: [])
+        XCTAssertNil(doc.string("menu_order"), "the default leaves no key behind")
+        XCTAssertEqual(try ShuttleConfig.parse(doc.serialized()).menu, before)
     }
 
     func testRenamingCustomTerminalUpdatesReferences() throws {

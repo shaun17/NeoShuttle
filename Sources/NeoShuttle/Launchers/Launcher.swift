@@ -29,6 +29,21 @@ enum LaunchError: Error, LocalizedError {
 @MainActor
 final class Launcher {
     private let seedmux = SeedmuxLauncher()
+    private let inputPanel = InputPanelController()
+
+    /// Runs a menu entry, asking for its `{input:…}` values first.
+    func launch(_ host: HostEntry, config: ShuttleConfig) {
+        let template = CommandTemplate(host.command)
+        guard !template.inputs.isEmpty else {
+            launch(config.action(for: host))
+            return
+        }
+        inputPanel.ask(template, title: host.name) { command in
+            var host = host
+            host.command = command
+            self.launch(config.action(for: host))
+        }
+    }
 
     func launch(_ action: LaunchAction) {
         Task {

@@ -11,6 +11,15 @@ enum AppPreferences {
         set { UserDefaults.standard.set(newValue, forKey: showDockIconKey) }
     }
 
+    /// What is typed here are commands, so `"` and `--` must not turn into `“` and `—`,
+    /// whatever the keyboard settings of the Mac are.
+    static func disableTextSubstitutions() {
+        for name in ["QuoteSubstitution", "DashSubstitution",
+                     "SpellingCorrection", "PeriodSubstitution", "Capitalization"] {
+            UserDefaults.standard.set(false, forKey: "NSAutomatic\(name)Enabled")
+        }
+    }
+
     /// The settings window always gets a Dock icon so it can be found with ⌘Tab.
     static func applyActivationPolicy(settingsOpen: Bool) {
         NSApp.setActivationPolicy(showDockIcon || settingsOpen ? .regular : .accessory)

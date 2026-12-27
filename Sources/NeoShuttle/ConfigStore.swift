@@ -47,6 +47,7 @@ enum DefaultConfig {
         let comments = [
             String(localized: "terminal: Terminal | iTerm | Ghostty | Seedmux | Warp | kitty | WezTerm | Alacritty，或 custom_terminals 里的名字；单个条目也可以写 \"terminal\" 覆盖"),
             String(localized: "custom_terminals: launch 模板用 {cmd} / {title} 占位；没有命令行接口的终端可用 \"keystroke\": true 模拟按键（需辅助功能权限）"),
+            String(localized: "cmd 里写 {input:名称} 或 {input:名称=默认值}，运行前会先让你填写"),
             "inTerminal / open_in: new | tab | current | split",
             String(localized: "editor: default 表示用系统默认应用打开；写应用名或 bundle id（如 Cursor、Zed、Visual Studio Code）就用该应用打开；写 vi、nano 等则在终端里编辑"),
             String(localized: "名称前缀 [aaa] 控制排序且不显示，[---] 会在该项后加分隔线"),

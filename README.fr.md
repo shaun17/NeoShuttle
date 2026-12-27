@@ -44,6 +44,8 @@ C’est une réécriture native de [fitztrev/shuttle](https://github.com/fitztre
 - **Compatible avec la configuration de Shuttle** : lit directement `~/.shuttle.json`. Les groupes, les préfixes de tri `[aaa]`, les séparateurs `[---]`, `~/.shuttle.path` et `~/.shuttle-alt.json` fonctionnent comme dans l’app d’origine.
 - **Huit terminaux intégrés** : Terminal, iTerm, Ghostty, Seedmux, Warp, kitty, WezTerm et Alacritty. Vous pouvez en ajouter d’autres avec un modèle de lancement ou la simulation de frappes.
 - **Ouverture personnalisée pour chaque élément** : chaque élément peut avoir son propre terminal et s’ouvrir dans une nouvelle fenêtre, un nouvel onglet, la fenêtre actuelle ou un volet scindé.
+- **Réorganisation par glisser-déposer** : faites glisser les éléments, les groupes et les hôtes SSH dans la fenêtre de réglages pour changer l’ordre du menu ou les placer dans un autre groupe, ou gardez le tri par nom.
+- **Valeurs saisies à l’exécution** : écrivez `{input:service}` dans une commande et NeoShuttle demande la valeur quand vous choisissez l’élément. Un seul élément suffit ainsi pour plusieurs services.
 - **Fenêtre de réglages** : gérez les éléments et les groupes dans une arborescence, modifiez-les dans un formulaire et utilisez **Lancer le test** pour essayer vos modifications avant de les enregistrer. Les champs que la fenêtre ne reconnaît pas sont conservés à l’enregistrement.
 - **Hôtes SSH** : ajoutez au menu les hôtes de `~/.ssh/config`, consultez leurs détails de connexion et masquez ceux dont vous n’avez pas besoin.
 - **Native sur Apple Silicon** : un binaire universel, sans Rosetta.
@@ -75,7 +77,7 @@ Les réglages comportent trois pages. Les modifications de la configuration ne s
 
 | Page | Contenu |
 |---|---|
-| Éléments du menu | Une arborescence dans le même ordre que le menu (groupes en premier, tri par nom). Modifiez le nom, la commande, le terminal, l’emplacement d’ouverture, le thème, le titre de la fenêtre, le groupe, la clé de tri et le séparateur. Faites un clic droit pour exécuter, dupliquer, déplacer ou supprimer. Les hôtes de `~/.ssh/config` sont affichés en lecture seule. |
+| Éléments du menu | Une arborescence dans le même ordre que le menu. Faites glisser les éléments pour les réordonner ou les placer dans un autre groupe. Le menu est trié par nom, les groupes en premier, jusqu’au premier glisser-déposer, qui active l’ordre manuel ; le bouton de tri en bas à gauche permet de revenir en arrière. Modifiez le nom, la commande, le terminal, l’emplacement d’ouverture, le thème, le titre de la fenêtre, le groupe, la clé de tri et le séparateur. Faites un clic droit pour exécuter, dupliquer, déplacer ou supprimer. Les hôtes de `~/.ssh/config` sont affichés en lecture seule. |
 | Général | Terminal, emplacement d’ouverture et thème par défaut ; fichier de configuration et éditeur ; activation, liste et règles d’exclusion des hôtes SSH ; lancement à l’ouverture de session, icône du Dock et mises à jour automatiques. |
 | Terminaux personnalisés | Créez et testez des terminaux personnalisés. Si vous en renommez un, les éléments qui l’utilisent sont aussi mis à jour. |
 
@@ -114,6 +116,7 @@ Le fichier de configuration est par défaut `~/.shuttle.json`. Il est relu à ch
 |---|---|---|
 | `terminal` | Nom du terminal | Le terminal par défaut : un terminal intégré (la casse et le suffixe `.app` n’ont pas d’importance) ou un nom défini dans `custom_terminals`. |
 | `open_in` | `tab` / `new` | L’emplacement où les commandes s’ouvrent par défaut. |
+| `menu_order` | `name` / `manual` | Ordre du menu. `name` (par défaut) trie par nom, les groupes en premier ; `manual` suit l’ordre de `hosts`, avec à la fin les hôtes de `~/.ssh/config` que vous n’avez pas déplacés. |
 | `default_theme` | Nom du profil | L’apparence par défaut. Ne s’applique qu’aux profils de Terminal et d’iTerm. |
 | `editor` | `default` / nom d’app / commande | Ce que **Modifier…** utilise pour ouvrir le fichier de configuration. `default` utilise l’app par défaut du système, un nom d’app comme `Zed` ou `Cursor` utilise cette app, et `vi` ou `nano` s’ouvre dans le terminal. |
 | `show_ssh_config_hosts` | `true` / `false` | Indique s’il faut ajouter les hôtes de `~/.ssh/config`. |
@@ -126,13 +129,25 @@ Champs d’un élément :
 
 | Clé | Description |
 |---|---|
-| `name` | Le nom affiché dans le menu. Un préfixe `[abc]` définit l’ordre de tri et reste masqué ; `[---]` ajoute un séparateur après l’élément. |
-| `cmd` | La commande à exécuter. Un lien tel que `https://…` est ouvert directement. |
+| `name` | Le nom affiché dans le menu. Un préfixe `[abc]` définit l’ordre du tri par nom et reste masqué ; `[---]` ajoute un séparateur après l’élément. |
+| `cmd` | La commande à exécuter. Un lien tel que `https://…` est ouvert directement. Peut contenir des [valeurs à saisir](#valeurs-à-saisir). |
 | `terminal` | Le terminal de cet élément, à la place du terminal par défaut. |
 | `inTerminal` | `new` / `tab` / `current` / `split`, pour cet élément uniquement. |
 | `theme` / `title` | Apparence et titre de la fenêtre. |
 
 Les champs `terminal` et `inTerminal` d’un élément ont priorité sur les réglages par défaut. Lorsque des éléments ont leur propre emplacement d’ouverture, la page **Général** le signale et permet de tous les ramener au réglage par défaut.
+
+### Valeurs à saisir
+
+Écrivez `{input:nom}` dans `cmd` : quand vous choisissez l’élément, un panneau demande d’abord la valeur et affiche un aperçu de la commande qui sera exécutée. `{input:nom=valeur}` préremplit une valeur par défaut :
+
+```json
+{ "name": "Journaux", "cmd": "tail -n {input:lignes=200} -f /var/log/{input:service}.log" }
+```
+
+- Un nom utilisé plusieurs fois n’est demandé qu’une fois, et sa valeur est reprise partout. Toutes les valeurs sont obligatoires.
+- Les valeurs sont transmises telles quelles : elles sont mises entre guillemets si elles contiennent des espaces ou des caractères spéciaux, et vous pouvez aussi placer `{input:nom}` entre guillemets. Écrivez les jokers et les pipes dans la commande elle-même.
+- Si `cmd` est un lien, les valeurs sont encodées pour les URL.
 
 ### Hôtes SSH
 
@@ -143,6 +158,14 @@ Host db1
     HostName 10.0.0.12
     # shuttle.name Work/Base de données
 ```
+
+Les hôtes SSH peuvent aussi être déplacés dans la fenêtre de réglages. `~/.ssh/config` n’est pas modifié ; leur place est conservée dans `hosts` sous forme de référence :
+
+```json
+{ "name": "db1", "cmd": "ssh db1", "ssh_host": "db1" }
+```
+
+`ssh_host` est le nom `Host`. Le nom affiché et la connexion proviennent toujours de `~/.ssh/config`, et la référence n’est plus affichée si l’hôte y est supprimé ou s’il est masqué.
 
 ## Terminaux pris en charge
 
@@ -248,7 +271,7 @@ python3 Scripts/make-menu-bar-icon.py    # nécessite Pillow
 
 ## Limites actuelles
 
-- Ghostty, Seedmux et certains autres terminaux ne permettent pas de choisir l’apparence par son nom : `theme` ne fonctionne donc qu’avec Terminal et iTerm.
+- Ghostty, Seedmux et certains autres terminaux ne permettent pas de choisir l’apparence par son nom : `theme` ne fonctionne donc qu’avec Terminal et iTerm. Avec un autre terminal, les réglages n’affichent pas le thème.
 - Seedmux n’a pas d’interface externe publique. NeoShuttle utilise l’interface de contrôle local que Seedmux fournit pour la collaboration entre agents ; cette partie peut donc nécessiter des adaptations après une mise à jour de Seedmux.
 - Warp ne peut exécuter des commandes que par une Launch Configuration : il ouvre donc toujours une nouvelle fenêtre.
 - L’enregistrement depuis la fenêtre de réglages reformate le fichier de configuration et ne conserve pas les commentaires JSON5.

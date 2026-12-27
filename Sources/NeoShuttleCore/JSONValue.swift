@@ -51,8 +51,8 @@ public enum JSONValue: Sendable, Equatable {
 /// (`name` before `cmd`, `hosts` last), everything else alphabetically.
 enum JSONWriter {
     static let keyPriority = [
-        "_comments", "name", "cmd", "editor", "launch_at_login", "terminal", "iTerm_version",
-        "default_theme", "open_in", "show_ssh_config_hosts", "ssh_config_ignore_hosts",
+        "_comments", "name", "cmd", "ssh_host", "editor", "launch_at_login", "terminal", "iTerm_version",
+        "default_theme", "open_in", "menu_order", "show_ssh_config_hosts", "ssh_config_ignore_hosts",
         "ssh_config_ignore_keywords", "custom_terminals", "launch", "app", "keystroke", "delay",
         "inTerminal", "theme", "title",
     ]

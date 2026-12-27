@@ -22,7 +22,7 @@ struct CustomTerminalsView: View {
                     }
                 }
                 Divider()
-                HStack(spacing: 4) {
+                HStack(spacing: 2) {
                     Button { store.addTerminal() } label: { Image(systemName: "plus") }
                         .help("新建自定义终端")
                     Button {
@@ -33,8 +33,7 @@ struct CustomTerminalsView: View {
                     .disabled(store.terminalSelection == nil)
                     Spacer()
                 }
-                .buttonStyle(.borderless)
-                .padding(8)
+                .modifier(SidebarBar())
             }
             .frame(minWidth: 220, idealWidth: 260, maxWidth: 320)
 
@@ -68,7 +67,7 @@ private struct TerminalEditor: View {
     var body: some View {
         Form {
             Section {
-                TextField("名称", text: $name)
+                BoxedField(label: "名称", text: $name)
                     .onAppear { name = terminal.name }
                     .onSubmit(commitName)
                     .onChange(of: name) { _, _ in commitName() }
@@ -85,7 +84,7 @@ private struct TerminalEditor: View {
             switch terminal.kind {
             case .launch:
                 Section {
-                    TextField("启动模板", text: $terminal.launch, axis: .vertical)
+                    BoxedField(label: "启动模板", text: $terminal.launch, axis: .vertical)
                         .font(.system(.body, design: .monospaced))
                         .lineLimit(2...5)
                     if !terminal.launch.contains("{cmd}") {
@@ -98,7 +97,7 @@ private struct TerminalEditor: View {
                 }
             case .keystroke:
                 Section {
-                    TextField("应用", text: $terminal.app, prompt: Text("应用名或 bundle id，留空则用名称"))
+                    BoxedField(label: "应用", text: $terminal.app, prompt: Text("应用名或 bundle id，留空则用名称"))
                     LabeledContent("等待时间") {
                         HStack {
                             Slider(value: $terminal.delay, in: 0.2...5, step: 0.1)
@@ -155,6 +154,8 @@ private struct TerminalEditor: View {
                     total + (entry.terminal?.lowercased() == terminal.name.lowercased() ? 1 : 0)
                 case .group(let group):
                     total + count(group.children)
+                case .ssh:
+                    total
                 }
             }
         }

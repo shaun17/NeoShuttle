@@ -1,8 +1,8 @@
 import AppKit
 import NeoShuttleCore
 
-/// Ghostty 1.3+ AppleScript. The command is typed into the user's shell via
-/// `initial input`, so the shell stays open after the command exits, like Terminal.
+/// Ghostty 1.3+ AppleScript. The command is typed into the user's shell, so the shell
+/// stays open after the command exits, like Terminal.
 @MainActor
 enum GhosttyLauncher {
     static func run(_ request: TerminalRequest) throws {
@@ -15,31 +15,31 @@ enum GhosttyLauncher {
     }
 
     static func script(_ request: TerminalRequest) -> String {
-        let command = AppleScriptText.literal(request.command)
-        let newWindow = "new window with configuration cfg"
-        let body: [String] = switch request.mode {
+        let newWindow = "set t to focused terminal of selected tab of (new window with configuration cfg)"
+        let open: String = switch request.mode {
         case .new:
-            [newWindow]
+            newWindow
         case .tab:
-            ["if (count of windows) is 0 then", newWindow, "else",
-             "new tab in front window with configuration cfg", "end if"]
+            "set t to focused terminal of (new tab in front window with configuration cfg)"
         case .split:
-            ["if (count of windows) is 0 then", newWindow, "else",
-             "split (focused terminal of selected tab of front window) direction right with configuration cfg",
-             "end if"]
+            "set t to split (focused terminal of selected tab of front window) direction right with configuration cfg"
         case .current:
-            // `input text` is a paste, so Return is sent as a separate key press.
-            ["if (count of windows) is 0 then", newWindow, "else",
-             "set t to focused terminal of selected tab of front window",
-             "input text \(command) to t",
-             #"send key "enter" to t"#,
-             "end if"]
+            "set t to focused terminal of selected tab of front window"
         }
-        return ([
+        // Not `initial input` of the configuration: Ghostty 1.3 garbles anything but ASCII in it.
+        // `input text` is a paste, so Return is sent as a separate key press.
+        return [
             #"tell application "Ghostty""#,
             "activate",
             "set cfg to new surface configuration",
-            "set initial input of cfg to \(command) & linefeed",
-        ] + body + ["end tell"]).joined(separator: "\n")
+            "if (count of windows) is 0 then",
+            newWindow,
+            "else",
+            open,
+            "end if",
+            "input text \(AppleScriptText.literal(request.command)) to t",
+            #"send key "enter" to t"#,
+            "end tell",
+        ].joined(separator: "\n")
     }
 }

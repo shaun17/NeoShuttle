@@ -94,7 +94,7 @@ extension Binding where Value == String? {
 /// Picks a Terminal profile or iTerm Profile by name instead of typing it from memory.
 struct ThemePicker: View {
     @Binding var value: String?
-    /// Which apps' profiles to offer; empty when the terminal in use has no themes.
+    /// Which apps' profiles to offer.
     let terminals: [TerminalKind]
     /// The nil choice: "follow the default" for an entry, "none" for the global default.
     let noneLabel: String
@@ -121,15 +121,13 @@ struct ThemePicker: View {
             }
             if let missing {
                 Section {
-                    // With no supporting terminal nothing is offered, so the name isn't "missing".
-                    Text(terminals.isEmpty ? missing : String(localized: "\(missing)（未找到）")).tag(String?.some(missing))
+                    Text(String(localized: "\(missing)（未找到）")).tag(String?.some(missing))
                 }
             }
         } label: {
             Text("主题")
             if let subtitle { Text(subtitle) }
         }
-        .disabled(terminals.isEmpty)
     }
 
     /// "" in the file means the same as no theme.

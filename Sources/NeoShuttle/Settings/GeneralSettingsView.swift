@@ -64,8 +64,10 @@ struct GeneralSettingsView: View {
                 .font(.callout)
                 .transition(.opacity.combined(with: .move(edge: .top)))
             }
-            ThemePicker(value: defaultTheme, terminals: [.terminal, .iTerm],
-                        noneLabel: String(localized: "不设置"), subtitle: themeHint, store: store)
+            if store.usesThemes {
+                ThemePicker(value: defaultTheme, terminals: [.terminal, .iTerm],
+                            noneLabel: String(localized: "不设置"), subtitle: themeHint, store: store)
+            }
         }
     }
 

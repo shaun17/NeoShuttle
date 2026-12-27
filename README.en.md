@@ -44,6 +44,8 @@ It is a native rewrite of [fitztrev/shuttle](https://github.com/fitztrev/shuttle
 - **Compatible with Shuttle's configuration**: reads `~/.shuttle.json` directly. Groups, `[aaa]` sort prefixes, `[---]` separators, `~/.shuttle.path` and `~/.shuttle-alt.json` all behave as they do in the original.
 - **Eight built-in terminals**: Terminal, iTerm, Ghostty, Seedmux, Warp, kitty, WezTerm and Alacritty. Others can be added with a launch template or simulated keystrokes.
 - **Per-item opening behavior**: each item can have its own terminal, and open in a new window, a new tab, the current window or a split pane.
+- **Drag to reorder**: drag items, groups and SSH hosts in the settings window to change the menu order or move them to another group, or keep the menu sorted by name.
+- **Values filled in at run time**: write `{input:service}` in a command and NeoShuttle asks for it when you choose the item, so one item can cover many services.
 - **Settings window**: manage items and groups in a tree, edit them in a form, and use **Test Run** to try changes before saving. Fields the window doesn't recognize are kept when you save.
 - **SSH hosts**: add the hosts in `~/.ssh/config` to the menu, view their connection details, and hide the ones you don't need.
 - **Native on Apple Silicon**: a universal binary, with no need for Rosetta.
@@ -75,7 +77,7 @@ Settings has three pages. Changes to the configuration are written to the file o
 
 | Page | What it does |
 |---|---|
-| Menu Items | A tree in the same order as the menu (groups first, sorted by name). Edit the name, command, terminal, location, theme, window title, group, sort key and separator. Right-click to run, duplicate, move or delete. Hosts from `~/.ssh/config` are shown read-only. |
+| Menu Items | A tree in the same order as the menu. Drag to reorder items or move them to another group. The menu is sorted by name with groups first until you first drag something, which switches it to manual order; the sort button at the bottom left switches back. Edit the name, command, terminal, location, theme, window title, group, sort key and separator. Right-click to run, duplicate, move or delete. Hosts from `~/.ssh/config` are shown read-only. |
 | General | Default terminal, location and theme; configuration file and editor; the SSH host switch, list and ignore rules; launch at login, Dock icon and automatic updates. |
 | Custom Terminals | Create and test custom terminals. Renaming one also updates the items that use it. |
 
@@ -114,6 +116,7 @@ The configuration file is `~/.shuttle.json` by default. It is read again every t
 |---|---|---|
 | `terminal` | Terminal name | The default terminal: a built-in one (case and the `.app` suffix don't matter) or a name from `custom_terminals`. |
 | `open_in` | `tab` / `new` | Where commands open by default. |
+| `menu_order` | `name` / `manual` | Menu order. `name` (the default) sorts by name with groups first; `manual` follows the order in `hosts`, with any `~/.ssh/config` hosts you haven’t dragged last. |
 | `default_theme` | Profile name | Default appearance. Applies only to Terminal profiles and iTerm profiles. |
 | `editor` | `default` / app name / command | What **Edit…** opens the configuration file with. `default` uses the system default app, an app name such as `Zed` or `Cursor` uses that app, and `vi` or `nano` opens in the terminal. |
 | `show_ssh_config_hosts` | `true` / `false` | Whether to add the hosts in `~/.ssh/config`. |
@@ -126,13 +129,25 @@ Item fields:
 
 | Key | Description |
 |---|---|
-| `name` | The name shown in the menu. An `[abc]` prefix controls sorting and isn't displayed; `[---]` adds a separator after the item. |
-| `cmd` | The command to run. A link such as `https://…` is opened directly. |
+| `name` | The name shown in the menu. An `[abc]` prefix controls sorting by name and isn't displayed; `[---]` adds a separator after the item. |
+| `cmd` | The command to run. A link such as `https://…` is opened directly. It can contain [values to fill in](#values-to-fill-in). |
 | `terminal` | The terminal for this item, overriding the default. |
 | `inTerminal` | `new` / `tab` / `current` / `split`, for this item only. |
 | `theme` / `title` | Appearance and window title. |
 
 An item's `terminal` and `inTerminal` take priority over the defaults. When some items have their own location, the **General** page says so and can switch them all back to the default.
+
+### Values to fill in
+
+Write `{input:label}` in `cmd`, and choosing the item first opens a panel that asks for the value and previews the command that will run. `{input:label=default}` fills in a default:
+
+```json
+{ "name": "Logs", "cmd": "tail -n {input:lines=200} -f /var/log/{input:service}.log" }
+```
+
+- A label used more than once is asked for once, and its value goes everywhere it appears. Every value is required.
+- Values are passed literally: they are quoted when they contain spaces or special characters, and placeholders inside quotes work too. Put wildcards and pipes in the command itself.
+- When `cmd` is a link, values are URL-encoded.
 
 ### SSH hosts
 
@@ -143,6 +158,14 @@ Host db1
     HostName 10.0.0.12
     # shuttle.name Work/Database
 ```
+
+SSH hosts can be dragged in the settings window too. `~/.ssh/config` isn’t modified; the place is kept in `hosts` as a reference:
+
+```json
+{ "name": "db1", "cmd": "ssh db1", "ssh_host": "db1" }
+```
+
+`ssh_host` is the `Host` name. The displayed name and the connection still come from `~/.ssh/config`, and the reference isn’t shown once the host is hidden or removed there.
 
 ## Supported terminals
 
@@ -248,7 +271,7 @@ python3 Scripts/make-menu-bar-icon.py    # needs Pillow
 
 ## Current limitations
 
-- Ghostty, Seedmux and some other terminals can't switch appearance by name, so `theme` works only with Terminal and iTerm.
+- Ghostty, Seedmux and some other terminals can't switch appearance by name, so `theme` works only with Terminal and iTerm. Settings hides the theme when another terminal is used.
 - Seedmux has no public external interface. NeoShuttle uses the local control interface it provides for agent collaboration, so this part may need changes after a Seedmux update.
 - Warp can run commands only through a Launch Configuration, so it always opens a new window.
 - Saving from the settings window reformats the configuration file and doesn't keep JSON5 comments.

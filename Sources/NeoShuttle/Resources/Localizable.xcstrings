@@ -88,35 +88,6 @@
         }
       }
     },
-    "%@ 不支持按名字切换外观，主题只对 Terminal 和 iTerm 有效。": {
-      "extractionState": "manual",
-      "localizations": {
-        "en": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ does not support switching appearance by name. Themes apply only to Terminal and iTerm."
-          }
-        },
-        "fr": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ ne permet pas de choisir l’apparence par son nom. Les thèmes ne s’appliquent qu’à Terminal et iTerm."
-          }
-        },
-        "ja": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ は名前による外観の切り替えに対応していません。テーマは Terminal と iTerm でのみ有効です。"
-          }
-        },
-        "zh-Hant": {
-          "stringUnit": {
-            "state": "translated",
-            "value": "%@ 不支援依名稱切換外觀，主題只對 Terminal 和 iTerm 有效。"
-          }
-        }
-      }
-    },
     "%@ 副本": {
       "extractionState": "manual",
       "localizations": {
@@ -1151,6 +1122,35 @@
         }
       }
     },
+    "cmd 里写 {input:名称} 或 {input:名称=默认值}，运行前会先让你填写": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cmd: write {input:label} or {input:label=default} to be asked for a value before it runs"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cmd : écrivez {input:nom} ou {input:nom=valeur par défaut} pour saisir une valeur avant l’exécution"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cmd に {input:名前} または {input:名前=デフォルト値} と書くと、実行前に値を入力できます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "cmd 裡寫 {input:名稱} 或 {input:名稱=預設值}，執行前會先讓你填寫"
+          }
+        }
+      }
+    },
     "custom_terminals 必须是对象": {
       "extractionState": "manual",
       "localizations": {
@@ -1679,31 +1679,31 @@
         }
       }
     },
-    "也可以点左下角的 + 新建条目或分组。菜单按名称排序，分组在前。": {
+    "也可以点左下角的 + 新建条目或分组。拖动可以调整顺序，或移到其他分组。": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "You can also click + below to create an item or group. The menu is sorted by name, with groups first."
+            "value": "You can also click + below to create an item or group. Drag items to reorder them or move them to another group."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Vous pouvez aussi cliquer sur + ci-dessous pour créer un élément ou un groupe. Le menu est trié par nom, les groupes en premier."
+            "value": "Vous pouvez aussi cliquer sur + ci-dessous pour créer un élément ou un groupe. Faites glisser les éléments pour les réordonner ou les placer dans un autre groupe."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "左下の + をクリックして項目やグループを作成することもできます。メニューは名前順に並び、グループが先に表示されます。"
+            "value": "左下の + をクリックして項目やグループを作成することもできます。ドラッグすると、並べ替えや別のグループへの移動ができます。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "也可以按左下角的 + 新增項目或群組。選單依名稱排序，群組在前。"
+            "value": "也可以按左下角的 + 新增項目或群組。拖移可以調整順序，或移到其他群組。"
           }
         }
       }
@@ -2602,31 +2602,31 @@
         }
       }
     },
-    "名称和分组来自 Host 名（/ 会变成子菜单），也可以在 Host 下一行写 # shuttle.name 分组/名字 单独改。": {
+    "名称和分组来自 Host 名（/ 会变成子菜单），也可以在 Host 下一行写 # shuttle.name 分组/名字 单独改。拖动只改变它在菜单里的位置，不会修改 ~/.ssh/config。": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Names and groups come from the Host name (/ creates submenus). Add # shuttle.name group/name below Host to override the display name."
+            "value": "Names and groups come from the Host name (/ creates submenus). Add # shuttle.name group/name below Host to override the display name. Dragging only changes its place in the menu, not ~/.ssh/config."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Les noms et groupes proviennent du nom Host (/ crée des sous-menus). Ajoutez # shuttle.name groupe/nom sous Host pour personnaliser le nom affiché."
+            "value": "Les noms et groupes proviennent du nom Host (/ crée des sous-menus). Ajoutez # shuttle.name groupe/nom sous Host pour personnaliser le nom affiché. Le glisser-déposer change seulement sa place dans le menu, pas ~/.ssh/config."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "名前とグループは Host 名から取得されます（/ はサブメニューになります）。Host の次の行に # shuttle.name グループ/名前 と書いて個別に変更することもできます。"
+            "value": "名前とグループは Host 名から取得されます（/ はサブメニューになります）。Host の次の行に # shuttle.name グループ/名前 と書いて個別に変更することもできます。ドラッグで変わるのはメニュー内の位置だけで、~/.ssh/config は変更されません。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "名稱和群組來自 Host 名稱（/ 會變成子選單），也可以在 Host 下一行寫 # shuttle.name 群組/名稱 單獨修改。"
+            "value": "名稱和群組來自 Host 名稱（/ 會變成子選單），也可以在 Host 下一行寫 # shuttle.name 群組/名稱 單獨修改。拖移只改變它在選單裡的位置，不會修改 ~/.ssh/config。"
           }
         }
       }
@@ -2950,31 +2950,31 @@
         }
       }
     },
-    "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。": {
+    "在终端里执行的命令；写成 https:// 之类的链接时会直接打开链接。写 {input:名称} 或 {input:名称=默认值}，运行前会先让你填写。": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Command to run in the terminal. URLs such as https:// are opened directly."
+            "value": "Command to run in the terminal. URLs such as https:// are opened directly. Write {input:label} or {input:label=default} to be asked for a value before it runs."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Commande à exécuter dans le terminal. Les URL telles que https:// sont ouvertes directement."
+            "value": "Commande à exécuter dans le terminal. Les URL telles que https:// sont ouvertes directement. Écrivez {input:nom} ou {input:nom=valeur par défaut} pour saisir une valeur avant l’exécution."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "ターミナルで実行するコマンド。https:// などの URL を入力した場合は、直接開きます。"
+            "value": "ターミナルで実行するコマンド。https:// などの URL を入力した場合は、直接開きます。{input:名前} または {input:名前=デフォルト値} と書くと、実行前に値を入力できます。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "在終端機裡執行的指令；寫成 https:// 之類的連結時會直接打開連結。"
+            "value": "在終端機裡執行的指令；寫成 https:// 之類的連結時會直接打開連結。寫 {input:名稱} 或 {input:名稱=預設值}，執行前會先讓你填寫。"
           }
         }
       }
@@ -3588,6 +3588,35 @@
         }
       }
     },
+    "手动排序": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Manual Order"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordre manuel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手動"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "手動排序"
+          }
+        }
+      }
+    },
     "打开 ~/.ssh/config": {
       "extractionState": "manual",
       "localizations": {
@@ -3762,6 +3791,35 @@
         }
       }
     },
+    "拖动可以调整顺序，或移到其他分组": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Drag to reorder or move to another group"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faites glisser pour réordonner ou placer dans un autre groupe"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ドラッグして並べ替えたり、別のグループに移動したりできます"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖移可以調整順序，或移到其他群組"
+          }
+        }
+      }
+    },
     "拷贝": {
       "extractionState": "manual",
       "localizations": {
@@ -3787,6 +3845,64 @@
           "stringUnit": {
             "state": "translated",
             "value": "拷貝"
+          }
+        }
+      }
+    },
+    "按名称排序": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort by Name"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trier par nom"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "名前順"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "依名稱排序"
+          }
+        }
+      }
+    },
+    "排序方式": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sort Order"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordre de tri"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "並び順"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "排序方式"
           }
         }
       }
@@ -5937,6 +6053,35 @@
         }
       }
     },
+    "菜单的排序方式。拖动条目或分组会改为手动排序": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "How the menu is sorted. Dragging an item or group switches to manual order"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ordre du menu. Faire glisser un élément ou un groupe active l’ordre manuel"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "メニューの並び順。項目やグループをドラッグすると手動に切り替わります"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選單的排序方式。拖移項目或群組會改為手動排序"
+          }
+        }
+      }
+    },
     "菜单里显示的名字": {
       "extractionState": "manual",
       "localizations": {
@@ -6309,31 +6454,31 @@
         }
       }
     },
-    "这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 %lld 项。改名或调整要在 ssh 配置里改。": {
+    "这个子菜单来自 ~/.ssh/config 里带 / 的 Host 名，包含 %lld 项。改名要在 ssh 配置里改，拖动可以调整位置。": {
       "extractionState": "manual",
       "localizations": {
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "This submenu comes from Host names containing / in ~/.ssh/config. Item count: %lld. Rename or rearrange items in the SSH configuration."
+            "value": "This submenu comes from Host names containing / in ~/.ssh/config. Item count: %lld. Rename items in the SSH configuration; drag to rearrange them."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ce sous-menu provient des noms Host contenant / dans ~/.ssh/config. Nombre d’éléments : %lld. Renommez ou réorganisez les éléments dans la configuration SSH."
+            "value": "Ce sous-menu provient des noms Host contenant / dans ~/.ssh/config. Nombre d’éléments : %lld. Renommez les éléments dans la configuration SSH ; faites-les glisser pour les réorganiser."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "このサブメニューは ~/.ssh/config 内の / を含む Host 名から作成され、%lld 個の項目があります。名前や構成を変更するには ssh 設定を編集してください。"
+            "value": "このサブメニューは ~/.ssh/config 内の / を含む Host 名から作成され、%lld 個の項目があります。名前を変更するには ssh 設定を編集してください。位置はドラッグで変更できます。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "這個子選單來自 ~/.ssh/config 裡帶 / 的 Host 名稱，包含 %lld 項。改名或調整要在 ssh 設定裡修改。"
+            "value": "這個子選單來自 ~/.ssh/config 裡帶 / 的 Host 名稱，包含 %lld 項。改名要在 ssh 設定裡修改，拖移可以調整位置。"
           }
         }
       }

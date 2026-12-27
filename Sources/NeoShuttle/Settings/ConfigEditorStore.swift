@@ -1,5 +1,4 @@
 import AppKit
-import CryptoKit
 import UniformTypeIdentifiers
 import Observation
 import SwiftUI
@@ -93,22 +92,33 @@ final class ConfigEditorStore {
 
     // MARK: Entries
 
-    /// New nodes go into the selected group, or next to the selected entry.
-    private var insertionGroup: UUID? {
-        guard let selection = hostSelection else { return nil }
-        return document.group(selection) != nil ? selection : document.parentGroup(of: selection)
+    /// New nodes go into the selected group, or right after the selected entry.
+    private func insertAtSelection(_ node: ConfigNode) {
+        if let selection = hostSelection, document.group(selection) != nil {
+            document.insert(node, into: selection)
+        } else {
+            insert(node, after: hostSelection)
+        }
+        hostSelection = node.id
+    }
+
+    private func insert(_ node: ConfigNode, after sibling: UUID?) {
+        let group = sibling.flatMap(document.parentGroup)
+        let index = document.children(of: group).firstIndex { $0.id == sibling }
+        document.insert(node, into: group, at: index.map { $0 + 1 })
     }
 
     func addEntry() {
-        let entry = ConfigEntry(name: String(localized: "新条目"), command: "")
-        document.insert(.entry(entry), into: insertionGroup)
-        hostSelection = entry.id
+        insertAtSelection(.entry(ConfigEntry(name: String(localized: "新条目"), command: "")))
     }
 
     func addGroup() {
-        let group = ConfigGroup(name: String(localized: "新分组"))
-        document.insert(.group(group), into: insertionGroup)
-        hostSelection = group.id
+        insertAtSelection(.group(ConfigGroup(name: String(localized: "新分组"))))
+    }
+
+    /// Moves a row, ssh hosts included. `index` is a position among the rows shown in the group.
+    func move(_ id: UUID, into group: UUID?, at index: Int? = nil) {
+        document.move(id, into: group, at: index, ssh: visibleSSHHosts)
     }
 
     func duplicate(_ id: UUID) {
@@ -117,12 +127,17 @@ final class ConfigEditorStore {
         name.title = String(localized: "\(name.title) 副本")
         name.separatorAfter = false
         let copy = ConfigEntry(name: name.raw, command: source.command, from: source)
-        document.insert(.entry(copy), into: document.parentGroup(of: id))
+        insert(.entry(copy), after: id)
         hostSelection = copy.id
     }
 
+    /// Hosts from ~/.ssh/config can only be hidden, even when they have a place in the file.
+    func canDelete(_ id: UUID) -> Bool {
+        document.entry(id) != nil || document.group(id) != nil
+    }
+
     func delete(_ id: UUID) {
-        guard document.node(id) != nil else { return }
+        guard canDelete(id) else { return }
         if case .group(let group) = document.node(id), group.entryCount > 0 {
             let alert = NSAlert()
             alert.messageText = String(localized: "删除分组“\(group.menuName.title)”？")
@@ -155,7 +170,7 @@ final class ConfigEditorStore {
     func parent(of id: UUID) -> Binding<UUID?> {
         Binding(
             get: { self.document.parentGroup(of: id) },
-            set: { self.document.move(id, into: $0) }
+            set: { self.move(id, into: $0) }
         )
     }
 
@@ -172,7 +187,7 @@ final class ConfigEditorStore {
                 title: entry.title.flatMap { $0.isEmpty ? nil : $0 },
                 terminal: entry.terminal.flatMap(config.resolveTerminal)
             )
-            launcher.launch(config.action(for: host))
+            launcher.launch(host, config: config)
         } catch {
             Launcher.present(error)
         }
@@ -204,6 +219,11 @@ final class ConfigEditorStore {
         return kind
     }
 
+    /// Whether anything runs in a terminal that uses themes; the default theme is hidden otherwise.
+    var usesThemes: Bool {
+        themeTerminal(nil) != nil || document.allEntries.contains { themeTerminal($0.terminal) != nil }
+    }
+
     // MARK: SSH hosts
 
     /// Everything in ~/.ssh/config, before the show/ignore settings are applied.
@@ -223,10 +243,17 @@ final class ConfigEditorStore {
         guard showsSSHHosts else { return [] }
         let ignoreHosts = document.strings("ssh_config_ignore_hosts")
         let ignoreKeywords = document.strings("ssh_config_ignore_keywords")
-        return sshHosts.compactMap { host in
-            ShuttleConfig.sshMenuPlacement(host, ignoreHosts: ignoreHosts, ignoreKeywords: ignoreKeywords)
-                .map { SSHItem(host: host, groups: $0.groups, leaf: $0.leaf) }
+        return ShuttleConfig.sshItems(sshHosts, ignoreHosts: ignoreHosts, ignoreKeywords: ignoreKeywords)
+    }
+
+    /// "Work / Servers", from the host's place in the file, or else from its name.
+    func menuPath(of item: SSHItem) -> String {
+        var path = item.groups.joined(separator: " / ")
+        if document.node(item.id) != nil {
+            let group = document.parentGroup(of: item.id)
+            path = document.groupPaths().first { $0.id == group }?.path ?? ""
         }
+        return path.isEmpty ? String(localized: "顶层") : path
     }
 
     func sshItem(_ id: UUID) -> SSHItem? {
@@ -253,11 +280,20 @@ final class ConfigEditorStore {
     /// Copies the host into an editable entry (in the same group, when that group exists
     /// in the config) and hides the ssh_config copy so it isn't listed twice.
     func convertSSH(_ item: SSHItem) {
+        let entry = ConfigEntry(name: item.leaf, command: item.command)
+        defer {
+            hideSSH(item)
+            hostSelection = entry.id
+        }
+        if document.node(item.id) != nil {
+            insert(.entry(entry), after: item.id)
+            return
+        }
         var groupID: UUID?
         var level = document.hosts
         for name in item.groups {
             guard let group = level.compactMap({ node -> ConfigGroup? in
-                if case .group(let group) = node, group.name == name { group } else { nil }
+                if case .group(let group) = node, group.menuName.title == MenuName(raw: name).title { group } else { nil }
             }).first else {
                 groupID = nil
                 break
@@ -265,10 +301,7 @@ final class ConfigEditorStore {
             groupID = group.id
             level = group.children
         }
-        let entry = ConfigEntry(name: item.leaf, command: item.command)
         document.insert(.entry(entry), into: groupID)
-        hideSSH(item)
-        hostSelection = entry.id
     }
 
     /// Why a host is or isn't in the menu, for the list in the General tab.
@@ -414,28 +447,6 @@ enum SSHHostStatus: Equatable {
     case hiddenByKeyword(String)
     /// `Host *` and the like: settings for other hosts, never a menu item.
     case pattern
-}
-
-/// An ssh_config host as the menu shows it.
-struct SSHItem: Identifiable {
-    let host: SSHHost
-    let groups: [String]
-    let leaf: String
-
-    /// Stable across reloads, so the selection survives re-reading ~/.ssh/config.
-    var id: UUID { UUID.stable("ssh:\(host.alias)") }
-    var command: String { "ssh \(host.alias)" }
-}
-
-extension UUID {
-    /// A name-based UUID: the same key always gives the same UUID.
-    static func stable(_ key: String) -> UUID {
-        var bytes = Array(Insecure.MD5.hash(data: Data(key.utf8)))
-        bytes[6] = (bytes[6] & 0x0F) | 0x30
-        bytes[8] = (bytes[8] & 0x3F) | 0x80
-        return UUID(uuid: (bytes[0], bytes[1], bytes[2], bytes[3], bytes[4], bytes[5], bytes[6], bytes[7],
-                           bytes[8], bytes[9], bytes[10], bytes[11], bytes[12], bytes[13], bytes[14], bytes[15]))
-    }
 }
 
 enum SettingsTab: Hashable {

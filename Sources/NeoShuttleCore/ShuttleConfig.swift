@@ -2,7 +2,7 @@ import Foundation
 
 /// `.shuttle.json`, read with the same rules as the original Shuttle plus a few
 /// additions: more built-in terminals, `custom_terminals`, a per-entry `terminal`
-/// override, `inTerminal: "split"`, and `seedmux_command` taking precedence over `cmd`.
+/// override, `inTerminal: "split"`, `menu_order`, and `seedmux_command` taking precedence over `cmd`.
 public struct ShuttleConfig: Sendable {
     public var terminal: TerminalTarget
     public var customTerminals: [CustomTerminal]
@@ -61,18 +61,15 @@ public struct ShuttleConfig: Sendable {
         let ignoreHosts = json["ssh_config_ignore_hosts"] as? [String] ?? []
         let ignoreKeywords = json["ssh_config_ignore_keywords"] as? [String] ?? []
 
-        var nodes = parseNodes(json["hosts"] as? [Any] ?? [], resolve: resolve, warnings: &warnings)
+        var unplaced = showSSH ? sshItems(sshHosts(), ignoreHosts: ignoreHosts, ignoreKeywords: ignoreKeywords) : []
+
+        var nodes = parseNodes(json["hosts"] as? [Any] ?? [], resolve: resolve, ssh: &unplaced, warnings: &warnings)
         if let alternate, let altJSON = try? object(from: alternate) {
-            nodes += parseNodes(altJSON["hosts"] as? [Any] ?? [], resolve: resolve, warnings: &warnings)
+            nodes += parseNodes(altJSON["hosts"] as? [Any] ?? [], resolve: resolve, ssh: &unplaced, warnings: &warnings)
         }
 
-        if showSSH {
-            for host in sshHosts() {
-                guard let placement = sshMenuPlacement(host, ignoreHosts: ignoreHosts, ignoreKeywords: ignoreKeywords)
-                else { continue }
-                let entry = HostEntry(name: placement.leaf, command: "ssh \(host.alias)")
-                RawNode.insert(entry, rawName: placement.leaf, path: placement.groups[...], into: &nodes)
-            }
+        for item in unplaced {
+            RawNode.insert(item.entry, rawName: item.leaf, path: item.groups[...], into: &nodes)
         }
 
         return ShuttleConfig(
@@ -84,7 +81,7 @@ public struct ShuttleConfig: Sendable {
             showSSHConfigHosts: showSSH,
             ignoreHosts: ignoreHosts,
             ignoreKeywords: ignoreKeywords,
-            menu: RawNode.build(nodes),
+            menu: RawNode.build(nodes, order: ItemOrder(configValue: json["menu_order"] as? String)),
             warnings: warnings
         )
     }
@@ -105,6 +102,17 @@ public struct ShuttleConfig: Sendable {
         var groups = name.split(separator: "/", omittingEmptySubsequences: false).map(String.init)
         guard let leaf = groups.popLast(), !leaf.isEmpty else { return nil }
         return (groups, leaf)
+    }
+
+    /// The hosts the menu shows. An alias listed twice is one host, as it is for ssh.
+    public static func sshItems(_ hosts: [SSHHost], ignoreHosts: [String], ignoreKeywords: [String]) -> [SSHItem] {
+        var aliases = Set<String>()
+        return hosts.compactMap { host in
+            guard let placement = sshMenuPlacement(host, ignoreHosts: ignoreHosts, ignoreKeywords: ignoreKeywords),
+                  aliases.insert(host.alias).inserted
+            else { return nil }
+            return SSHItem(host: host, groups: placement.groups, leaf: placement.leaf)
+        }
     }
 
     /// Custom terminals win over built-in adapters of the same name.
@@ -160,13 +168,22 @@ public struct ShuttleConfig: Sendable {
         return result
     }
 
+    /// Hosts that have a place in the file (`ssh_host`) are taken out of `ssh`.
     private static func parseNodes(
         _ items: [Any],
         resolve: (String) -> TerminalTarget?,
+        ssh: inout [SSHItem],
         warnings: inout [String]
     ) -> [RawNode] {
         var nodes: [RawNode] = []
         for case let item as [String: Any] in items {
+            if let alias = item["ssh_host"] as? String {
+                // Hidden, or no longer in ~/.ssh/config: nothing to show.
+                guard let index = ssh.firstIndex(where: { $0.host.alias == alias }) else { continue }
+                let host = ssh.remove(at: index)
+                nodes.append(.leaf(rawName: host.leaf, entry: host.entry))
+                continue
+            }
             if let name = item["name"] as? String, let cmd = item["cmd"] as? String {
                 // seedmux_command is what the old shuttle-seedmux:// bridge really ran.
                 let command = (item["seedmux_command"] as? String).flatMap(\.nonEmpty) ?? cmd
@@ -190,7 +207,7 @@ public struct ShuttleConfig: Sendable {
             }
             for key in item.keys.sorted() {
                 guard let children = item[key] as? [Any] else { continue }
-                nodes.append(.group(rawName: key, children: parseNodes(children, resolve: resolve, warnings: &warnings)))
+                nodes.append(.group(rawName: key, children: parseNodes(children, resolve: resolve, ssh: &ssh, warnings: &warnings)))
             }
         }
         return nodes
@@ -223,8 +240,7 @@ extension ShuttleConfig {
     public func action(for host: HostEntry) -> LaunchAction {
         let command = host.command.trimmingCharacters(in: .whitespacesAndNewlines)
         // Like the original, a bare URL is opened instead of typed into a terminal.
-        if command.wholeMatch(of: #/[A-Za-z][A-Za-z0-9+.\-]*:\/\/\S+/#) != nil,
-           let url = URL(string: command) {
+        if CommandLink.matches(command), let url = URL(string: command) {
             return .openURL(url)
         }
         return .run(TerminalRequest(
@@ -235,6 +251,10 @@ extension ShuttleConfig {
             title: host.title ?? host.name
         ))
     }
+}
+
+private extension SSHItem {
+    var entry: HostEntry { HostEntry(name: leaf, command: command) }
 }
 
 extension String {

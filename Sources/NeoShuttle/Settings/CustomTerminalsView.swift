@@ -155,6 +155,8 @@ private struct TerminalEditor: View {
                     total + (entry.terminal?.lowercased() == terminal.name.lowercased() ? 1 : 0)
                 case .group(let group):
                     total + count(group.children)
+                case .ssh:
+                    total
                 }
             }
         }

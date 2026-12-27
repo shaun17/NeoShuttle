@@ -45,6 +45,10 @@ public struct ConfigDocument: Sendable, Equatable {
         var nodes: [ConfigNode] = []
         for item in items {
             guard let object = item.objectValue else { continue }
+            if let alias = object["ssh_host"]?.stringValue {
+                nodes.append(.ssh(ConfigSSHHost(alias: alias, object: object)))
+                continue
+            }
             if object["name"]?.stringValue != nil, object["cmd"]?.stringValue != nil {
                 nodes.append(.entry(ConfigEntry(object: object)))
                 continue
@@ -77,6 +81,8 @@ public struct ConfigDocument: Sendable, Equatable {
     public mutating func setStrings(_ key: String, _ values: [String]) {
         settings[key] = .array(values.map(JSONValue.string))
     }
+
+    public var menuOrder: ItemOrder { ItemOrder(configValue: string("menu_order")) }
 
     // MARK: Tree
 
@@ -120,31 +126,30 @@ public struct ConfigDocument: Sendable, Equatable {
         Self.remove(id, from: &hosts)
     }
 
-    /// Appends `node` to a group, or to the top level when `groupID` is nil or unknown.
-    public mutating func insert(_ node: ConfigNode, into groupID: UUID?) {
-        if let groupID, group(groupID) != nil {
-            updateGroup(groupID) { $0.children.append(node) }
-        } else {
-            hosts.append(node)
-        }
+    /// The nodes directly inside a group, or at the top level, in file order.
+    public func children(of groupID: UUID?) -> [ConfigNode] {
+        guard let groupID else { return hosts }
+        return group(groupID)?.children ?? []
     }
 
-    /// Refuses to move a group into itself or one of its descendants.
-    public mutating func move(_ id: UUID, into groupID: UUID?) {
-        guard let node = node(id) else { return }
-        if let groupID {
-            if groupID == id { return }
-            if case .group(let group) = node, Self.find(groupID, in: group.children) != nil { return }
+    /// Inserts `node` into a group, or at the top level when `groupID` is nil or unknown.
+    /// Without an index it goes to the end.
+    public mutating func insert(_ node: ConfigNode, into groupID: UUID?, at index: Int? = nil) {
+        func insert(into nodes: inout [ConfigNode]) {
+            nodes.insert(node, at: min(max(index ?? nodes.count, 0), nodes.count))
         }
-        remove(id)
-        insert(node, into: groupID)
+        if let groupID, group(groupID) != nil {
+            updateGroup(groupID) { insert(into: &$0.children) }
+        } else {
+            insert(into: &hosts)
+        }
     }
 
     /// Every group with its path ("Work / Servers"), in menu order, for "move to" pickers.
     public func groupPaths(excluding excluded: UUID? = nil) -> [(id: UUID, path: String)] {
         var result: [(UUID, String)] = []
         func walk(_ nodes: [ConfigNode], prefix: String) {
-            for case .group(let group) in ConfigNode.menuOrder(nodes) where group.id != excluded {
+            for case .group(let group) in menuOrder.arrange(nodes) where group.id != excluded {
                 let path = prefix.isEmpty ? group.menuName.title : "\(prefix) / \(group.menuName.title)"
                 result.append((group.id, path))
                 walk(group.children, prefix: path)
@@ -161,6 +166,7 @@ public struct ConfigDocument: Sendable, Equatable {
                 switch node {
                 case .entry(let entry): [entry]
                 case .group(let group): collect(group.children)
+                case .ssh: []
                 }
             }
         }
@@ -239,6 +245,8 @@ public struct ConfigDocument: Sendable, Equatable {
             case .group(var group):
                 forEachEntry(in: &group.children, change)
                 nodes[index] = .group(group)
+            case .ssh:
+                break
             }
         }
     }
@@ -247,11 +255,13 @@ public struct ConfigDocument: Sendable, Equatable {
 public enum ConfigNode: Sendable, Equatable, Identifiable {
     case entry(ConfigEntry)
     case group(ConfigGroup)
+    case ssh(ConfigSSHHost)
 
     public var id: UUID {
         switch self {
         case .entry(let entry): entry.id
         case .group(let group): group.id
+        case .ssh(let host): host.id
         }
     }
 
@@ -259,6 +269,7 @@ public enum ConfigNode: Sendable, Equatable, Identifiable {
         switch self {
         case .entry(let entry): entry.name
         case .group(let group): group.name
+        case .ssh(let host): host.name
         }
     }
 
@@ -266,17 +277,8 @@ public enum ConfigNode: Sendable, Equatable, Identifiable {
         switch self {
         case .entry(let entry): .object(entry.json)
         case .group(let group): .object([group.name: .array(group.children.map(\.json))])
+        case .ssh(let host): .object(host.object)
         }
-    }
-
-    /// Groups first, then entries, each by raw name: the order the menu shows.
-    public static func menuOrder(_ nodes: [ConfigNode]) -> [ConfigNode] {
-        let byName: (ConfigNode, ConfigNode) -> Bool = {
-            $0.rawName.localizedCaseInsensitiveCompare($1.rawName) == .orderedAscending
-        }
-        let groups = nodes.filter { if case .group = $0 { true } else { false } }.sorted(by: byName)
-        let entries = nodes.filter { if case .entry = $0 { true } else { false } }.sorted(by: byName)
-        return groups + entries
     }
 }
 
@@ -339,13 +341,34 @@ public struct ConfigEntry: Sendable, Equatable, Identifiable {
     }
 }
 
+/// The place of a ~/.ssh/config host in the menu. What it is called and how it connects still
+/// come from ~/.ssh/config; `name` and `cmd` are there for the original Shuttle and for readers.
+public struct ConfigSSHHost: Sendable, Equatable, Identifiable {
+    public let alias: String
+    let object: [String: JSONValue]
+
+    public var id: UUID { SSHItem.id(alias: alias) }
+    var name: String { object["name"]?.stringValue ?? alias }
+
+    init(alias: String, name: String) {
+        self.init(alias: alias, object: [
+            "name": .string(name), "cmd": .string(SSHItem.command(alias: alias)), "ssh_host": .string(alias),
+        ])
+    }
+
+    init(alias: String, object: [String: JSONValue]) {
+        self.alias = alias
+        self.object = object
+    }
+}
+
 public struct ConfigGroup: Sendable, Equatable, Identifiable {
     public let id: UUID
     public var name: String
     public var children: [ConfigNode]
 
-    public init(name: String, children: [ConfigNode] = []) {
-        id = UUID()
+    public init(id: UUID = UUID(), name: String, children: [ConfigNode] = []) {
+        self.id = id
         self.name = name
         self.children = children
     }
@@ -360,6 +383,7 @@ public struct ConfigGroup: Sendable, Equatable, Identifiable {
             switch node {
             case .entry: count + 1
             case .group(let group): count + group.entryCount
+            case .ssh: count
             }
         }
     }
@@ -436,9 +460,10 @@ public struct MenuName: Sendable, Equatable {
         sortKey = raw.firstMatch(of: #/\[([a-z]{3})\]/#).map { String($0.1) } ?? ""
     }
 
-    /// Only a valid three-letter key is written.
+    /// Only a valid three-letter key is written. The separator marker goes last, because the
+    /// menu sorts by this name and `[` would come before every letter.
     public var raw: String {
         let key = sortKey.wholeMatch(of: #/[a-z]{3}/#) != nil ? "[\(sortKey)]" : ""
-        return key + (separatorAfter ? "[---]" : "") + title
+        return key + title + (separatorAfter ? "[---]" : "")
     }
 }

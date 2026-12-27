@@ -153,6 +153,58 @@ struct ThemePicker: View {
     }
 }
 
+/// A labeled text field in a visible box. Grouped forms draw text fields as plain
+/// right-aligned text, which doesn't show that they can be edited.
+struct BoxedField: View {
+    let label: LocalizedStringKey
+    @Binding var text: String
+    var prompt: Text?
+    var axis = Axis.horizontal
+
+    var body: some View {
+        LabeledContent(label) {
+            TextField(label, text: $text, prompt: prompt, axis: axis)
+                .labelsHidden()
+                .textFieldStyle(.roundedBorder)
+                .multilineTextAlignment(.leading)
+        }
+    }
+}
+
+/// The row of icon buttons below a sidebar.
+struct SidebarBar: ViewModifier {
+    func body(content: Content) -> some View {
+        content
+            .menuStyle(.button)
+            .menuIndicator(.hidden)
+            .buttonStyle(IconButtonStyle())
+            .padding(.horizontal, 8)
+            .padding(.vertical, 5)
+    }
+
+    /// Easier to hit than the bare symbol, and lights up under the pointer.
+    private struct IconButtonStyle: ButtonStyle {
+        func makeBody(configuration: Configuration) -> some View { IconButton(configuration: configuration) }
+    }
+
+    private struct IconButton: View {
+        let configuration: ButtonStyleConfiguration
+        @Environment(\.isEnabled) private var isEnabled
+        @State private var isHovered = false
+
+        var body: some View {
+            let strength = !isEnabled ? 0 : configuration.isPressed ? 0.16 : isHovered ? 0.08 : 0
+            configuration.label
+                .fontWeight(.medium)
+                .foregroundStyle(.primary.opacity(isEnabled ? 0.8 : 0.25))
+                .frame(width: 28, height: 24)
+                .background(.primary.opacity(strength), in: RoundedRectangle(cornerRadius: 6))
+                .contentShape(Rectangle())
+                .onHover { isHovered = $0 }
+        }
+    }
+}
+
 /// Hosts each settings page in its own NSHostingView. All three are built when the window
 /// opens and switching only toggles `isHidden`: nothing is rebuilt (rebuilding a page's list,
 /// split view and form cost 20–115 ms, a visible stutter), and AppKit leaves hidden views out

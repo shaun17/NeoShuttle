@@ -11,15 +11,19 @@ struct HostsEditorView: View {
                     AnyView(HostRowLabel(row: row).contextMenu { contextMenu(for: row) })
                 }
                 Divider()
-                HStack(spacing: 4) {
+                HStack(spacing: 2) {
                     Menu {
-                        Button("新建条目") { store.addEntry() }
-                        Button("新建分组") { store.addGroup() }
+                        Button { store.addEntry() } label: {
+                            Label("新建条目", systemImage: "terminal").labelStyle(.titleAndIcon)
+                            Text("运行命令或打开链接")
+                        }
+                        Button { store.addGroup() } label: {
+                            Label("新建分组", systemImage: "folder").labelStyle(.titleAndIcon)
+                            Text("把条目收进子菜单")
+                        }
                     } label: {
                         Image(systemName: "plus")
                     }
-                    .menuIndicator(.hidden)
-                    .fixedSize()
                     .help("新建条目或分组，放在当前选中的分组里")
                     Button {
                         if let selection = store.hostSelection { store.delete(selection) }
@@ -37,14 +41,11 @@ struct HostsEditorView: View {
                     } label: {
                         Image(systemName: "arrow.up.arrow.down")
                     }
-                    .menuIndicator(.hidden)
-                    .fixedSize()
                     .help("菜单的排序方式。拖动条目或分组会改为手动排序")
                     Spacer()
                     Text(countSummary).font(.caption).foregroundStyle(.secondary)
                 }
-                .buttonStyle(.borderless)
-                .padding(8)
+                .modifier(SidebarBar())
             }
             .frame(minWidth: 220, idealWidth: 260, maxWidth: 320)
 
@@ -178,20 +179,17 @@ private struct EntryEditor: View {
     @Binding var entry: ConfigEntry
     @Binding var parent: UUID?
     let store: ConfigEditorStore
+    @FocusState private var editsName: Bool
 
     var body: some View {
         Form {
             Section {
-                TextField("名称", text: $entry.menuName.title, prompt: Text("菜单里显示的名字"))
+                BoxedField(label: "名称", text: $entry.menuName.title, prompt: Text("菜单里显示的名字"))
+                    .focused($editsName)
+                    .onAppear { editsName = store.isJustAdded(entry.id) }
                 VStack(alignment: .leading, spacing: 4) {
                     Text("命令")
-                    TextEditor(text: $entry.command)
-                        .font(.system(.body, design: .monospaced))
-                        .frame(minHeight: 70, maxHeight: 160)
-                        .scrollContentBackground(.hidden)
-                        .padding(4)
-                        .background(.background, in: RoundedRectangle(cornerRadius: 5))
-                        .overlay(RoundedRectangle(cornerRadius: 5).strokeBorder(.separator))
+                    CommandEditor(text: $entry.command)
                     Text(commandHint).font(.caption).foregroundStyle(.secondary)
                 }
             }
@@ -220,7 +218,7 @@ private struct EntryEditor: View {
                     ThemePicker(value: $entry.theme, terminals: [themeTerminal],
                                 noneLabel: inheritedTheme, store: store)
                 }
-                TextField("窗口标题", text: $entry.title.orEmpty, prompt: Text(entry.menuName.title))
+                BoxedField(label: "窗口标题", text: $entry.title.orEmpty, prompt: Text(entry.menuName.title))
             }
 
             Section("菜单") {
@@ -278,15 +276,46 @@ private struct EntryEditor: View {
 
 }
 
+/// A text editor that looks like the bordered text fields around it.
+private struct CommandEditor: View {
+    @Binding var text: String
+    @FocusState private var isFocused: Bool
+
+    var body: some View {
+        let shape = RoundedRectangle(cornerRadius: 6)
+        TextEditor(text: $text)
+            .focused($isFocused)
+            .font(.system(.body, design: .monospaced))
+            .frame(minHeight: 70, maxHeight: 160)
+            .scrollContentBackground(.hidden)
+            .overlay(alignment: .topLeading) {
+                if text.isEmpty {
+                    Text(verbatim: "ssh user@host")
+                        .font(.system(.body, design: .monospaced))
+                        .foregroundStyle(Color(nsColor: .placeholderTextColor))
+                        .padding(.leading, 5)
+                        .allowsHitTesting(false)
+                }
+            }
+            .padding(4)
+            .background(Color(nsColor: .textBackgroundColor), in: shape)
+            .overlay(shape.strokeBorder(.primary.opacity(0.18)))
+            .overlay(shape.stroke(Color(nsColor: .keyboardFocusIndicatorColor), lineWidth: 3).opacity(isFocused ? 1 : 0))
+    }
+}
+
 private struct GroupEditor: View {
     @Binding var group: ConfigGroup
     @Binding var parent: UUID?
     let store: ConfigEditorStore
+    @FocusState private var editsName: Bool
 
     var body: some View {
         Form {
             Section {
-                TextField("分组名称", text: $group.menuName.title)
+                BoxedField(label: "分组名称", text: $group.menuName.title)
+                    .focused($editsName)
+                    .onAppear { editsName = store.isJustAdded(group.id) }
                 LabeledContent("包含条目", value: String(localized: "\(group.entryCount) 个"))
             }
             Section("菜单") {
@@ -324,7 +353,7 @@ private struct SortKeyField: View {
     @State private var text = ""
 
     var body: some View {
-        TextField("排序键", text: $text, prompt: Text("可选，三个小写字母，如 aaa"))
+        BoxedField(label: "排序键", text: $text, prompt: Text("可选，三个小写字母，如 aaa"))
             .onAppear { text = value }
             .onChange(of: text) { _, newValue in
                 let cleaned = String(newValue.lowercased().filter { $0.isASCII && $0.isLetter }.prefix(3))

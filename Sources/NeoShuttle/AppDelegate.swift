@@ -25,6 +25,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         // In-process icon lookups (the About panel's own, alerts) return the blank placeholder
         // here, so the icon is drawn from the bundle's artwork instead.
         if let icon = Self.appIcon { NSApp.applicationIconImage = icon }
+        AppPreferences.disableTextSubstitutions()
         AppPreferences.applyActivationPolicy(settingsOpen: false)
         Updater.shared.start()
         #if DEBUG
@@ -203,7 +204,9 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         launcher.launch(host, config: config)
     }
 
-    @objc private func openSettings() {
+    /// Not `openSettings` to AppKit, which gives menu items with that action a gear icon.
+    /// It would be the only icon in the menu.
+    @objc(showMenuEditor) private func openSettings() {
         // Wait for the status menu to finish closing before taking focus.
         DispatchQueue.main.async { self.settings.show() }
     }

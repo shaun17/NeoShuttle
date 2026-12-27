@@ -22,6 +22,8 @@ final class ConfigEditorStore {
     @ObservationIgnored private let launcher: Launcher
     @ObservationIgnored private var loadedModification: Date?
     @ObservationIgnored private var backedUp = false
+    /// The item just made with the + menu, until its editor has shown it.
+    @ObservationIgnored private var justAdded: UUID?
 
     init(launcher: Launcher) {
         self.launcher = launcher
@@ -94,6 +96,7 @@ final class ConfigEditorStore {
 
     /// New nodes go into the selected group, or right after the selected entry.
     private func insertAtSelection(_ node: ConfigNode) {
+        justAdded = node.id
         if let selection = hostSelection, document.group(selection) != nil {
             document.insert(node, into: selection)
         } else {
@@ -106,6 +109,13 @@ final class ConfigEditorStore {
         let group = sibling.flatMap(document.parentGroup)
         let index = document.children(of: group).firstIndex { $0.id == sibling }
         document.insert(node, into: group, at: index.map { $0 + 1 })
+    }
+
+    /// True once per new item, whose name is then ready to be typed over.
+    func isJustAdded(_ id: UUID) -> Bool {
+        guard justAdded == id else { return false }
+        justAdded = nil
+        return true
     }
 
     func addEntry() {

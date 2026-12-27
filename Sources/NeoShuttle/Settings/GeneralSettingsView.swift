@@ -97,9 +97,7 @@ struct GeneralSettingsView: View {
                 Text("“编辑…”和 ~/.ssh/config 用它打开")
             }
             if editorSelection.wrappedValue == Self.otherEditor {
-                TextField(text: editorText, prompt: Text("应用名，或 vi、nano 等终端编辑器")) {
-                    Text("编辑器名称")
-                }
+                BoxedField(label: "编辑器名称", text: editorText, prompt: Text("应用名，或 vi、nano 等终端编辑器"))
                 .transition(.opacity.combined(with: .move(edge: .top)))
             }
         }
@@ -144,12 +142,8 @@ struct GeneralSettingsView: View {
                 .transition(.opacity)
 
                 DisclosureGroup(isExpanded: $showIgnoreRules.animation(.snappy)) {
-                    TextField(text: list("ssh_config_ignore_hosts"), prompt: Text("完全匹配的名字，逗号分隔")) {
-                        Text("忽略主机")
-                    }
-                    TextField(text: list("ssh_config_ignore_keywords"), prompt: Text("名字里包含的词，逗号分隔")) {
-                        Text("忽略关键词")
-                    }
+                    BoxedField(label: "忽略主机", text: list("ssh_config_ignore_hosts"), prompt: Text("完全匹配的名字，逗号分隔"))
+                    BoxedField(label: "忽略关键词", text: list("ssh_config_ignore_keywords"), prompt: Text("名字里包含的词，逗号分隔"))
                 } label: {
                     Text(ignoredCount > 0 ? String(localized: "忽略规则（\(ignoredCount) 台已隐藏）") : String(localized: "忽略规则"))
                         .contentTransition(.numericText())

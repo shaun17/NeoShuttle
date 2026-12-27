@@ -3791,6 +3791,35 @@
         }
       }
     },
+    "把条目收进子菜单": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Puts items in a submenu"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rassemble des éléments dans un sous-menu"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "項目をサブメニューにまとめる"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "把項目收進子選單"
+          }
+        }
+      }
+    },
     "拖动可以调整顺序，或移到其他分组": {
       "extractionState": "manual",
       "localizations": {
@@ -6363,6 +6392,35 @@
           "stringUnit": {
             "state": "translated",
             "value": "執行"
+          }
+        }
+      }
+    },
+    "运行命令或打开链接": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Runs a command or opens a link"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Exécute une commande ou ouvre un lien"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "コマンドを実行、またはリンクを開く"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "執行指令或打開連結"
           }
         }
       }
